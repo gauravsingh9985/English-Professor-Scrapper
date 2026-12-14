@@ -1,0 +1,541 @@
+[
+ {
+  "name": "University of Delhi (incl. college guest-faculty ads)",
+  "urls": [
+   "https://www.du.ac.in/",
+   "https://www.du.ac.in/index.php?page=work-with-du"
+  ],
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Jawaharlal Nehru University",
+  "url": "https://www.jnu.ac.in/career",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Jamia Millia Islamia",
+  "url": "https://www.jmi.ac.in/BULLETIN-BOARD/Jobs/Careers@JMI",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "IGNOU",
+  "url": "https://www.ignou.ac.in/announcement/Career?nav=5",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "GGSIP University",
+  "url": "https://ipu.ac.in/careers.php",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Ambedkar University Delhi",
+  "url": "https://aud.delhi.gov.in/",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "State",
+  "follow": true,
+  "verified": true
+ },
+ {
+  "name": "Aligarh Muslim University",
+  "city": "Aligarh",
+  "state": "Uttar Pradesh",
+  "type": "Central",
+  "verified": true,
+  "url": "https://api.amu.ac.in/api/v1/getjobs?lang=en",
+  "json": true,
+  "file_base": "https://api.amu.ac.in/storage",
+  "page": "https://www.amu.ac.in/university-jobs",
+  "note": "Site is a JavaScript app; this is the API behind its Jobs page."
+ },
+ {
+  "name": "University of Allahabad",
+  "url": "https://www.allduniv.ac.in/about-uoa/recruitment",
+  "city": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Babasaheb Bhimrao Ambedkar University (BBAU)",
+  "url": "https://bbau.ac.in/career/",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "University of Lucknow: university vacancies",
+  "url": "https://www.lkouniv.ac.in/en/page/current-openings",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "University of Lucknow: college vacancies",
+  "url": "https://www.lkouniv.ac.in/article/en/vacancy-college?cd=MQAzADgAMgAwAA%3D%3D",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "listing": true,
+  "verified": true
+ },
+ {
+  "name": "Khwaja Moinuddin Chishti Language University",
+  "url": "https://kmclu.ac.in/pages/vacancies",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Dr. Shakuntala Misra National Rehabilitation University",
+  "url": "https://dsmnru.ac.in/",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "follow": true,
+  "verified": false
+ },
+ {
+  "name": "Chaudhary Charan Singh University (Meerut)",
+  "url": "https://api.ccsuniversity.ac.in/news/category/2d4ba3ba-e779-11ee-b639-0242ac120005",
+  "city": "Meerut",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "json": true,
+  "note": "Site is a JavaScript app; this is the API behind its Career page.",
+  "verified": true
+ },
+ {
+  "name": "Dr. Bhimrao Ambedkar University (Agra)",
+  "url": "https://dbrau.ac.in/jobs/",
+  "city": "Agra",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "CSJM University (Kanpur)",
+  "urls": [
+   "https://csjmu.ac.in/adsmedia/recruitments/",
+   "https://csjmu.ac.in/adsmedia/rolling-advertisement/"
+  ],
+  "city": "Kanpur",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "DDU Gorakhpur University: university teaching",
+  "url": "https://ddugu.ac.in/teaching-vacancies.php",
+  "city": "Gorakhpur",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "listing": true,
+  "verified": true
+ },
+ {
+  "name": "DDU Gorakhpur University: affiliated college teaching",
+  "url": "https://ddugu.ac.in/colteaching-vacancies.php",
+  "city": "Gorakhpur",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "listing": true,
+  "verified": true
+ },
+ {
+  "name": "MJP Rohilkhand University (Bareilly)",
+  "url": "https://www.mjpru.ac.in/vacancy.aspx",
+  "city": "Bareilly",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "VBS Purvanchal University (Jaunpur)",
+  "url": "https://vbspu.ac.in/en/article/Recruitment",
+  "city": "Jaunpur",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Bundelkhand University (Jhansi)",
+  "url": "https://www.bujhansi.ac.in/information-corner/job-openings/",
+  "city": "Jhansi",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Dr. RML Avadh University (Ayodhya)",
+  "url": "https://www.rmlau.ac.in/New/VacanciesinUniversity.aspx",
+  "city": "Ayodhya",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Mahatma Gandhi Kashi Vidyapith (Varanasi)",
+  "url": "https://www.mgkvp.ac.in/AcademicsHome/List_Recruitment",
+  "city": "Varanasi",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Prof. Rajendra Singh (Rajju Bhaiya) University (Prayagraj)",
+  "url": "https://www.prsu.ac.in/",
+  "city": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "follow": true,
+  "verified": false,
+  "note": "Server uses outdated TLS; may fail."
+ },
+ {
+  "name": "Maa Shakumbhari University (Saharanpur)",
+  "url": "https://msuniversity.ac.in/",
+  "city": "Saharanpur",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "follow": true,
+  "verified": false,
+  "note": "Server uses outdated TLS; may fail."
+ },
+ {
+  "name": "Gautam Buddha University (Greater Noida)",
+  "url": "https://www.gbu.ac.in/page/recruitment",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Dr. RMLIMS Lucknow: recruitment",
+  "url": "https://www.drrmlims.ac.in/recruitment",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "Medical",
+  "listing": true,
+  "verified": true
+ },
+ {
+  "name": "Amity University Noida",
+  "url": "https://www.amity.edu/",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "follow": true,
+  "verified": false
+ },
+ {
+  "name": "Sharda University",
+  "url": "https://www.sharda.ac.in/",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "follow": true,
+  "verified": false
+ },
+ {
+  "name": "Galgotias University",
+  "url": "https://galgotiasuniversity.edu.in/",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "follow": true,
+  "verified": false
+ },
+ {
+  "name": "Shiv Nadar University",
+  "url": "https://snu.edu.in/",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "follow": true,
+  "verified": false,
+  "enabled": false,
+  "note": "JavaScript-only site. Check by hand."
+ },
+ {
+  "name": "Bennett University",
+  "url": "https://www.bennett.edu.in/",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "follow": true,
+  "verified": false
+ },
+ {
+  "name": "HNB Garhwal University",
+  "url": "https://www.hnbgu.ac.in/index.php/appointment",
+  "city": "Srinagar (Garhwal)",
+  "state": "Uttarakhand",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Kumaun University (Nainital)",
+  "url": "https://api.kunainital.ac.in/api/recruitments",
+  "city": "Nainital",
+  "state": "Uttarakhand",
+  "type": "State",
+  "json": true,
+  "page": "https://www.kunainital.ac.in/events/recruitments",
+  "note": "Site is a JavaScript app; this is the API behind its Recruitments page.",
+  "verified": true
+ },
+ {
+  "name": "Doon University",
+  "url": "https://www.doonuniversity.ac.in/recruitment",
+  "city": "Dehradun",
+  "state": "Uttarakhand",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Sri Dev Suman Uttarakhand University",
+  "url": "https://www.sdsuv.ac.in/api/job-openings",
+  "city": "Tehri",
+  "state": "Uttarakhand",
+  "type": "State",
+  "json": true,
+  "note": "Site is a JavaScript app; this is the API behind its Job Openings page.",
+  "verified": true
+ },
+ {
+  "name": "Central University of Haryana",
+  "urls": [
+   "https://www.cuh.ac.in/cuh-jobs.aspx",
+   "https://www.cuh.ac.in/vacancy-positions.aspx"
+  ],
+  "city": "Mahendragarh",
+  "state": "Haryana",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Chaudhary Devi Lal University (Sirsa)",
+  "url": "https://www.cdlu.ac.in/index.php/recruitment.html",
+  "city": "Sirsa",
+  "state": "Haryana",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Panjab University (Chandigarh)",
+  "url": "https://jobs.puchd.ac.in/list-jobs.php",
+  "city": "Chandigarh",
+  "state": "Chandigarh",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Central University of Punjab",
+  "urls": [
+   "https://www.cup.edu.in/jobs-cup.php",
+   "https://www.cup.edu.in/other-jobs.php"
+  ],
+  "city": "Bathinda",
+  "state": "Punjab",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Punjabi University (Patiala)",
+  "url": "https://www.punjabiuniversity.ac.in/Pages/Pages.aspx?dsenc=%E0%A8%96%E0%A8%BE%E0%A8%B2%E0%A9%80%20%E0%A8%85%E0%A8%B8%E0%A8%BE%E0%A8%AE%E0%A9%80%E0%A8%86%E0%A8%82%20Vacancies",
+  "city": "Patiala",
+  "state": "Punjab",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Guru Nanak Dev University (Amritsar)",
+  "url": "https://digital.gndu.ac.in/Career-with-us.aspx",
+  "city": "Amritsar",
+  "state": "Punjab",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Central University of Himachal Pradesh",
+  "url": "https://www.cuhimachal.ac.in/index.php/job",
+  "city": "Dharamshala",
+  "state": "Himachal Pradesh",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Central University of Jammu",
+  "url": "https://www.cujammu.ac.in/en/viewAllJobs/",
+  "city": "Jammu",
+  "state": "Jammu & Kashmir",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "University of Jammu",
+  "url": "https://www.jammuuniversity.ac.in/",
+  "city": "Jammu",
+  "state": "Jammu & Kashmir",
+  "type": "State",
+  "follow": true,
+  "verified": true
+ },
+ {
+  "name": "University of Kashmir",
+  "url": "https://www.kashmiruniversity.net/jobs.aspx",
+  "city": "Srinagar",
+  "state": "Jammu & Kashmir",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Central University of Rajasthan",
+  "url": "https://www.curaj.ac.in/acts/recruitments",
+  "city": "Ajmer",
+  "state": "Rajasthan",
+  "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "University of Rajasthan (Jaipur)",
+  "url": "https://www.uniraj.ac.in/index.php?mid=196&cirid=1",
+  "city": "Jaipur",
+  "state": "Rajasthan",
+  "type": "State",
+  "verified": true
+ },
+ {
+  "name": "Mohanlal Sukhadia University (Udaipur)",
+  "url": "https://www.mlsu.ac.in/",
+  "city": "Udaipur",
+  "state": "Rajasthan",
+  "type": "State",
+  "follow": true,
+  "verified": false,
+  "note": "Server uses outdated TLS; may fail."
+ },
+ {
+  "name": "UP Education Service Selection Commission (aided college Asst. Professors)",
+  "url": "https://upessc.up.gov.in/Home/Advertisment",
+  "city": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "type": "Commission",
+  "verified": true
+ },
+ {
+  "name": "Haryana Public Service Commission",
+  "url": "https://hpsc.gov.in/en-us/Instructions",
+  "city": "Panchkula",
+  "state": "Haryana",
+  "type": "Commission",
+  "verified": true
+ },
+ {
+  "name": "Rajasthan Public Service Commission",
+  "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA",
+  "city": "Ajmer",
+  "state": "Rajasthan",
+  "type": "Commission",
+  "verified": true
+ },
+ {
+  "name": "Banaras Hindu University",
+  "url": "https://www.bhu.ac.in/Site/Home/1_2_7047_Main-Site",
+  "city": "Varanasi",
+  "state": "Uttar Pradesh",
+  "type": "Central",
+  "enabled": false,
+  "verified": false,
+  "note": "Notices load through a protected JavaScript API. Check by hand."
+ },
+ {
+  "name": "Central University of Kashmir",
+  "url": "https://www.cukashmir.ac.in/",
+  "city": "Ganderbal",
+  "state": "Jammu & Kashmir",
+  "type": "Central",
+  "enabled": false,
+  "verified": false,
+  "note": "JavaScript-only site. Check by hand."
+ },
+ {
+  "name": "Delhi Technological University",
+  "url": "https://dtu.ac.in/",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "State",
+  "enabled": false,
+  "verified": false,
+  "note": "Blocks automated requests (HTTP 403). Check by hand."
+ },
+ {
+  "name": "Kurukshetra University",
+  "url": "https://kuk.ac.in/",
+  "city": "Kurukshetra",
+  "state": "Haryana",
+  "type": "State",
+  "enabled": false,
+  "verified": false,
+  "note": "Blocks automated requests (HTTP 403). Check by hand."
+ },
+ {
+  "name": "Maharshi Dayanand University (Rohtak)",
+  "url": "https://mdu.ac.in/",
+  "city": "Rohtak",
+  "state": "Haryana",
+  "type": "State",
+  "enabled": false,
+  "verified": false,
+  "note": "JavaScript-only site. Check by hand."
+ },
+ {
+  "name": "Himachal Pradesh University",
+  "url": "https://hpu.ac.in/",
+  "city": "Shimla",
+  "state": "Himachal Pradesh",
+  "type": "State",
+  "enabled": false,
+  "verified": false,
+  "note": "Blocks automated requests (HTTP 403). Check by hand."
+ },
+ {
+  "name": "Jai Narain Vyas University (Jodhpur)",
+  "url": "https://jnvu.co.in/",
+  "city": "Jodhpur",
+  "state": "Rajasthan",
+  "type": "State",
+  "enabled": false,
+  "verified": false,
+  "note": "Blocks automated requests (HTTP 403). Check by hand."
+ },
+ {
+  "name": "UP Public Service Commission",
+  "url": "https://uppsc.up.nic.in/",
+  "city": "Prayagraj",
+  "state": "Uttar Pradesh",
+  "type": "Commission",
+  "enabled": false,
+  "verified": false,
+  "note": "JavaScript-only site. Check by hand."
+ }
+]
