@@ -7,104 +7,167 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f1;--panel:#fff;--ink:#0f2a2e;--mute:#566b6e;--line:#cfdad9;--accent:#0b6e7f;--accent-ink:#fff;--new:#e0a100;--warn:#9a5b00;
+:root{--bg:#eef2f1;--panel:#fff;--ink:#0f2a2e;--mute:#566b6e;--line:#cfdad9;--accent:#0b6e7f;--accent-ink:#fff;--new:#e0a100;--warn:#9a5b00;--bad:#b3261e;
 --sans:"Bricolage Grotesque",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1819;--panel:#132426;--ink:#e6f0ef;--mute:#93a9ab;--line:#26403f;--accent:#4fc1d3;--accent-ink:#06191c;--new:#f2c230;--warn:#f0b255}}
+@media(prefers-color-scheme:dark){:root{--bg:#0c1819;--panel:#132426;--ink:#e6f0ef;--mute:#93a9ab;--line:#26403f;--accent:#4fc1d3;--accent-ink:#06191c;--new:#f2c230;--warn:#f0b255;--bad:#ff8a80}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 var(--serif)}
-.wrap{max-width:920px;margin:0 auto;padding:32px 20px 64px}
-h1{font:700 clamp(28px,5vw,44px)/1.1 var(--sans);margin:0 0 6px;letter-spacing:-.01em}
-.sub{color:var(--mute);margin:0 0 24px;font-size:15px}
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
-.chip,select,input[type=search]{font:500 14px var(--sans);border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:999px;padding:7px 14px;cursor:pointer}
-input[type=search]{border-radius:8px;cursor:text;min-width:200px;flex:1}
+.wrap{max-width:980px;margin:0 auto;padding:28px 20px 64px}
+h1{font:700 clamp(26px,4.5vw,40px)/1.1 var(--sans);margin:0 0 6px;letter-spacing:-.01em}
+.sub{color:var(--mute);margin:0 0 20px;font-size:15px}
+.sub b{color:var(--ink);font-weight:600}
+
+/* tabs */
+.tabs{display:flex;gap:4px;border-bottom:2px solid var(--line);margin-bottom:16px}
+.tab{font:600 16px var(--sans);background:none;border:0;border-bottom:3px solid transparent;margin-bottom:-2px;color:var(--mute);padding:10px 16px;cursor:pointer}
+.tab[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.tab .n{display:inline-block;min-width:24px;margin-left:6px;padding:0 7px;border-radius:999px;background:var(--line);color:var(--ink);font:600 13px/22px var(--sans);text-align:center}
+.tab[aria-selected=true] .n{background:var(--accent);color:var(--accent-ink)}
+
+/* filters */
+.filters{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:14px}
+.frow{display:grid;grid-template-columns:2fr repeat(4,1fr);gap:10px}
+.field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.field label{font:600 12px var(--sans);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+select,input[type=search]{font:500 15px var(--sans);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:8px 10px;width:100%;min-width:0}
+.toggles{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.chip{font:500 14px var(--sans);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 13px;cursor:pointer}
 .chip[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.reset{margin-left:auto;font:500 14px var(--sans);background:none;border:0;color:var(--accent);text-decoration:underline;cursor:pointer}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.count{font:500 14px var(--sans);color:var(--mute);margin:14px 0 6px}
+@media(max-width:760px){.frow{grid-template-columns:1fr 1fr}.frow .field:first-child{grid-column:1/-1}}
+
+.count{font:500 14px var(--sans);color:var(--mute);margin:4px 0 6px}
+h3{font:600 13px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:20px 0 8px}
 .row{display:grid;grid-template-columns:84px 1fr auto;gap:18px;align-items:start;background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:6px;padding:16px 18px;margin-bottom:10px}
 .row.possible{border-left-color:var(--warn)}
-.age{font:700 30px/1 var(--sans)}.age small{display:block;font:500 12px var(--sans);color:var(--mute);margin-top:6px}
+.age{font:700 28px/1 var(--sans)}.age small{display:block;font:500 12px var(--sans);color:var(--mute);margin-top:6px}
 .t{margin:0 0 6px;font-weight:600}
-.meta{font:500 13px var(--sans);color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 14px}
+.meta{font:500 13px var(--sans);color:var(--mute);display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 .tag{border-radius:4px;padding:1px 7px;border:1px solid var(--line)}
 .tag.new{background:var(--new);border-color:var(--new);color:#2a1d00;font-weight:700}
-.tag.chk{color:var(--warn);border-color:var(--warn)}
-.open{font:600 14px var(--sans);text-decoration:none;background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:8px;white-space:nowrap}
-.empty{padding:20px 0;color:var(--mute)}
-h2{font:700 24px/1.2 var(--sans);margin:34px 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
-h2 .n{font:500 15px var(--sans);color:var(--mute)}
-h3{font:600 14px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+.tag.prio{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
 .tag.dl{font-weight:700;color:var(--ink);border-color:var(--ink)}
 .tag.ur{color:var(--accent);border-color:var(--accent);font-weight:700}
-.tag.prio{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
-details{margin-top:28px;font:14px var(--sans);color:var(--mute)}summary{cursor:pointer}
-details li{margin:4px 0}.bad{color:var(--warn)}
+.tag.chk{color:var(--warn);border-color:var(--warn)}
+.open{font:600 14px var(--sans);text-decoration:none;background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:8px;white-space:nowrap}
+.empty{padding:28px 0;color:var(--mute)}
 @media(max-width:620px){.row{grid-template-columns:62px 1fr}.open{grid-column:2;justify-self:start}}
+
+/* sources tab */
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 14px;font:500 14px var(--sans);color:var(--mute)}
+.stat b{display:block;font:700 24px/1.1 var(--sans);color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden;font:14px var(--sans)}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--mute);background:var(--bg)}
+td.ok{color:var(--accent);font-weight:600}td.fail{color:var(--bad);font-weight:600}
+td a{color:var(--ink)}
+.note{font:13px var(--sans);color:var(--mute);margin-top:10px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <main class="wrap">
   <h1>Assistant Professor (English) vacancies</h1>
-  <p class="sub" id="sub">Central and state universities in North India. Loading…</p>
-  <div class="bar" id="cities" role="group" aria-label="State"></div>
-  <div class="bar">
-    <input type="search" id="q" placeholder="Search college or post" aria-label="Search notices">
-    <select id="days" aria-label="Posted within">
-      <option value="30">Last 30 days</option><option value="90" selected>Last 90 days</option><option value="9999">All notices</option>
-    </select>
-    <select id="type" aria-label="Type of institution"><option value="">All institutions</option></select>
-    <select id="cat" aria-label="Reservation category">
-      <option value="open" selected>Open to General (UR)</option><option value="ur">UR seats confirmed</option><option value="all">All categories</option>
-    </select>
-    <button class="chip" id="tier" aria-pressed="false">Confirmed English only</button>
-    <button class="chip" id="newonly" aria-pressed="false">New this week</button>
-    <button class="chip" id="prio" aria-pressed="false">Priority cities only</button>
+  <p class="sub" id="sub">Loading…</p>
+
+  <div class="tabs" role="tablist" aria-label="Sections">
+    <button class="tab" role="tab" id="t-gov" aria-selected="true" aria-controls="p-list" data-tab="gov">Government <span class="n" id="n-gov">0</span></button>
+    <button class="tab" role="tab" id="t-priv" aria-selected="false" aria-controls="p-list" data-tab="priv">Private <span class="n" id="n-priv">0</span></button>
+    <button class="tab" role="tab" id="t-src" aria-selected="false" aria-controls="p-src" data-tab="src">Sources checked <span class="n" id="n-src">0</span></button>
   </div>
-  <p class="count" id="count"></p>
-  <section aria-labelledby="h-pub"><h2 id="h-pub">Government universities &amp; commissions <span class="n" id="n-pub"></span></h2><div id="list"></div></section>
-  <section aria-labelledby="h-priv"><h2 id="h-priv">Private universities <span class="n" id="n-priv"></span></h2><div id="list-priv"></div></section>
-  <details id="health"><summary>Sources checked</summary><ul id="src"></ul></details>
+
+  <section id="p-list" role="tabpanel">
+    <div class="filters">
+      <div class="frow">
+        <div class="field"><label for="q">Search</label><input type="search" id="q" placeholder="University, college or city"></div>
+        <div class="field"><label for="state">State</label><select id="state"><option value="">All states</option></select></div>
+        <div class="field"><label for="cat">Category</label>
+          <select id="cat"><option value="open">Open to General (UR)</option><option value="ur">UR seats confirmed</option><option value="all">All categories</option></select></div>
+        <div class="field"><label for="days">Posted within</label>
+          <select id="days"><option value="30">Last 30 days</option><option value="60">Last 60 days</option><option value="9999" selected>Any time</option></select></div>
+        <div class="field" id="f-type"><label for="type">Institution</label><select id="type"><option value="">All government</option></select></div>
+      </div>
+      <div class="toggles">
+        <button class="chip" id="prio" aria-pressed="false">Priority cities only</button>
+        <button class="chip" id="newonly" aria-pressed="false">New this week</button>
+        <button class="chip" id="unread" aria-pressed="false" title="Scanned PDFs for teaching posts the scraper could not read. The subject may not be English.">Include unreadable notices</button>
+        <button class="reset" id="reset">Reset filters</button>
+      </div>
+    </div>
+    <p class="count" id="count"></p>
+    <div id="list"></div>
+  </section>
+
+  <section id="p-src" role="tabpanel" hidden>
+    <div class="stats" id="stats"></div>
+    <table><thead><tr><th>Source</th><th>State</th><th>Status</th><th>Details</th></tr></thead><tbody id="srcrows"></tbody></table>
+    <p class="note">Sources that fail three days running send a Telegram alert. Some universities (BHU, DTU, Kurukshetra, MDU, HPU, Shiv Nadar, Manav Rachna, Integral and others) block automated reading; check those by hand. See <code>sources.json</code>.</p>
+  </section>
 </main>
 <script>
-const $=s=>document.querySelector(s), S={city:"All",type:"",cat:"open",tier:false,newonly:false,prio:false,days:90,q:""};
-const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const $=s=>document.querySelector(s);
+const DEF={tab:"gov",q:"",state:"",cat:"open",days:9999,type:"",prio:false,newonly:false,unread:false};
+let S={...DEF}, DB;
+const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day=d=>d?new Date(d+"T00:00:00"):null, now=new Date();
 const age=i=>Math.max(0,Math.round((now-day(i.posted||i.first_seen))/864e5));
-let DB;
+const fmt=d=>day(d).toLocaleDateString("en-IN",{day:"numeric",month:"short"});
+const isPriv=i=>i.type==="Private";
+
 fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DB=d;init();draw()})
- .catch(()=>{$("#list").innerHTML='<p class="empty">Couldn’t load data/jobs.json. Open this page through GitHub Pages or run <code>python -m http.server</code> in the folder. Double-clicking the file won’t work.</p>';$("#sub").textContent=""});
+ .catch(()=>{$("#list").innerHTML='<p class="empty">Couldn’t load data/jobs.json. Open this page through GitHub Pages or run <code>python -m http.server</code> in the folder.</p>';$("#sub").textContent=""});
+
 function init(){
-  const items=Object.values(DB.items), uniq=k=>[...new Set(items.map(i=>i[k]).filter(Boolean))].sort();
-  $("#cities").innerHTML=["All",...uniq("state")].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
-  $("#type").innerHTML+=uniq("type").filter(t=>t!=="Private").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"":" universities"}</option>`).join("");
-  $("#type").onchange=e=>{S.type=e.target.value;draw()};
-  $("#cat").onchange=e=>{S.cat=e.target.value;draw()};
-  $("#cities").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.city=b.dataset.c;document.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
-  $("#q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
-  $("#days").onchange=e=>{S.days=+e.target.value;draw()};
-  for(const [id,k] of [["tier","tier"],["newonly","newonly"],["prio","prio"]])$("#"+id).onclick=e=>{S[k]=!S[k];e.target.setAttribute("aria-pressed",S[k]);draw()};
+  const items=Object.values(DB.items), uniq=(arr,k)=>[...new Set(arr.map(i=>i[k]).filter(Boolean))].sort();
+  $("#state").innerHTML+=uniq(items,"state").map(s=>`<option>${esc(s)}</option>`).join("");
+  $("#type").innerHTML+=uniq(items.filter(i=>!isPriv(i)),"type").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"s":" universities"}</option>`).join("");
   const u=DB.updated?new Date(DB.updated).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"not yet run";
-  const n=Object.keys(DB.sources).length;
-  $("#sub").textContent=`Central, state and major private universities and commissions across North India (${n} sources). Priority: Delhi NCR (Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Sonipat), Lucknow, Meerut. Updated every morning; last check ${u}.`;
-  $("#src").innerHTML=Object.entries(DB.sources).sort((a,b)=>a[1].ok-b[1].ok||a[0].localeCompare(b[0])).map(([n,s])=>`<li class="${s.ok?"":"bad"}">${esc(n)}: ${s.ok?`${s.links} notice links read`:"failed ("+esc(s.error)+")"}${s.verified?"":" (page not yet verified)"}</li>`).join("")||"<li>No check has run yet.</li>";
+  $("#sub").innerHTML=`Open Assistant Professor posts in English at government and major private universities in North India. <b>Priority cities:</b> Delhi NCR (Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Sonipat), Lucknow, Meerut. Last checked ${esc(u)}.`;
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{S.tab=b.dataset.tab;draw()});
+  $("#q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
+  for(const k of ["state","cat","type"])$("#"+k).onchange=e=>{S[k]=e.target.value;draw()};
+  $("#days").onchange=e=>{S.days=+e.target.value;draw()};
+  for(const k of ["prio","newonly","unread"])$("#"+k).onclick=()=>{S[k]=!S[k];draw()};
+  $("#reset").onclick=()=>{S={...DEF,tab:S.tab};$("#q").value="";for(const k of ["state","cat","type"])$("#"+k).value=S[k];$("#days").value=S.days;draw()};
+  drawSources();
+}
+
+function pass(i){
+  return (S.unread||i.tier==="english")&&(!S.state||i.state===S.state)&&
+    (S.cat==="all"||(S.cat==="ur"?i.category==="general":i.category!=="reserved"))&&age(i)<=S.days&&
+    (!S.prio||i.priority)&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&
+    (!S.q||`${i.title} ${i.source} ${i.city} ${i.state}`.toLowerCase().includes(S.q));
 }
 function card(i){const a=age(i),fresh=(now-day(i.first_seen))/864e5<=3&&DB.meta.ran;
-  return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${day(i.posted||i.first_seen).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</small></div>
-  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}${i.deadline?`<span class="tag dl">Apply by ${day(i.deadline).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</span>`:""}${i.category==="general"?'<span class="tag ur">UR seats</span>':i.category==="reserved"?'<span class="tag chk">Reserved categories only</span>':""}<span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span><span>${esc(i.source)}</span>${i.tier==="english"?"":'<span class="tag chk">Check notice: English not confirmed</span>'}</div></div>
+  return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${fmt(i.posted||i.first_seen)}</small></div>
+  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}${i.deadline?`<span class="tag dl">Apply by ${fmt(i.deadline)}</span>`:""}${i.category==="general"?'<span class="tag ur">UR seats</span>':i.category==="reserved"?'<span class="tag chk">Reserved categories only</span>':""}${i.tier==="english"?"":'<span class="tag chk">Unreadable: check subject</span>'}<span>${esc(i.source)}</span><span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span></div></div>
   <a class="open" href="${esc(i.url)}" target="_blank" rel="noopener">Open notice</a></article>`}
-function group(list){
-  if(!list.length)return '<p class="empty">Nothing matches these filters right now.</p>';
-  const p=list.filter(i=>i.priority), o=list.filter(i=>!i.priority);
-  return (p.length?`<h3>Priority cities (${p.length})</h3>`+p.map(card).join(""):"")+(o.length?`<h3>Other cities (${o.length})</h3>`+o.map(card).join(""):"");
-}
+
 function draw(){
-  const all=Object.values(DB.items).filter(i=>(S.city==="All"||(i.state||i.city)===S.city)&&(!S.tier||i.tier==="english")&&age(i)<=S.days&&
-    (!S.prio||i.priority)&&(S.cat==="all"||(S.cat==="ur"?i.category==="general":i.category!=="reserved"))&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&(!S.q||(i.title+i.source+i.city).toLowerCase().includes(S.q)))
-    .sort((a,b)=>(b.tier==="english")-(a.tier==="english")||day(b.posted||b.first_seen)-day(a.posted||a.first_seen));
-  const priv=all.filter(i=>i.type==="Private"), pub=all.filter(i=>i.type!=="Private"&&(!S.type||i.type===S.type));
-  $("#count").textContent=`${pub.length+priv.length} notice${pub.length+priv.length===1?"":"s"}`;
-  $("#n-pub").textContent=`(${pub.length})`; $("#n-priv").textContent=`(${priv.length})`;
-  $("#list").innerHTML=group(pub); $("#list-priv").innerHTML=group(priv);
+  document.querySelectorAll(".tab").forEach(b=>b.setAttribute("aria-selected",b.dataset.tab===S.tab));
+  for(const k of ["prio","newonly","unread"])$("#"+k).setAttribute("aria-pressed",S[k]);
+  const src=S.tab==="src"; $("#p-list").hidden=src; $("#p-src").hidden=!src;
+  const all=Object.values(DB.items).filter(pass);
+  const gov=all.filter(i=>!isPriv(i)&&(!S.type||i.type===S.type)), priv=all.filter(isPriv);
+  $("#n-gov").textContent=gov.length; $("#n-priv").textContent=priv.length;
+  if(src)return;
+  $("#f-type").hidden=S.tab==="priv";
+  const list=(S.tab==="gov"?gov:priv).sort((a,b)=>day(b.posted||b.first_seen)-day(a.posted||a.first_seen));
+  const hidden=Object.values(DB.items).filter(i=>(S.tab==="gov")!==isPriv(i)&&i.tier!=="english").length;
+  $("#count").textContent=`${list.length} notice${list.length===1?"":"s"}`+(!S.unread&&hidden?` · ${hidden} unreadable notice${hidden===1?"":"s"} hidden`:"");
+  if(!list.length){$("#list").innerHTML='<p class="empty">No open notices match these filters. Try “Reset filters” or “Include unreadable notices”.</p>';return}
+  const p=list.filter(i=>i.priority), o=list.filter(i=>!i.priority);
+  $("#list").innerHTML=(p.length?`<h3>Priority cities · ${p.length}</h3>`+p.map(card).join(""):"")+(o.length?`<h3>Other cities · ${o.length}</h3>`+o.map(card).join(""):"");
+}
+
+function drawSources(){
+  const rows=Object.entries(DB.sources).sort((a,b)=>a[1].ok-b[1].ok||a[0].localeCompare(b[0]));
+  const ok=rows.filter(r=>r[1].ok).length;
+  $("#n-src").textContent=rows.length;
+  $("#stats").innerHTML=`<div class="stat"><b>${rows.length}</b>sources checked</div><div class="stat"><b>${ok}</b>read fine</div><div class="stat"><b>${rows.length-ok}</b>failed today</div>`;
+  $("#srcrows").innerHTML=rows.map(([n,s])=>`<tr><td><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(n)}</a></td><td>${esc(s.state)}</td><td class="${s.ok?"ok":"fail"}">${s.ok?"OK":"Failed"}</td><td>${s.ok?`${s.links} notice links read`:esc(s.error)}</td></tr>`).join("")||'<tr><td colspan="4">No check has run yet.</td></tr>';
 }
 </script>
 </body>

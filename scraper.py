@@ -37,7 +37,18 @@ ENG = re.compile(r"\benglish\b|\bELT\b|communicative english|communication skill
 ENG_NOISE = re.compile(r"(hindi|हिन्दी|हिंदी)[\s\W]{0,4}(and|or|एवं|या|अथवा)?[\s\W]{0,4}english|"
                        r"english[\s\W]{0,4}(and|or)?[\s\W]{0,4}(hindi|हिन्दी|हिंदी)|language\W{0,3}english|"
                        r"kb\W{0,4}english|english version|in english|english medium|\(english\)\s*$|english\s*-\s*click|"
-                       r"english\s*(language)?\s*(proficiency|knowledge)|(read|write|speak)(,| and| or)* english", re.I)
+                       r"english\s*(language)?\s*(proficiency|knowledge)|(read|write|speak)(,| and| or)* english|"
+                       r"english (typing|stenograph|shorthand)|typing[^.]{0,40}english|knowledge of english|"
+                       r"english and modern european languages|english newspaper|english daily", re.I)
+# posts that are not Assistant Professor
+NON_AP_POST = re.compile(r"registrar|controller|finance officer|librarian|library|section officer|officer|director|"
+                         r"\bdean\b|vice[- ]chancellor|principal|consultant|mentor|academic associate|coordinator|"
+                         r"coach|counsell?or|clerk|steno|typist|driver|technician|lab(oratory)? (assistant|attendant)|"
+                         r"warden|engineer|manager|accountant|auditor|security|nurse|pharmacist|medical|"
+                         r"कुलसचिव|परीक्षा नियंत्रक|वित्त अधिकारी|पुस्तकालय", re.I)
+# context showing English is the subject of a teaching post
+SUBJECT_CTX = re.compile(r"assistant\s*prof|asst\.?\s*prof|guest|lecturer|faculty|teacher|department|deptt?\.|subject|"
+                         r"discipline|विषय|विभाग|सहायक आचार्य|प्रवक्ता", re.I)
 # a teaching post must be involved
 TEACH = re.compile(r"professor|lecturer|faculty|teacher|teaching|guest|atithi|adjunct|visiting|tutor|"
                    r"प्रोफेसर|प्राध्यापक|आचार्य|सहायक आचार्य|शिक्षक|प्रवक्ता|अतिथि", re.I)
@@ -273,6 +284,8 @@ def dates_in(s, url_mode=False):
     found += [_mk(y, MONTHS[m[:3].lower()], d) for d, m, y in D_TXT1.findall(s)]
     found += [_mk(y, MONTHS[m[:3].lower()], d) for m, d, y in D_TXT2.findall(s)]
     if url_mode:
+        for n in re.findall(r"(?<![\d])(\d{6})(?:\d{6})?(?!\d)", s):
+            found.append(_mk(n[4:], n[2:4], n[:2]))          # DDMMYY (+ HHMMSS)
         for n in D_URL8.findall(s):
             found += [_mk(n[:4], n[4:6], n[6:]), _mk(n[4:], n[2:4], n[:2])]   # YYYYMMDD or DDMMYYYY
     return [d for d in found if d]
@@ -296,6 +309,16 @@ def stale_by_year(title, url):
 
 def is_english(s):
     return bool(ENG.search(ENG_NOISE.sub(" ", s or "")))
+
+
+def english_post_in(text):
+    """English appears in the text as the subject of a teaching post (not just anywhere in the PDF)."""
+    t = ENG_NOISE.sub(" ", text or "")
+    for m in ENG.finditer(t):
+        w = t[max(0, m.start() - 200):m.end() + 200]
+        if SUBJECT_CTX.search(w) and not NON_AP_POST.search(t[max(0, m.start() - 60):m.end() + 60]):
+            return True
+    return False
 
 
 def doc_text(sess, url):
@@ -391,8 +414,13 @@ def evaluate(title, url, text, src):
     # only Professor / Associate Professor (no Assistant Professor or guest/contract post): not wanted
     if SENIOR_ONLY.search(title) and not ROLE_AP.search(title):
         return None
-    if is_english(title) or is_english(text):
+    # posts that are not Assistant Professor (Registrar, Librarian, Consultant, Academic Associate ...)
+    if NON_AP_POST.search(title) and not ROLE_AP.search(title):
+        return None
+    if is_english(title):
         return "english" if TEACH.search(both) else None
+    if english_post_in(text) and (ROLE_AP.search(title) or ROLE_AP.search(text or "") or src.get("listing")):
+        return "english"
     unreadable = not (text or "").strip()
     if (unreadable and DOC.search(url) and not NEG_POSSIBLE.search(title) and not FOLLOWUP.search(title)
             and not OTHER_SUBJ.search(title) and (src.get("listing") or TEACH.search(title))):
