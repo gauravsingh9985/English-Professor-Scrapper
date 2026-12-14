@@ -223,7 +223,7 @@
  {
   "name": "Gautam Buddha University (Greater Noida)",
   "url": "https://www.gbu.ac.in/page/recruitment",
-  "city": "Noida",
+  "city": "Greater Noida",
   "state": "Uttar Pradesh",
   "type": "State",
   "verified": true
@@ -236,53 +236,6 @@
   "type": "Medical",
   "listing": true,
   "verified": true
- },
- {
-  "name": "Amity University Noida",
-  "url": "https://www.amity.edu/",
-  "city": "Noida",
-  "state": "Uttar Pradesh",
-  "type": "Private",
-  "follow": true,
-  "verified": false
- },
- {
-  "name": "Sharda University",
-  "url": "https://www.sharda.ac.in/",
-  "city": "Noida",
-  "state": "Uttar Pradesh",
-  "type": "Private",
-  "follow": true,
-  "verified": false
- },
- {
-  "name": "Galgotias University",
-  "url": "https://galgotiasuniversity.edu.in/",
-  "city": "Noida",
-  "state": "Uttar Pradesh",
-  "type": "Private",
-  "follow": true,
-  "verified": false
- },
- {
-  "name": "Shiv Nadar University",
-  "url": "https://snu.edu.in/",
-  "city": "Noida",
-  "state": "Uttar Pradesh",
-  "type": "Private",
-  "follow": true,
-  "verified": false,
-  "enabled": false,
-  "note": "JavaScript-only site. Check by hand."
- },
- {
-  "name": "Bennett University",
-  "url": "https://www.bennett.edu.in/",
-  "city": "Noida",
-  "state": "Uttar Pradesh",
-  "type": "Private",
-  "follow": true,
-  "verified": false
  },
  {
   "name": "HNB Garhwal University",
@@ -330,6 +283,14 @@
   "city": "Mahendragarh",
   "state": "Haryana",
   "type": "Central",
+  "verified": true
+ },
+ {
+  "name": "Gurugram University",
+  "url": "https://gurugramuniversity.ac.in/allNotifications/recruitmentNotice/index.php",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "type": "State",
   "verified": true
  },
  {
@@ -433,6 +394,149 @@
   "follow": true,
   "verified": false,
   "note": "Server uses outdated TLS; may fail."
+ },
+ {
+  "name": "Amity University (Noida)",
+  "url": "https://www.amity.edu/career_amity.aspx",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Amity University Gurugram",
+  "url": "https://www.amity.edu/gurugram/careers",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Amity University Lucknow",
+  "url": "https://www.amity.edu/lucknow/careers.aspx",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Sharda University",
+  "url": "https://www.sharda.ac.in/about/career",
+  "city": "Greater Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Galgotias University",
+  "url": "https://www.galgotiasuniversity.edu.in/p/career",
+  "city": "Greater Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Bennett University",
+  "url": "https://www.bennett.edu.in/career/",
+  "city": "Greater Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "JIIT Noida",
+  "url": "https://www.jiit.ac.in/careers?type=Teaching%20Staff",
+  "city": "Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "BML Munjal University",
+  "url": "https://www.bmu.edu.in/careers/faculty-recruitments/",
+  "city": "Gurugram",
+  "state": "Haryana",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Ashoka University",
+  "url": "https://careers.ashoka.edu.in/",
+  "city": "Sonipat",
+  "state": "Haryana",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true,
+  "note": "Careers site uses outdated TLS; may fail."
+ },
+ {
+  "name": "O.P. Jindal Global University",
+  "url": "https://jgu.edu.in/careers",
+  "city": "Sonipat",
+  "state": "Haryana",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Jamia Hamdard",
+  "url": "https://jamiahamdard.edu/UserPanel/TenderList.aspx?tc=career",
+  "city": "Delhi",
+  "state": "Delhi",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true,
+  "note": "Slow server; may time out."
+ },
+ {
+  "name": "Swami Vivekanand Subharti University",
+  "url": "https://subharti.org/job-opportunities-subharti-university-india.php",
+  "city": "Meerut",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true
+ },
+ {
+  "name": "Shiv Nadar University",
+  "url": "https://snu.edu.in/",
+  "city": "Greater Noida",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true,
+  "enabled": false,
+  "note": "JavaScript-only site. Check by hand."
+ },
+ {
+  "name": "Manav Rachna University",
+  "url": "https://manavrachna.edu.in/careers",
+  "city": "Faridabad",
+  "state": "Haryana",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true,
+  "enabled": false,
+  "note": "Jobs are on a JavaScript portal (HRone). Check by hand."
+ },
+ {
+  "name": "Integral University",
+  "url": "https://www.iul.ac.in/",
+  "city": "Lucknow",
+  "state": "Uttar Pradesh",
+  "type": "Private",
+  "text_scan": true,
+  "verified": true,
+  "enabled": false,
+  "note": "JavaScript-only site. Check by hand."
  },
  {
   "name": "UP Education Service Selection Commission (aided college Asst. Professors)",

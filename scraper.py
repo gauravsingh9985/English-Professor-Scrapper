@@ -74,6 +74,17 @@ OTHER_SUBJ = re.compile(r"hindi|sanskrit|punjabi|urdu|persian|arabic|french|germ
                         r"political|sociology|psychology|philosophy|journalism|mass comm|tourism|yoga|design|textile|"
                         r"statistics|pharma|nursing|medicine|agricultur|social work|library|home science|environment|"
                         r"geology|anthropology|defence|education\b|b\.?ed|m\.?ed|unani|ayurved", re.I)
+# the post wanted: Assistant Professor (incl. guest / contractual / ad-hoc engagements at that level)
+ROLE_AP = re.compile(r"assistant\s*prof|asst\.?\s*prof|guest|contract|ad[- ]?hoc|part[- ]?time|visiting|lecturer|"
+                     r"teaching (assistant|associate|positions?|posts?)|faculty (positions?|posts?|recruitment)|"
+                     r"various (teaching )?posts|सहायक (आचार्य|प्राध्यापक|प्रोफेसर)|अतिथि|प्रवक्ता|संविदा", re.I)
+SENIOR_ONLY = re.compile(r"\b(associate\s+)?professors?\b|\bprof\.?\s|(सह-?\s*)?आचार्य|प्रोफेसर", re.I)
+# private careers pages often list posts as text: "Assistant Professor – English"
+AP_ENGLISH = re.compile(r"(assistant|asst\.?)\s*prof\w*[^.|\n]{0,60}?\benglish\b|\benglish\b[^.|\n]{0,40}?(assistant|asst\.?)\s*prof\w*|"
+                        r"faculty\s*(positions?|openings?|members?)?\s*(in|for|[-–:])\s*english\b", re.I)
+# Delhi NCR, Lucknow, Meerut
+PRIORITY_CITIES = re.compile(r"\b(new delhi|delhi|noida|greater noida|gautam buddh|gurugram|gurgaon|faridabad|ghaziabad|"
+                             r"sonipat|sonepat|lucknow|meerut)\b", re.I)
 NONTEACH = re.compile(r"\bnon[- ]?teaching\b", re.I)
 TEACH_AND_NON = re.compile(r"\bteaching\s*(and|&|/|,)\s*non[- ]?teaching", re.I)
 # subjects that make an unreadable notice unlikely to be English
@@ -326,6 +337,9 @@ def evaluate(title, url, text, src):
         return None
     if DOC.search(url) and NEG_ALWAYS.search((text or "")[:300]):   # untitled PDF that is really a JRF/project post
         return None
+    # only Professor / Associate Professor (no Assistant Professor or guest/contract post): not wanted
+    if SENIOR_ONLY.search(title) and not ROLE_AP.search(title) and not ROLE_AP.search(text or ""):
+        return None
     if is_english(title) or is_english(text):
         return "english" if TEACH.search(both) else None
     unreadable = not (text or "").strip()
@@ -339,7 +353,7 @@ def evaluate(title, url, text, src):
 def collect_links(sess, src):
     """Fetch the source's page(s); return list of (title, url, in_row, date_hint) and the pages actually read."""
     urls = src.get("urls") or [src["url"]]
-    links, pages, errors = [], [], []
+    links, pages, errors, texts = [], [], [], []
     for u in urls:
         try:
             r = get(sess, u)
@@ -352,6 +366,8 @@ def collect_links(sess, src):
             continue
         found = extract(r.text, r.url)
         links += [(t, h, row, "") for t, h, row in found]
+        if src.get("text_scan"):
+            texts.append((r.url, html_text(r.text)))
         if src.get("follow"):        # homepage: discover the careers/recruitment pages automatically
             seen = set(urls) | {r.url}
             for t, h, _ in found:
@@ -365,20 +381,57 @@ def collect_links(sess, src):
                         sub = get(sess, h)
                         pages.append(sub.url)
                         links += [(a, b, row, "") for a, b, row in extract(sub.text, sub.url)]
+                        if src.get("text_scan"):
+                            texts.append((sub.url, html_text(sub.text)))
                     except Exception:
                         pass
     if not pages:
         raise RuntimeError("; ".join(errors) or "no page could be read")
-    return links, pages, errors
+    return links, pages, errors, texts
+
+
+def text_posts(texts):
+    """'Assistant Professor - English' written on a careers page itself (no separate notice link)."""
+    out = []
+    for page, txt in texts:
+        for m in AP_ENGLISH.finditer(txt):
+            if ENG_NOISE.search(txt[max(0, m.start() - 20):m.end() + 20]):
+                continue
+            st = max(0, m.start() - 60)
+            st = txt.find(" ", st) + 1 if st else 0          # start on a word boundary
+            snippet = norm(txt[st:m.end() + 100]).rsplit(" ", 1)[0]
+            key = re.sub(r"\W+", " ", m.group(0).lower()).strip()
+            out.append((snippet, page, hashlib.sha1(f"{clean_url(page)}|{key}".encode()).hexdigest()[:12]))
+    return out
+
+
+def is_priority(city, title, text=""):
+    return bool(PRIORITY_CITIES.search(city or "") or PRIORITY_CITIES.search(title or ""))
 
 
 def run_source(src, known, skipped, first_time=False):
     """Runs in a worker thread. Returns dict with status and new notices (does not touch the db)."""
     sess = session()
-    links, pages, errors = collect_links(sess, src)
+    links, pages, errors, texts = collect_links(sess, src)
     links.sort(key=lambda l: not is_english(l[0]))      # English in the title: look at these first
     cap = MAX_FETCH_FIRST_RUN if first_time else MAX_FETCH_PER_SOURCE
     seen_ids, new, skip, fetched, dedup = [], [], [], 0, set()
+
+    def add(uid, title, url, tier, posted):
+        new.append({"id": uid, "title": title[:300], "url": url, "source": src["name"],
+                    "city": src.get("city", ""), "state": src.get("state", ""), "type": src.get("type", ""),
+                    "priority": is_priority(src.get("city", ""), title), "tier": tier,
+                    "posted": posted.isoformat() if posted else None,
+                    "first_seen": TODAY.isoformat(), "last_seen": TODAY.isoformat()})
+
+    for snippet, page, uid in text_posts(texts):
+        if uid in dedup:
+            continue
+        dedup.add(uid)
+        seen_ids.append(uid)
+        if uid not in known and uid not in skipped:
+            add(uid, snippet, page, "english", notice_dates(snippet, "")[0])
+
     for title, url, in_row, hint in links:
         if not candidate(title, url, in_row, src):
             continue
@@ -423,10 +476,7 @@ def run_source(src, known, skipped, first_time=False):
             title = requests.utils.unquote(urlsplit(url).path.rsplit("/", 1)[-1]).rsplit(".", 1)[0].replace("_", " ") or title
         if re.search(r"x-amz-signature|[?&]signature=|[?&]expires=", url, re.I):
             url = src.get("page") or pages[0]      # signed link expires in minutes: point at the listing page
-        new.append({"id": uid, "title": title[:300], "url": url, "source": src["name"],
-                    "city": src.get("city", ""), "state": src.get("state", ""), "type": src.get("type", ""),
-                    "tier": tier, "posted": posted.isoformat() if posted else None,
-                    "first_seen": TODAY.isoformat(), "last_seen": TODAY.isoformat()})
+        add(uid, title, url, tier, posted)
     return {"seen": seen_ids, "new": new, "skip": skip, "links": len(seen_ids), "pages": pages, "errors": errors}
 
 
@@ -478,6 +528,7 @@ def main():
         s = by_name.get(it["source"], {})
         it["state"] = it.get("state") or s.get("state", "")
         it["type"] = it.get("type") or s.get("type", "")
+        it["priority"] = is_priority(it.get("city", ""), it.get("title", ""))
     known = set(items)
     new, alerts = [], []
 
@@ -526,11 +577,13 @@ def main():
         json.dump(db, f, indent=1, ensure_ascii=False)
 
     if new:
-        new.sort(key=lambda i: (i["tier"] != "english", i["state"], i["source"]))
-        lines = [f"{len(new)} new English teaching vacancy notice(s):"]
+        new.sort(key=lambda i: (not i.get("priority"), i["type"] == "Private", i["tier"] != "english", i["source"]))
+        lines = [f"{len(new)} new Assistant Professor (English) notice(s):"]
         for it in new:
             flag = "" if it["tier"] == "english" else " (check: English not confirmed)"
-            lines.append(f"\n• {it['title'][:160]}\n  {it['source']}, {it['city']}{flag}\n  {it['url']}")
+            star = "⭐ " if it.get("priority") else ""
+            kind = " [Private]" if it["type"] == "Private" else ""
+            lines.append(f"\n{star}• {it['title'][:160]}\n  {it['source']}{kind}, {it['city']}{flag}\n  {it['url']}")
         telegram("\n".join(lines))
     if alerts:
         telegram("\n".join(alerts))

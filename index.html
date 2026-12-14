@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>English teaching vacancies: North India universities</title>
+<title>Assistant Professor (English) vacancies: North India</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -30,7 +30,11 @@ input[type=search]{border-radius:8px;cursor:text;min-width:200px;flex:1}
 .tag.new{background:var(--new);border-color:var(--new);color:#2a1d00;font-weight:700}
 .tag.chk{color:var(--warn);border-color:var(--warn)}
 .open{font:600 14px var(--sans);text-decoration:none;background:var(--ink);color:var(--bg);padding:9px 14px;border-radius:8px;white-space:nowrap}
-.empty{padding:36px 0;color:var(--mute)}
+.empty{padding:20px 0;color:var(--mute)}
+h2{font:700 24px/1.2 var(--sans);margin:34px 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+h2 .n{font:500 15px var(--sans);color:var(--mute)}
+h3{font:600 14px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+.tag.prio{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
 details{margin-top:28px;font:14px var(--sans);color:var(--mute)}summary{cursor:pointer}
 details li{margin:4px 0}.bad{color:var(--warn)}
 @media(max-width:620px){.row{grid-template-columns:62px 1fr}.open{grid-column:2;justify-self:start}}
@@ -38,7 +42,7 @@ details li{margin:4px 0}.bad{color:var(--warn)}
 </head>
 <body>
 <main class="wrap">
-  <h1>English teaching vacancies</h1>
+  <h1>Assistant Professor (English) vacancies</h1>
   <p class="sub" id="sub">Central and state universities in North India. Loading…</p>
   <div class="bar" id="cities" role="group" aria-label="State"></div>
   <div class="bar">
@@ -49,13 +53,15 @@ details li{margin:4px 0}.bad{color:var(--warn)}
     <select id="type" aria-label="Type of institution"><option value="">All institutions</option></select>
     <button class="chip" id="tier" aria-pressed="false">Confirmed English only</button>
     <button class="chip" id="newonly" aria-pressed="false">New this week</button>
+    <button class="chip" id="prio" aria-pressed="false">Priority cities only</button>
   </div>
   <p class="count" id="count"></p>
-  <div id="list"></div>
+  <section aria-labelledby="h-pub"><h2 id="h-pub">Government universities &amp; commissions <span class="n" id="n-pub"></span></h2><div id="list"></div></section>
+  <section aria-labelledby="h-priv"><h2 id="h-priv">Private universities <span class="n" id="n-priv"></span></h2><div id="list-priv"></div></section>
   <details id="health"><summary>Sources checked</summary><ul id="src"></ul></details>
 </main>
 <script>
-const $=s=>document.querySelector(s), S={city:"All",type:"",tier:false,newonly:false,days:90,q:""};
+const $=s=>document.querySelector(s), S={city:"All",type:"",tier:false,newonly:false,prio:false,days:90,q:""};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day=d=>d?new Date(d+"T00:00:00"):null, now=new Date();
 const age=i=>Math.max(0,Math.round((now-day(i.posted||i.first_seen))/864e5));
@@ -65,27 +71,34 @@ fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DB=d;init(
 function init(){
   const items=Object.values(DB.items), uniq=k=>[...new Set(items.map(i=>i[k]).filter(Boolean))].sort();
   $("#cities").innerHTML=["All",...uniq("state")].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
-  $("#type").innerHTML+=uniq("type").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"":" universities"}</option>`).join("");
+  $("#type").innerHTML+=uniq("type").filter(t=>t!=="Private").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"":" universities"}</option>`).join("");
   $("#type").onchange=e=>{S.type=e.target.value;draw()};
   $("#cities").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.city=b.dataset.c;document.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
   $("#q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
   $("#days").onchange=e=>{S.days=+e.target.value;draw()};
-  for(const [id,k] of [["tier","tier"],["newonly","newonly"]])$("#"+id).onclick=e=>{S[k]=!S[k];e.target.setAttribute("aria-pressed",S[k]);draw()};
+  for(const [id,k] of [["tier","tier"],["newonly","newonly"],["prio","prio"]])$("#"+id).onclick=e=>{S[k]=!S[k];e.target.setAttribute("aria-pressed",S[k]);draw()};
   const u=DB.updated?new Date(DB.updated).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"not yet run";
   const n=Object.keys(DB.sources).length;
-  $("#sub").textContent=`Central and state universities, commissions and colleges across North India (${n} sources). Updated every morning; last check ${u}.`;
+  $("#sub").textContent=`Central, state and major private universities and commissions across North India (${n} sources). Priority: Delhi NCR (Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Sonipat), Lucknow, Meerut. Updated every morning; last check ${u}.`;
   $("#src").innerHTML=Object.entries(DB.sources).sort((a,b)=>a[1].ok-b[1].ok||a[0].localeCompare(b[0])).map(([n,s])=>`<li class="${s.ok?"":"bad"}">${esc(n)}: ${s.ok?`${s.links} notice links read`:"failed ("+esc(s.error)+")"}${s.verified?"":" (page not yet verified)"}</li>`).join("")||"<li>No check has run yet.</li>";
 }
+function card(i){const a=age(i),fresh=(now-day(i.first_seen))/864e5<=3&&DB.meta.ran;
+  return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${day(i.posted||i.first_seen).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</small></div>
+  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}<span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span><span>${esc(i.source)}</span>${i.tier==="english"?"":'<span class="tag chk">Check notice: English not confirmed</span>'}</div></div>
+  <a class="open" href="${esc(i.url)}" target="_blank" rel="noopener">Open notice</a></article>`}
+function group(list){
+  if(!list.length)return '<p class="empty">Nothing matches these filters right now.</p>';
+  const p=list.filter(i=>i.priority), o=list.filter(i=>!i.priority);
+  return (p.length?`<h3>Priority cities (${p.length})</h3>`+p.map(card).join(""):"")+(o.length?`<h3>Other cities (${o.length})</h3>`+o.map(card).join(""):"");
+}
 function draw(){
-  const all=Object.values(DB.items).filter(i=>(S.city==="All"||(i.state||i.city)===S.city)&&(!S.type||i.type===S.type)&&(!S.tier||i.tier==="english")&&age(i)<=S.days&&
-    (!S.newonly||(now-day(i.first_seen))/864e5<=7)&&(!S.q||(i.title+i.source).toLowerCase().includes(S.q)))
-    .sort((a,b)=>day(b.posted||b.first_seen)-day(a.posted||a.first_seen));
-  $("#count").textContent=`${all.length} notice${all.length===1?"":"s"}`;
-  $("#list").innerHTML=all.length?all.map(i=>{const a=age(i),fresh=(now-day(i.first_seen))/864e5<=3&&DB.meta.ran;
-    return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${day(i.posted||i.first_seen).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</small></div>
-    <div><p class="t">${esc(i.title)}</p><div class="meta">${fresh?'<span class="tag new">New</span>':""}<span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span><span>${esc(i.source)}</span>${i.tier==="english"?"":'<span class="tag chk">Check notice: English not confirmed</span>'}</div></div>
-    <a class="open" href="${esc(i.url)}" target="_blank" rel="noopener">Open notice</a></article>`}).join("")
-   :'<p class="empty">No notices match these filters. Widen the date range or clear the search.</p>';
+  const all=Object.values(DB.items).filter(i=>(S.city==="All"||(i.state||i.city)===S.city)&&(!S.tier||i.tier==="english")&&age(i)<=S.days&&
+    (!S.prio||i.priority)&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&(!S.q||(i.title+i.source+i.city).toLowerCase().includes(S.q)))
+    .sort((a,b)=>(b.tier==="english")-(a.tier==="english")||day(b.posted||b.first_seen)-day(a.posted||a.first_seen));
+  const priv=all.filter(i=>i.type==="Private"), pub=all.filter(i=>i.type!=="Private"&&(!S.type||i.type===S.type));
+  $("#count").textContent=`${pub.length+priv.length} notice${pub.length+priv.length===1?"":"s"}`;
+  $("#n-pub").textContent=`(${pub.length})`; $("#n-priv").textContent=`(${priv.length})`;
+  $("#list").innerHTML=group(pub); $("#list-priv").innerHTML=group(priv);
 }
 </script>
 </body>

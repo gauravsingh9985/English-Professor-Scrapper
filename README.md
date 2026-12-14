@@ -1,11 +1,14 @@
-# English teaching vacancy tracker: North India universities
+# Assistant Professor (English) vacancy tracker: North India
 
 Every morning (06:00 IST) a GitHub Action runs `scraper.py`. It checks about 50 sources in `sources.json`:
 the central and state universities of Delhi, Uttar Pradesh, Uttarakhand, Haryana, Punjab, Chandigarh,
 Himachal Pradesh, Jammu & Kashmir and Rajasthan, the commissions that recruit college Assistant Professors
-(UPESSC, HPSC, RPSC), and the Lucknow/Noida colleges from the original list. It reads new notices (including
-PDFs), keeps the ones for English teaching posts, saves them to `data/jobs.json`, and sends you a Telegram
-message. `index.html` shows the list, filterable by state and type of institution.
+(UPESSC, HPSC, RPSC), and the major private universities of Delhi NCR, Lucknow and Meerut. It reads new notices (including
+PDFs), keeps the ones for **Assistant Professor in English** (including guest/contract posts), saves them to `data/jobs.json`, and sends you a Telegram
+message. `index.html` shows two sections, **Government universities & commissions** and **Private universities**.
+In each, notices from the **priority cities** come first: Delhi NCR (Delhi, Noida, Greater Noida, Gurugram,
+Faridabad, Ghaziabad, Sonipat), Lucknow and Meerut. Telegram alerts list them first too, marked ⭐.
+To change the priority cities, edit `PRIORITY_CITIES` near the top of `scraper.py`.
 
 ## Folder layout (important)
 GitHub only runs the workflow if the files are in exactly these places:
@@ -34,6 +37,7 @@ Folders whose names start with a dot are often skipped when you upload or zip.
 - **English**: the title or the notice text names English as the subject (also अंग्रेजी), for a teaching post.
   Boilerplate like "form can be filled in Hindi or English" or "Language: English" is ignored.
 - **Check notice**: a scanned PDF for a teaching post that the scraper cannot read. Open it yourself.
+- Notices only for Professor or Associate Professor are skipped.
 - Notices dated more than 150 days ago, non-teaching posts, JRF/project posts, tenders and admissions are skipped.
 
 ## Adding or fixing a source
@@ -47,11 +51,12 @@ Optional fields:
 - `"urls": [...]` to read several pages.
 - `"follow": true` when the URL is a homepage: the scraper finds the careers or recruitment links itself.
 - `"listing": true` for pages that contain only teaching vacancies (every PDF there is considered).
+- `"text_scan": true` for careers pages that list posts as text ("Assistant Professor – English") instead of PDFs.
 - `"json": true` for sites built in JavaScript where the URL is the site's data API.
 - `"enabled": false` to switch a source off.
 
 Sources marked `"enabled": false` (BHU, Central University of Kashmir, DTU, Kurukshetra, MDU, HPU, JNVU, UPPSC,
-Shiv Nadar) block automated reading or need a browser. Check them by hand; the `note` field says why.
+Shiv Nadar, Manav Rachna, Integral) block automated reading or need a browser. Check them by hand; the `note` field says why.
 The site footer ("Sources checked") shows which sources worked. A source that fails three days running sends a Telegram alert.
 
 ## Run locally
