@@ -1,14 +1,31 @@
-# Assistant Professor (English) vacancy tracker: North India
+# Assistant Professor (English) vacancy tracker: all India
 
-Every morning (06:00 IST) a GitHub Action runs `scraper.py`. It checks about 50 sources in `sources.json`:
-the central and state universities of Delhi, Uttar Pradesh, Uttarakhand, Haryana, Punjab, Chandigarh,
-Himachal Pradesh, Jammu & Kashmir and Rajasthan, the commissions that recruit college Assistant Professors
-(UPESSC, HPSC, RPSC), and the major private universities of Delhi NCR, Lucknow and Meerut. It reads new notices (including
-PDFs), keeps the ones for **Assistant Professor in English** (including guest/contract posts), saves them to `data/jobs.json`, and sends you a Telegram
-message. `index.html` shows two sections, **Government universities & commissions** and **Private universities**.
-In each, notices from the **priority cities** come first: Delhi NCR (Delhi, Noida, Greater Noida, Gurugram,
-Faridabad, Ghaziabad, Sonipat), Lucknow and Meerut. Telegram alerts list them first too, marked ⭐.
-To change the priority cities, edit `PRIORITY_CITIES` near the top of `scraper.py`.
+Every morning (06:00 IST) a GitHub Action runs `scraper.py`. It checks about 450 sources listed in `sources.json`:
+
+- all central universities, and state universities that teach humanities (from UGC's official lists);
+- the IITs and NITs (their humanities departments hire English faculty);
+- the state service commissions that recruit college Assistant Professors;
+- major private and deemed universities (Ashoka, Jindal, Shiv Nadar, Amity, Christ, Manipal, Symbiosis, VIT, SRM, LPU, ...).
+
+It keeps only **open Assistant Professor posts in English** (including guest/contract posts), saves them to
+`data/jobs.json`, and sends a Telegram message. The website has three tabs: **Government**, **Private** and
+**Sources checked**.
+
+## Priority cities
+Notices from priority cities are shown first. Two ways to change the list:
+- **On the website**: click *⚙ Edit priority cities* (or *edit* next to the list at the top) and add or remove cities.
+  This is saved in your browser only.
+- **For everyone, including Telegram alert order**: edit `config.json` on GitHub
+  (`"priority_cities": [...]`). The site uses this list as its default.
+
+## Adding universities
+`sources.json` has two kinds of entries:
+- hand-checked entries (pointing straight at a recruitment page), and
+- `"auto": true` entries made by `python tools/build_sources.py` from UGC's lists. These point at the homepage, and the
+  scraper finds the careers / recruitment page by itself (`"follow": true`).
+
+Run `python tools/build_sources.py` now and then to pick up new universities. Hand-checked entries are never overwritten.
+To make a university more reliable, replace its `url` with its real recruitment page and remove `"auto": true`.
 
 ## Folder layout (important)
 GitHub only runs the workflow if the files are in exactly these places:
@@ -61,7 +78,7 @@ Optional fields:
 - `"json": true` for sites built in JavaScript where the URL is the site's data API.
 - `"enabled": false` to switch a source off.
 
-Sources marked `"enabled": false` (BHU, Central University of Kashmir, DTU, Kurukshetra, MDU, HPU, JNVU, UPPSC,
+Auto sources whose website was down or blocked when the list was built are marked `"enabled": false`, as are (BHU, Central University of Kashmir, DTU, Kurukshetra, MDU, HPU, JNVU, UPPSC,
 Shiv Nadar, Manav Rachna, Integral) block automated reading or need a browser. Check them by hand; the `note` field says why.
 The site footer ("Sources checked") shows which sources worked. A source that fails three days running sends a Telegram alert.
 

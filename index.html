@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Assistant Professor (English) vacancies: North India</title>
+<title>Assistant Professor (English) vacancies: India</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -64,6 +64,13 @@ th{font-weight:600;color:var(--mute);background:var(--bg)}
 td.ok{color:var(--accent);font-weight:600}td.fail{color:var(--bad);font-weight:600}
 td a{color:var(--ink)}
 .note{font:13px var(--sans);color:var(--mute);margin-top:10px}
+.prio-panel{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.prio-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.pc{font:500 14px var(--sans);background:var(--accent);color:var(--accent-ink);border-radius:999px;padding:4px 6px 4px 12px;display:inline-flex;align-items:center;gap:4px}
+.pc button{background:none;border:0;color:inherit;font:700 15px var(--sans);cursor:pointer;padding:0 6px;border-radius:999px}
+.prio-add{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.prio-add input{font:500 15px var(--sans);border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:7px 10px;min-width:220px}
+.hint{font:13px var(--sans);color:var(--mute);margin:0}
 [hidden]{display:none!important}
 </style>
 </head>
@@ -93,7 +100,14 @@ td a{color:var(--ink)}
         <button class="chip" id="prio" aria-pressed="false">Priority cities only</button>
         <button class="chip" id="newonly" aria-pressed="false">New this week</button>
         <button class="chip" id="unread" aria-pressed="false" title="Scanned PDFs for teaching posts the scraper could not read. The subject may not be English.">Include unreadable notices</button>
+        <button class="chip" id="editprio" aria-expanded="false" aria-controls="prio-panel">⚙ Edit priority cities</button>
         <button class="reset" id="reset">Reset filters</button>
+      </div>
+      <div id="prio-panel" class="prio-panel" hidden>
+        <p class="hint">Notices from these cities are shown first in every tab. Changes are saved in this browser.</p>
+        <div id="prio-chips" class="prio-chips"></div>
+        <form id="prio-form" class="prio-add"><input id="prio-input" placeholder="Add a city, e.g. Jaipur" aria-label="Add a priority city"><button class="chip" type="submit">Add</button><button class="reset" type="button" id="prio-default">Restore default list</button></form>
+        <p class="hint">Telegram alerts use the list in <code>config.json</code> on GitHub. Edit that file to change alert order.</p>
       </div>
     </div>
     <p class="count" id="count"></p>
@@ -109,14 +123,21 @@ td a{color:var(--ink)}
 <script>
 const $=s=>document.querySelector(s);
 const DEF={tab:"gov",q:"",state:"",cat:"open",days:9999,type:"",prio:false,newonly:false,unread:false};
-let S={...DEF}, DB;
+let S={...DEF}, DB, DEFAULT_PRIO=[], PRIO=[], PRIO_RE=null;
+const LS="priorityCities";
+function setPrio(list,save=true){PRIO=[...new Set(list.map(c=>c.trim()).filter(Boolean))];
+  PRIO_RE=PRIO.length?new RegExp("\\b("+PRIO.map(c=>c.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")\\b","i"):null;
+  if(save)localStorage.setItem(LS,JSON.stringify(PRIO));}
+const isPrio=i=>!!PRIO_RE&&PRIO_RE.test(`${i.city} ${i.title}`);
 const esc=t=>String(t??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day=d=>d?new Date(d+"T00:00:00"):null, now=new Date();
 const age=i=>Math.max(0,Math.round((now-day(i.posted||i.first_seen))/864e5));
 const fmt=d=>day(d).toLocaleDateString("en-IN",{day:"numeric",month:"short"});
 const isPriv=i=>i.type==="Private";
 
-fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DB=d;init();draw()})
+Promise.all([fetch("data/jobs.json",{cache:"no-store"}).then(r=>r.json()),fetch("config.json",{cache:"no-store"}).then(r=>r.json()).catch(()=>({}))])
+ .then(([d,c])=>{DB=d;DEFAULT_PRIO=c.priority_cities||[];let saved=null;try{saved=JSON.parse(localStorage.getItem(LS))}catch(e){}
+   setPrio(Array.isArray(saved)?saved:DEFAULT_PRIO,false);init();draw()})
  .catch(()=>{$("#list").innerHTML='<p class="empty">Couldn’t load data/jobs.json. Open this page through GitHub Pages or run <code>python -m http.server</code> in the folder.</p>';$("#sub").textContent=""});
 
 function init(){
@@ -124,25 +145,31 @@ function init(){
   $("#state").innerHTML+=uniq(items,"state").map(s=>`<option>${esc(s)}</option>`).join("");
   $("#type").innerHTML+=uniq(items.filter(i=>!isPriv(i)),"type").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"s":" universities"}</option>`).join("");
   const u=DB.updated?new Date(DB.updated).toLocaleString("en-IN",{dateStyle:"medium",timeStyle:"short"}):"not yet run";
-  $("#sub").innerHTML=`Open Assistant Professor posts in English at government and major private universities in North India. <b>Priority cities:</b> Delhi NCR (Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Sonipat), Lucknow, Meerut. Last checked ${esc(u)}.`;
+  $("#sub").innerHTML=`Open Assistant Professor posts in English at government and major private universities across India. <b>Priority cities:</b> <span id="prio-sum"></span> (<a href="#" id="prio-link">edit</a>). Last checked ${esc(u)}.`;
   document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{S.tab=b.dataset.tab;draw()});
   $("#q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
   for(const k of ["state","cat","type"])$("#"+k).onchange=e=>{S[k]=e.target.value;draw()};
   $("#days").onchange=e=>{S.days=+e.target.value;draw()};
   for(const k of ["prio","newonly","unread"])$("#"+k).onclick=()=>{S[k]=!S[k];draw()};
   $("#reset").onclick=()=>{S={...DEF,tab:S.tab};$("#q").value="";for(const k of ["state","cat","type"])$("#"+k).value=S[k];$("#days").value=S.days;draw()};
-  drawSources();
+  $("#editprio").onclick=()=>{const p=$("#prio-panel");p.hidden=!p.hidden;$("#editprio").setAttribute("aria-expanded",!p.hidden);drawPrio()};
+  $("#prio-form").onsubmit=e=>{e.preventDefault();const v=$("#prio-input").value.split(",");setPrio([...PRIO,...v]);$("#prio-input").value="";drawPrio();draw()};
+  $("#prio-chips").onclick=e=>{const b=e.target.closest("[data-del]");if(!b)return;setPrio(PRIO.filter(c=>c!==b.dataset.del));drawPrio();draw()};
+  $("#prio-default").onclick=()=>{localStorage.removeItem(LS);setPrio(DEFAULT_PRIO,false);drawPrio();draw()};
+  $("#prio-link").onclick=e=>{e.preventDefault();$("#prio-panel").hidden=false;$("#editprio").setAttribute("aria-expanded",true);drawPrio();$("#prio-input").focus()};
+  drawPrio();drawSources();
 }
+function drawPrio(){$("#prio-sum").textContent=PRIO.join(", ")||"none";$("#prio-chips").innerHTML=PRIO.map(c=>`<span class="pc">${esc(c)}<button type="button" data-del="${esc(c)}" aria-label="Remove ${esc(c)}">×</button></span>`).join("")||'<span class="hint">No priority cities. Add one below.</span>'}
 
 function pass(i){
   return (S.unread||i.tier==="english")&&(!S.state||i.state===S.state)&&
     (S.cat==="all"||(S.cat==="ur"?i.category==="general":i.category!=="reserved"))&&age(i)<=S.days&&
-    (!S.prio||i.priority)&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&
+    (!S.prio||isPrio(i))&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&
     (!S.q||`${i.title} ${i.source} ${i.city} ${i.state}`.toLowerCase().includes(S.q));
 }
 function card(i){const a=age(i),fresh=(now-day(i.first_seen))/864e5<=3&&DB.meta.ran;
   return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${fmt(i.posted||i.first_seen)}</small></div>
-  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}${i.deadline?`<span class="tag dl">Apply by ${fmt(i.deadline)}</span>`:""}${i.category==="general"?'<span class="tag ur">UR seats</span>':i.category==="reserved"?'<span class="tag chk">Reserved categories only</span>':""}${i.tier==="english"?"":'<span class="tag chk">Unreadable: check subject</span>'}<span>${esc(i.source)}</span><span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span></div></div>
+  <div><p class="t">${esc(i.title)}</p><div class="meta">${isPrio(i)?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}${i.deadline?`<span class="tag dl">Apply by ${fmt(i.deadline)}</span>`:""}${i.category==="general"?'<span class="tag ur">UR seats</span>':i.category==="reserved"?'<span class="tag chk">Reserved categories only</span>':""}${i.tier==="english"?"":'<span class="tag chk">Unreadable: check subject</span>'}<span>${esc(i.source)}</span><span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span></div></div>
   <a class="open" href="${esc(i.url)}" target="_blank" rel="noopener">Open notice</a></article>`}
 
 function draw(){
@@ -158,7 +185,7 @@ function draw(){
   const hidden=Object.values(DB.items).filter(i=>(S.tab==="gov")!==isPriv(i)&&i.tier!=="english").length;
   $("#count").textContent=`${list.length} notice${list.length===1?"":"s"}`+(!S.unread&&hidden?` · ${hidden} unreadable notice${hidden===1?"":"s"} hidden`:"");
   if(!list.length){$("#list").innerHTML='<p class="empty">No open notices match these filters. Try “Reset filters” or “Include unreadable notices”.</p>';return}
-  const p=list.filter(i=>i.priority), o=list.filter(i=>!i.priority);
+  const p=list.filter(isPrio), o=list.filter(i=>!isPrio(i));
   $("#list").innerHTML=(p.length?`<h3>Priority cities · ${p.length}</h3>`+p.map(card).join(""):"")+(o.length?`<h3>Other cities · ${o.length}</h3>`+o.map(card).join(""):"");
 }
 

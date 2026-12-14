@@ -2,7 +2,7 @@
 """Daily scraper: English teaching vacancies at central and state universities in North India
 (plus Lucknow/Noida/Delhi colleges and the state commissions that recruit college teachers).
 Reads sources.json, writes data/jobs.json, sends Telegram alerts for new items."""
-import concurrent.futures as cf, datetime as dt, hashlib, io, json, os, re, ssl, warnings
+import concurrent.futures as cf, datetime as dt, hashlib, io, json, os, re, ssl, time, warnings
 from urllib.parse import urljoin, urlsplit, urlunsplit, parse_qsl, urlencode
 import requests, urllib3
 from requests.adapters import HTTPAdapter
@@ -29,7 +29,9 @@ MAX_FETCH_FIRST_RUN = 300   # higher limit the first time a source is read
 OPEN_MAX_AGE = 60           # no last date stated: assume an ad older than this is closed
 ALERT_MAX_AGE = 30          # don't send alerts for notices discovered late that were posted long ago
 MAX_PAGES_PER_SOURCE = 8
-WORKERS = 8
+WORKERS = 24
+MAX_FETCH_AUTO_FIRST = 80   # auto-discovered sources: lower first-run limit
+SOURCE_BUDGET = 480         # seconds per source per run; unfinished links are retried next run
 
 # "English" as a subject. Boilerplate like "Hindi or English" / "English version" is stripped first.
 ENG = re.compile(r"\benglish\b|\bELT\b|communicative english|communication skills|business communication|"
@@ -94,9 +96,16 @@ SENIOR_ONLY = re.compile(r"\b(associate\s+)?professors?\b|\bprof\.?\s|(सह-?\
 # private careers pages often list posts as text: "Assistant Professor – English"
 AP_ENGLISH = re.compile(r"(assistant|asst\.?)\s*prof\w*[^.|\n]{0,60}?\benglish\b|\benglish\b[^.|\n]{0,40}?(assistant|asst\.?)\s*prof\w*|"
                         r"faculty\s*(positions?|openings?|members?)?\s*(in|for|[-–:])\s*english\b", re.I)
-# Delhi NCR, Lucknow, Meerut
-PRIORITY_CITIES = re.compile(r"\b(new delhi|delhi|noida|greater noida|gautam buddh|gurugram|gurgaon|faridabad|ghaziabad|"
-                             r"sonipat|sonepat|lucknow|meerut)\b", re.I)
+# priority cities come from config.json (editable); also editable per-browser on the website
+def _priority_re():
+    try:
+        with open(os.path.join(ROOT, "config.json"), encoding="utf-8") as f:
+            cities = json.load(f).get("priority_cities") or []
+    except (OSError, ValueError):
+        cities = []
+    cities = [c.strip() for c in cities if c.strip()]
+    return re.compile(r"\b(" + "|".join(map(re.escape, cities)) + r")\b", re.I) if cities else re.compile(r"(?!x)x")
+PRIORITY_CITIES = _priority_re()
 # follow-ups of a process that is already closed to new applicants
 CLOSED = re.compile(r"document verification|deficient doc|verification of (documents|certificates)|screening|shortlist|"
                     r"short[- ]listed|list of (eligible|ineligible|candidates|selected|shortlisted)|eligib(le|ility) status|"
@@ -104,7 +113,7 @@ CLOSED = re.compile(r"document verification|deficient doc|verification of (docum
                     r"final selection|merit list|waiting list|interview (schedule|notice|letter|programme|for (the )?shortlisted)|"
                     r"schedule (of|for) (the )?interview|call letter|admit card|written (test|exam)|presentation|skill test|"
                     r"answer key|reschedul|postpone|cancel|joining|appointment letter|regarding appointment|declared|discrepan|"
-                    r"\binterviews?\b|"
+                    r"\binterviews?\b|selected list|api score|परीक्षणोपरांत|"
                     r"सत्यापन|परिणाम|चयनित|साक्षात्कार (सूची|कार्यक्रम)|प्रवेश पत्र", re.I)
 CLOSED_HARD = re.compile(r"result|selected|document verification|deficient|merit list|shortlist|short[- ]listed|cancel|"
                          r"postpone|screening|eligib|परिणाम|चयनित|सत्यापन", re.I)
@@ -404,8 +413,28 @@ def category(title, text):
     return "unknown"
 
 
+def title_rejects(title):
+    """Title-only rules (also re-applied to stored notices on every run)."""
+    t = title or ""
+    if is_generic(t):
+        return False
+    if NEG_ALWAYS.search(t) or NAV_HARD.search(t) or (NONTEACH.search(t) and not TEACH_AND_NON.search(t)):
+        return True
+    if NON_AP_POST.search(t) and not ROLE_AP.search(t):
+        return True
+    if SENIOR_ONLY.search(t) and not ROLE_AP.search(t):
+        return True
+    if not is_english(t) and OTHER_SUBJ.search(t) and not re.search(r"various|all|multiple|different|विभिन्न", t, re.I):
+        return True             # names another subject only (e.g. "Teaching posts for Management")
+    if not (TEACH.search(t) or NOTICE.search(t) or DOC.search(t)) and len(t) > 40:
+        return True             # a description, not a notice
+    return bool(CLOSED.search(t) and not (WALKIN.search(t) and not CLOSED_HARD.search(t)))
+
+
 def evaluate(title, url, text, src):
     """Return tier ('english' / 'possible') or None if the notice should be dropped."""
+    if title_rejects(title):
+        return None
     both = f"{title} {text or ''}"
     if NEG_ALWAYS.search(title) or NAV_HARD.search(title) or (NONTEACH.search(title) and not TEACH_AND_NON.search(title)):
         return None
@@ -450,7 +479,7 @@ def collect_links(sess, src):
         if src.get("follow"):        # homepage: discover the careers/recruitment pages automatically
             seen = set(urls) | {r.url}
             for t, h, _ in found:
-                if len(pages) >= MAX_PAGES_PER_SOURCE:
+                if len(pages) >= (5 if src.get("auto") else MAX_PAGES_PER_SOURCE):
                     break
                 if h in seen or DOC.search(h) or urlsplit(h).netloc.split(".")[-3:] != urlsplit(r.url).netloc.split(".")[-3:]:
                     continue
@@ -493,7 +522,8 @@ def run_source(src, known, skipped, first_time=False):
     sess = session()
     links, pages, errors, texts = collect_links(sess, src)
     links.sort(key=lambda l: not is_english(l[0]))      # English in the title: look at these first
-    cap = MAX_FETCH_FIRST_RUN if first_time else MAX_FETCH_PER_SOURCE
+    cap = (MAX_FETCH_AUTO_FIRST if src.get("auto") else MAX_FETCH_FIRST_RUN) if first_time else MAX_FETCH_PER_SOURCE
+    t0 = time.time()
     seen_ids, new, skip, fetched, dedup = [], [], [], 0, set()
 
     def add(uid, title, url, tier, posted, cat="unknown", last=None):
@@ -513,6 +543,8 @@ def run_source(src, known, skipped, first_time=False):
             add(uid, snippet, page, "english", notice_dates(snippet, "")[0], category(snippet, ""))
 
     for title, url, in_row, hint in links:
+        if time.time() - t0 > SOURCE_BUDGET:
+            break
         if not candidate(title, url, in_row, src):
             continue
         uid = uid_of(url)
@@ -629,7 +661,7 @@ def main():
                 streak = prev.get("fail_streak", 0) + 1
                 db["sources"][src["name"]] = {**base, "ok": False, "error": str(e)[:160], "fail_streak": streak,
                                               "ok_once": prev.get("ok_once", False)}
-                if streak == 3:
+                if streak == 3 and not src.get("auto"):
                     alerts.append(f"Source failing 3 days in a row: {src['name']} ({base['url']})")
                 print(f"FAIL {src['name']}: {str(e)[:120]}")
                 continue
@@ -649,6 +681,10 @@ def main():
                                           "warnings": res["errors"][:3]}
             print(f"ok   {src['name']}: {res['links']} candidate links, {len(res['new'])} new")
 
+    # re-check stored notices with the current title rules (so rule fixes also clean old data)
+    for uid in [u for u, it in items.items() if title_rejects(it["title"])]:
+        del items[uid]
+        skipped.add(uid)
     # closed: the last date has passed
     for uid in [u for u, it in items.items() if it.get("deadline") and it["deadline"] < TODAY.isoformat()]:
         del items[uid]
