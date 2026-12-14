@@ -34,6 +34,8 @@ input[type=search]{border-radius:8px;cursor:text;min-width:200px;flex:1}
 h2{font:700 24px/1.2 var(--sans);margin:34px 0 10px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
 h2 .n{font:500 15px var(--sans);color:var(--mute)}
 h3{font:600 14px var(--sans);text-transform:uppercase;letter-spacing:.06em;color:var(--mute);margin:18px 0 8px}
+.tag.dl{font-weight:700;color:var(--ink);border-color:var(--ink)}
+.tag.ur{color:var(--accent);border-color:var(--accent);font-weight:700}
 .tag.prio{background:var(--accent);border-color:var(--accent);color:var(--accent-ink);font-weight:700}
 details{margin-top:28px;font:14px var(--sans);color:var(--mute)}summary{cursor:pointer}
 details li{margin:4px 0}.bad{color:var(--warn)}
@@ -51,6 +53,9 @@ details li{margin:4px 0}.bad{color:var(--warn)}
       <option value="30">Last 30 days</option><option value="90" selected>Last 90 days</option><option value="9999">All notices</option>
     </select>
     <select id="type" aria-label="Type of institution"><option value="">All institutions</option></select>
+    <select id="cat" aria-label="Reservation category">
+      <option value="open" selected>Open to General (UR)</option><option value="ur">UR seats confirmed</option><option value="all">All categories</option>
+    </select>
     <button class="chip" id="tier" aria-pressed="false">Confirmed English only</button>
     <button class="chip" id="newonly" aria-pressed="false">New this week</button>
     <button class="chip" id="prio" aria-pressed="false">Priority cities only</button>
@@ -61,7 +66,7 @@ details li{margin:4px 0}.bad{color:var(--warn)}
   <details id="health"><summary>Sources checked</summary><ul id="src"></ul></details>
 </main>
 <script>
-const $=s=>document.querySelector(s), S={city:"All",type:"",tier:false,newonly:false,prio:false,days:90,q:""};
+const $=s=>document.querySelector(s), S={city:"All",type:"",cat:"open",tier:false,newonly:false,prio:false,days:90,q:""};
 const esc=t=>String(t).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const day=d=>d?new Date(d+"T00:00:00"):null, now=new Date();
 const age=i=>Math.max(0,Math.round((now-day(i.posted||i.first_seen))/864e5));
@@ -73,6 +78,7 @@ function init(){
   $("#cities").innerHTML=["All",...uniq("state")].map(c=>`<button class="chip" data-c="${esc(c)}" aria-pressed="${c==="All"}">${esc(c)}</button>`).join("");
   $("#type").innerHTML+=uniq("type").filter(t=>t!=="Private").map(t=>`<option value="${esc(t)}">${esc(t)}${/ion$|ical$/.test(t)?"":" universities"}</option>`).join("");
   $("#type").onchange=e=>{S.type=e.target.value;draw()};
+  $("#cat").onchange=e=>{S.cat=e.target.value;draw()};
   $("#cities").onclick=e=>{const b=e.target.closest("[data-c]");if(!b)return;S.city=b.dataset.c;document.querySelectorAll("[data-c]").forEach(x=>x.setAttribute("aria-pressed",x===b));draw()};
   $("#q").oninput=e=>{S.q=e.target.value.toLowerCase();draw()};
   $("#days").onchange=e=>{S.days=+e.target.value;draw()};
@@ -84,7 +90,7 @@ function init(){
 }
 function card(i){const a=age(i),fresh=(now-day(i.first_seen))/864e5<=3&&DB.meta.ran;
   return `<article class="row ${i.tier}"><div class="age">${a===0?"Today":a+"d"}<small>${i.posted?"posted":"found"} ${day(i.posted||i.first_seen).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</small></div>
-  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}<span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span><span>${esc(i.source)}</span>${i.tier==="english"?"":'<span class="tag chk">Check notice: English not confirmed</span>'}</div></div>
+  <div><p class="t">${esc(i.title)}</p><div class="meta">${i.priority?'<span class="tag prio">Priority city</span>':""}${fresh?'<span class="tag new">New</span>':""}${i.deadline?`<span class="tag dl">Apply by ${day(i.deadline).toLocaleDateString("en-IN",{day:"numeric",month:"short"})}</span>`:""}${i.category==="general"?'<span class="tag ur">UR seats</span>':i.category==="reserved"?'<span class="tag chk">Reserved categories only</span>':""}<span>${esc(i.city)}${i.state&&i.state!==i.city?", "+esc(i.state):""}</span><span>${esc(i.source)}</span>${i.tier==="english"?"":'<span class="tag chk">Check notice: English not confirmed</span>'}</div></div>
   <a class="open" href="${esc(i.url)}" target="_blank" rel="noopener">Open notice</a></article>`}
 function group(list){
   if(!list.length)return '<p class="empty">Nothing matches these filters right now.</p>';
@@ -93,7 +99,7 @@ function group(list){
 }
 function draw(){
   const all=Object.values(DB.items).filter(i=>(S.city==="All"||(i.state||i.city)===S.city)&&(!S.tier||i.tier==="english")&&age(i)<=S.days&&
-    (!S.prio||i.priority)&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&(!S.q||(i.title+i.source+i.city).toLowerCase().includes(S.q)))
+    (!S.prio||i.priority)&&(S.cat==="all"||(S.cat==="ur"?i.category==="general":i.category!=="reserved"))&&(!S.newonly||(now-day(i.first_seen))/864e5<=7)&&(!S.q||(i.title+i.source+i.city).toLowerCase().includes(S.q)))
     .sort((a,b)=>(b.tier==="english")-(a.tier==="english")||day(b.posted||b.first_seen)-day(a.posted||a.first_seen));
   const priv=all.filter(i=>i.type==="Private"), pub=all.filter(i=>i.type!=="Private"&&(!S.type||i.type===S.type));
   $("#count").textContent=`${pub.length+priv.length} notice${pub.length+priv.length===1?"":"s"}`;

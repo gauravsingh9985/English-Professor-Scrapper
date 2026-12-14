@@ -26,6 +26,7 @@ TODAY = dt.date.today()
 MAX_AGE_DAYS = 150          # notices dated older than this are ignored
 MAX_FETCH_PER_SOURCE = 60   # PDFs/detail pages opened per source per run (rest wait for the next run)
 MAX_FETCH_FIRST_RUN = 300   # higher limit the first time a source is read
+OPEN_MAX_AGE = 60           # no last date stated: assume an ad older than this is closed
 ALERT_MAX_AGE = 30          # don't send alerts for notices discovered late that were posted long ago
 MAX_PAGES_PER_SOURCE = 8
 WORKERS = 8
@@ -85,6 +86,23 @@ AP_ENGLISH = re.compile(r"(assistant|asst\.?)\s*prof\w*[^.|\n]{0,60}?\benglish\b
 # Delhi NCR, Lucknow, Meerut
 PRIORITY_CITIES = re.compile(r"\b(new delhi|delhi|noida|greater noida|gautam buddh|gurugram|gurgaon|faridabad|ghaziabad|"
                              r"sonipat|sonepat|lucknow|meerut)\b", re.I)
+# follow-ups of a process that is already closed to new applicants
+CLOSED = re.compile(r"document verification|deficient doc|verification of (documents|certificates)|screening|shortlist|"
+                    r"short[- ]listed|list of (eligible|ineligible|candidates|selected|shortlisted)|eligib(le|ility) status|"
+                    r"(eligible|ineligible) candidates|provisional(ly)? (list|selected)|result|selected candidates|selection list|"
+                    r"final selection|merit list|waiting list|interview (schedule|notice|letter|programme|for (the )?shortlisted)|"
+                    r"schedule (of|for) (the )?interview|call letter|admit card|written (test|exam)|presentation|skill test|"
+                    r"answer key|reschedul|postpone|cancel|joining|appointment letter|regarding appointment|declared|discrepan|"
+                    r"\binterviews?\b|"
+                    r"सत्यापन|परिणाम|चयनित|साक्षात्कार (सूची|कार्यक्रम)|प्रवेश पत्र", re.I)
+CLOSED_HARD = re.compile(r"result|selected|document verification|deficient|merit list|shortlist|short[- ]listed|cancel|"
+                         r"postpone|screening|eligib|परिणाम|चयनित|सत्यापन", re.I)
+WALKIN = re.compile(r"walk.?in|वॉक इन|वाक इन", re.I)
+LAST_DATE = re.compile(r"(last date|closing date|on or before|latest by|due date|अंतिम तिथि|अन्तिम तिथि)[^0-9]{0,45}", re.I)
+# reservation category
+UR = re.compile(r"\bUR\b|\bU\.R\.|un-?reserved|general\s*(category|\(?ur\)?\b|/\s*ews|/\s*ur)|\bGEN\b|अनारक्षित", re.I)
+RES_ONLY = re.compile(r"backlog|special recruitment drive|reserved (for|category|categories)|"
+                      r"for (SC|ST|OBC|EWS|PwBD|PwD)\b|\((SC|ST|OBC|EWS|PwBD|PwD)\)|बैकलॉग|विशेष भर्ती", re.I)
 NONTEACH = re.compile(r"\bnon[- ]?teaching\b", re.I)
 TEACH_AND_NON = re.compile(r"\bteaching\s*(and|&|/|,)\s*non[- ]?teaching", re.I)
 # subjects that make an unreadable notice unlikely to be English
@@ -330,6 +348,39 @@ def candidate(title, url, in_row, src):
     return bool(NOTICE.search(title) and (is_doc or in_row or is_english(title) or TEACH.search(title)))
 
 
+def is_closed(title, text, newest):
+    """True for notices about a process applicants can no longer enter."""
+    t = title or ""
+    if not t.strip() or is_generic(t):
+        t = (text or "")[:300]
+    if CLOSED.search(t) and not (WALKIN.search(t) and not CLOSED_HARD.search(t)):
+        return True
+    d = deadline(title, text, newest)
+    if d:
+        return d < TODAY
+    return bool(newest) and (TODAY - newest).days > OPEN_MAX_AGE
+
+
+def deadline(title, text, newest):
+    """Last date to apply (or the walk-in date), if the notice states one."""
+    lasts = []
+    for m in LAST_DATE.finditer(f"{title} {(text or '')[:4000]}"):
+        lasts += dates_in(m.string[m.end():m.end() + 30])[:1]
+    if lasts:
+        return max(lasts)
+    t = title if (title or "").strip() and not is_generic(title) else (text or "")[:300]
+    return newest if WALKIN.search(t) and newest else None
+
+
+def category(title, text):
+    both = f"{title} {(text or '')[:6000]}"
+    if UR.search(both):
+        return "general"                # unreserved / general seats mentioned
+    if RES_ONLY.search(title) or RES_ONLY.search((text or "")[:1500]):
+        return "reserved"               # backlog / special drive for reserved categories only
+    return "unknown"
+
+
 def evaluate(title, url, text, src):
     """Return tier ('english' / 'possible') or None if the notice should be dropped."""
     both = f"{title} {text or ''}"
@@ -338,7 +389,7 @@ def evaluate(title, url, text, src):
     if DOC.search(url) and NEG_ALWAYS.search((text or "")[:300]):   # untitled PDF that is really a JRF/project post
         return None
     # only Professor / Associate Professor (no Assistant Professor or guest/contract post): not wanted
-    if SENIOR_ONLY.search(title) and not ROLE_AP.search(title) and not ROLE_AP.search(text or ""):
+    if SENIOR_ONLY.search(title) and not ROLE_AP.search(title):
         return None
     if is_english(title) or is_english(text):
         return "english" if TEACH.search(both) else None
@@ -417,11 +468,12 @@ def run_source(src, known, skipped, first_time=False):
     cap = MAX_FETCH_FIRST_RUN if first_time else MAX_FETCH_PER_SOURCE
     seen_ids, new, skip, fetched, dedup = [], [], [], 0, set()
 
-    def add(uid, title, url, tier, posted):
+    def add(uid, title, url, tier, posted, cat="unknown", last=None):
         new.append({"id": uid, "title": title[:300], "url": url, "source": src["name"],
                     "city": src.get("city", ""), "state": src.get("state", ""), "type": src.get("type", ""),
-                    "priority": is_priority(src.get("city", ""), title), "tier": tier,
+                    "priority": is_priority(src.get("city", ""), title), "tier": tier, "category": cat,
                     "posted": posted.isoformat() if posted else None,
+                    "deadline": last.isoformat() if last else None,
                     "first_seen": TODAY.isoformat(), "last_seen": TODAY.isoformat()})
 
     for snippet, page, uid in text_posts(texts):
@@ -430,7 +482,7 @@ def run_source(src, known, skipped, first_time=False):
         dedup.add(uid)
         seen_ids.append(uid)
         if uid not in known and uid not in skipped:
-            add(uid, snippet, page, "english", notice_dates(snippet, "")[0])
+            add(uid, snippet, page, "english", notice_dates(snippet, "")[0], category(snippet, ""))
 
     for title, url, in_row, hint in links:
         if not candidate(title, url, in_row, src):
@@ -452,7 +504,7 @@ def run_source(src, known, skipped, first_time=False):
         if not is_doc and not is_english(title):
             skip.append(uid)        # an HTML page can only qualify through its title
             continue
-        need_text = not is_english(title) or not posted or not TEACH.search(title)
+        need_text = is_doc or not is_english(title) or not posted or not TEACH.search(title)
         text = ""
         if need_text:
             if fetched >= cap:
@@ -467,6 +519,8 @@ def run_source(src, known, skipped, first_time=False):
                 skip.append(uid)
                 continue
         tier = evaluate(title, url, text, src)
+        if tier and is_closed(title, text, newest):
+            tier = None
         if not tier:
             skip.append(uid)
             continue
@@ -476,7 +530,7 @@ def run_source(src, known, skipped, first_time=False):
             title = requests.utils.unquote(urlsplit(url).path.rsplit("/", 1)[-1]).rsplit(".", 1)[0].replace("_", " ") or title
         if re.search(r"x-amz-signature|[?&]signature=|[?&]expires=", url, re.I):
             url = src.get("page") or pages[0]      # signed link expires in minutes: point at the listing page
-        add(uid, title, url, tier, posted)
+        add(uid, title, url, tier, posted, category(title, text), deadline(title, text, newest))
     return {"seen": seen_ids, "new": new, "skip": skip, "links": len(seen_ids), "pages": pages, "errors": errors}
 
 
@@ -560,13 +614,17 @@ def main():
                     continue
                 items[it["id"]] = it
                 late = it["posted"] and (TODAY - dt.date.fromisoformat(it["posted"])).days > ALERT_MAX_AGE
-                if not first_time and not late:
+                if not first_time and not late and it.get("category") != "reserved":
                     new.append(it)
             db["sources"][src["name"]] = {**base, "ok": True, "links": res["links"], "pages": len(res["pages"]),
                                           "fail_streak": 0, "ok_once": True,
                                           "warnings": res["errors"][:3]}
             print(f"ok   {src['name']}: {res['links']} candidate links, {len(res['new'])} new")
 
+    # closed: the last date has passed
+    for uid in [u for u, it in items.items() if it.get("deadline") and it["deadline"] < TODAY.isoformat()]:
+        del items[uid]
+        skipped.add(uid)
     # forget notices that disappeared from their page long ago
     for uid in [u for u, it in items.items() if (TODAY - dt.date.fromisoformat(it["last_seen"])).days > 120]:
         del items[uid]

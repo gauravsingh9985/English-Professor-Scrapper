@@ -38,6 +38,12 @@ Folders whose names start with a dot are often skipped when you upload or zip.
   Boilerplate like "form can be filled in Hindi or English" or "Language: English" is ignored.
 - **Check notice**: a scanned PDF for a teaching post that the scraper cannot read. Open it yourself.
 - Notices only for Professor or Associate Professor are skipped.
+- **Only open opportunities**: follow-ups of a closed process (document verification, screening, shortlists, results,
+  interview schedules, admit cards, postponements, cancellations) are skipped, and so are notices whose last date or
+  walk-in date has passed. Stored notices disappear automatically once their last date passes.
+- **Category**: each notice is tagged *UR seats* (general/unreserved seats mentioned), *Reserved categories only*
+  (backlog posts or special drives for SC/ST/OBC/EWS/PwBD), or untagged (not stated). The site's default filter,
+  *Open to General (UR)*, hides reserved-only notices, and they don't trigger Telegram alerts.
 - Notices dated more than 150 days ago, non-teaching posts, JRF/project posts, tenders and admissions are skipped.
 
 ## Adding or fixing a source
