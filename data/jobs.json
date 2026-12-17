@@ -211,6 +211,7 @@
    "033d1835f018",
    "0342be5363f3",
    "0348de7c6984",
+   "03516aa64a4d",
    "035414317f60",
    "03558d9af8e1",
    "0355a2738f03",
@@ -325,6 +326,7 @@
    "053d1f0d9e66",
    "053e6630e9a3",
    "0540f681bba6",
+   "0544225885f0",
    "054863ba6329",
    "054c53598efb",
    "0551e4d9c16d",
@@ -363,6 +365,7 @@
    "05e3560412e6",
    "05e5010ae410",
    "05e6b5a94e40",
+   "05e90e071593",
    "05eaa3347dbb",
    "05eac94d92e0",
    "05ecc13a3a0e",
@@ -773,6 +776,7 @@
    "0c5444e7d270",
    "0c57390a4724",
    "0c5a1795776f",
+   "0c6c815e0eb4",
    "0c7921ba327f",
    "0c7b2b9d2287",
    "0c7fd0ad73b1",
@@ -794,6 +798,7 @@
    "0cb135f92569",
    "0cb16709cc9a",
    "0cb598b821bf",
+   "0cbb858b426e",
    "0cbd5d85c9b1",
    "0cc1eb267443",
    "0cca3c7087c8",
@@ -1217,6 +1222,7 @@
    "1392188a9582",
    "13986066f0b3",
    "13a4e658ca37",
+   "13a7c56ef355",
    "13ae94337d7d",
    "13b763d91406",
    "13bb6e1640ba",
@@ -1264,6 +1270,7 @@
    "1475602e2b4e",
    "1485fef56dd2",
    "1489923bd5ff",
+   "148af894aab1",
    "148c45042b05",
    "148d8a8aa3f2",
    "1491205421e4",
@@ -1916,6 +1923,7 @@
    "1ea503546487",
    "1ea9d358894a",
    "1eae48605eb7",
+   "1eb104ccc46f",
    "1eb586f96b94",
    "1ebadec1f905",
    "1ebb7f8096db",
@@ -2081,6 +2089,7 @@
    "2128b21a4051",
    "21296e46ca14",
    "2129f341f76e",
+   "212ebbeb7aa4",
    "21308b22372e",
    "213bc426997e",
    "2143a53750d2",
@@ -2825,6 +2834,7 @@
    "2d4f4392ae9c",
    "2d506262dfe2",
    "2d51356dd4eb",
+   "2d579a0e0a56",
    "2d582d186a09",
    "2d5c2647346c",
    "2d61c57df563",
@@ -2865,6 +2875,7 @@
    "2dd404695cc2",
    "2dd4091de1f4",
    "2dda49b66799",
+   "2de1b07b22dc",
    "2de7328084dc",
    "2df1d452d76e",
    "2df33969f907",
@@ -3550,6 +3561,7 @@
    "38fe65c4564d",
    "38ffb1b1f2a7",
    "3902e2a6cff8",
+   "39050ddd3d16",
    "390eda745841",
    "39134fbe5614",
    "39185190361e",
@@ -3725,6 +3737,7 @@
    "3bb91ef457e2",
    "3bbd254055ed",
    "3bbde80baee7",
+   "3bbf79cfc7a6",
    "3bd16c8805ad",
    "3bd5f3513af9",
    "3bdae3d27503",
@@ -3998,6 +4011,7 @@
    "400f945a93de",
    "401bc46f7869",
    "401ea25d6c18",
+   "4021e067ebf3",
    "4025fbebed65",
    "402750aeee79",
    "402a44b2edf0",
@@ -4090,6 +4104,7 @@
    "4184e68f14c3",
    "418684c9e09e",
    "418a49ff8e0a",
+   "418f1a15effd",
    "418f3d9a89bd",
    "41922084c094",
    "419eb2a3c035",
@@ -4299,6 +4314,7 @@
    "45206d442b74",
    "4523167563f0",
    "452595da624d",
+   "452999247be9",
    "452ce09a1f70",
    "452e1922ef0c",
    "45333f984e7f",
@@ -4567,6 +4583,7 @@
    "498bceb45aa4",
    "498dd4373220",
    "498f35cbb339",
+   "4991abd2b840",
    "499983155d55",
    "499d6a5abc78",
    "49a5b55089d2",
@@ -4716,6 +4733,7 @@
    "4c4de413eb6a",
    "4c4e569fdbda",
    "4c513e59bb13",
+   "4c534a796d42",
    "4c5a03c2559e",
    "4c627bb99c3e",
    "4c669d75d26d",
@@ -4842,6 +4860,7 @@
    "4e602bc8c133",
    "4e62a45cf8e6",
    "4e62ebd91c5a",
+   "4e64260f9a37",
    "4e64fe535d36",
    "4e65c9a36730",
    "4e676e02a8ba",
@@ -5337,6 +5356,7 @@
    "55c7a23c49fb",
    "55c7de2bac87",
    "55cc53627960",
+   "55cddcc081d9",
    "55d2ea38fa5e",
    "55d4d7514431",
    "55dcc7f230bd",
@@ -5489,6 +5509,7 @@
    "584bcf31ed17",
    "585bf991576f",
    "585cb12f7589",
+   "585f2731889d",
    "5860d2ccbe1e",
    "586267ccfc44",
    "5867d668a11f",
@@ -5546,6 +5567,7 @@
    "596065f82a44",
    "59647ba9db8b",
    "5965dedce7a7",
+   "5965f106dc00",
    "5967068fe88f",
    "5968f06cfd54",
    "59700c861ca0",
@@ -5645,6 +5667,7 @@
    "5ae343ea6275",
    "5ae35bd091e4",
    "5ae415e7817b",
+   "5af2f06246e8",
    "5af791e0ec82",
    "5b011e8563b5",
    "5b0d0adf7859",
@@ -6126,6 +6149,7 @@
    "62d98f167aad",
    "62de35ca04c0",
    "62df11d224a3",
+   "62eda4d6d7e5",
    "62ef309bed9e",
    "62f2b86f731c",
    "62f2fb97c3dc",
@@ -6340,6 +6364,7 @@
    "667a3845757d",
    "667a66480a4e",
    "6686b8b45098",
+   "6688d32f23d0",
    "6688e1828dbc",
    "668cd3a70178",
    "668f9496a54c",
@@ -6419,6 +6444,7 @@
    "67c3de4672bb",
    "67cd29bda0b8",
    "67d6ba8e25a7",
+   "67d804b54af2",
    "67dae477a9a2",
    "67dd3913e3d3",
    "67dee7822832",
@@ -6618,6 +6644,7 @@
    "6b0b57802d1e",
    "6b0cbcde1d5a",
    "6b0d70e0723f",
+   "6b0dbef59522",
    "6b0e06a73455",
    "6b0e7edf707d",
    "6b13eaf14165",
@@ -7047,6 +7074,7 @@
    "71e9a7587cb4",
    "71eba206b067",
    "71f5d857d5cd",
+   "71f929b7ec18",
    "71fa272e0f44",
    "72048202f2d6",
    "7208c293b25f",
@@ -7364,6 +7392,7 @@
    "7720e0fcb428",
    "7720ff0b9a68",
    "772440f89698",
+   "7727efda8ceb",
    "772cdd2b6082",
    "772e7ad0c849",
    "7736d1272503",
@@ -7893,6 +7922,7 @@
    "80a4dac672bc",
    "80ab1b870bb5",
    "80acfb7727fc",
+   "80b2e5c6a9bb",
    "80b3326184f9",
    "80b4845943a5",
    "80b4e093a8d9",
@@ -7916,6 +7946,7 @@
    "80f339adc644",
    "80f8600c4d3e",
    "8108d640d08a",
+   "810b9d08ff84",
    "811274184fc3",
    "81134116dc76",
    "81176a720c90",
@@ -8192,6 +8223,7 @@
    "8602a988e957",
    "8604751fefe7",
    "8608d927a27a",
+   "860e88581be5",
    "8617cecb1561",
    "8622b9b642c4",
    "8626684e66e0",
@@ -8273,6 +8305,7 @@
    "8733d016912d",
    "8733d14ad764",
    "873646a51d8b",
+   "873b70ea8705",
    "873bb05cdcc8",
    "8740d4af05ba",
    "874380fe0428",
@@ -8719,6 +8752,7 @@
    "8eb734abeb9a",
    "8eca594b3b78",
    "8ecaba48fca4",
+   "8ed1413b0990",
    "8ee4655d0ffe",
    "8ee600e75b1b",
    "8ee8e87b8f77",
@@ -8740,6 +8774,7 @@
    "8f3b9a789008",
    "8f4c045b5378",
    "8f56a5a06ec7",
+   "8f56dd687daa",
    "8f6253011e72",
    "8f69f5e44c45",
    "8f72ab17abba",
@@ -9081,6 +9116,7 @@
    "949f95f7f542",
    "94aa6a405a4a",
    "94ad61053d6b",
+   "94af02172a9f",
    "94af1842ad5e",
    "94b04f1d61a1",
    "94b537eba603",
@@ -9228,6 +9264,7 @@
    "96c92e5f1c22",
    "96d0dc6f74f1",
    "96d525cafe47",
+   "96d996f8a009",
    "96ddbe95e3eb",
    "96df279767ad",
    "96df5633c235",
@@ -9273,6 +9310,7 @@
    "978f5b39a1e0",
    "97928ed3afba",
    "9795e749fdc4",
+   "9796c4b9e36a",
    "979998a4bccf",
    "979c283ddbf4",
    "979e399c9eb4",
@@ -9509,6 +9547,7 @@
    "9bc9fd2a48f1",
    "9bd6f8553eaa",
    "9bd9d845a41b",
+   "9be7b2a94d58",
    "9bea0be3d6e3",
    "9beb3a41c1af",
    "9bf2c4d713a3",
@@ -10053,6 +10092,7 @@
    "a47617d52dbc",
    "a477df6c4451",
    "a4824c52b1c8",
+   "a4833e4ee756",
    "a48610c24bde",
    "a4881e3cf582",
    "a489f51302b3",
@@ -10173,6 +10213,7 @@
    "a62ec317c14d",
    "a62f7fa1649b",
    "a63d2efd7366",
+   "a6443f1cc47c",
    "a64e973af992",
    "a665aa1feb5b",
    "a66c2387dbd3",
@@ -10432,6 +10473,7 @@
    "aa726bc9b465",
    "aa7313235b21",
    "aa734956f568",
+   "aa74244a68c2",
    "aa7857a7938e",
    "aa795d1b3917",
    "aa7c7fcad001",
@@ -10786,6 +10828,7 @@
    "b068b57c1f38",
    "b06df91dcf68",
    "b0720af9501a",
+   "b075c88cc1bf",
    "b075fcfca806",
    "b07ab849d596",
    "b07ad9f1f9b7",
@@ -11094,6 +11137,7 @@
    "b56898f9b0a6",
    "b56d44e08d0a",
    "b56ec22c02de",
+   "b56fb67f35bc",
    "b5711c9fff84",
    "b577809a9890",
    "b5790bdad454",
@@ -11136,6 +11180,7 @@
    "b61beeb4e78d",
    "b6205fbb2ada",
    "b621d2c9ceba",
+   "b62567703f15",
    "b634bef9a1dd",
    "b63ff9d6c991",
    "b6403bd6d9fb",
@@ -11385,6 +11430,7 @@
    "b9f199f71595",
    "b9f9c38076d0",
    "b9fe1635d3d4",
+   "ba009bb5702f",
    "ba05a0edbd1e",
    "ba0799df2921",
    "ba0a47aa745c",
@@ -11453,6 +11499,7 @@
    "bac9d724554c",
    "bacb30bf6ad2",
    "bacd07a744a8",
+   "badc045b427f",
    "bae2f2f9afde",
    "bae46e13d5f6",
    "bae764923b91",
@@ -12205,6 +12252,7 @@
    "c6fedbaf2c0f",
    "c7067cacd847",
    "c70af2b063f1",
+   "c715f7d21917",
    "c71fdb1e26d3",
    "c722bf7688f8",
    "c728c00c16db",
@@ -12357,6 +12405,7 @@
    "c99ba2bf6180",
    "c99d66ff16a1",
    "c99e19e87dae",
+   "c9a025e76e6c",
    "c9a96b1c7027",
    "c9b072e598a7",
    "c9b6d3e3015c",
@@ -12369,6 +12418,7 @@
    "c9e2859d5fcb",
    "c9eb4eb3ce7b",
    "c9eefb6f6254",
+   "c9ef8502acd3",
    "c9f65102d5f0",
    "c9f8d08c00f4",
    "c9fdfe033005",
@@ -12767,6 +12817,7 @@
    "d08e9dbb0485",
    "d08f53ceaab3",
    "d09055e22648",
+   "d0960223722f",
    "d09b2f806155",
    "d0a2e0bfb403",
    "d0a37058f627",
@@ -12888,6 +12939,7 @@
    "d2a20b65abdf",
    "d2a35a4ae951",
    "d2ab2e72e949",
+   "d2bb2c0ed625",
    "d2bdd493e9c1",
    "d2bdf8569219",
    "d2be13ed2389",
@@ -13202,6 +13254,7 @@
    "d74013612e3f",
    "d746c78586da",
    "d749fbcc0f9c",
+   "d74b7b9e5016",
    "d74bba302441",
    "d74d0dbf3d23",
    "d74ddcb4b1d9",
@@ -13437,6 +13490,7 @@
    "db133b6e8b4b",
    "db1a44246ee2",
    "db1bd85351be",
+   "db1bdb263756",
    "db22ed0e5956",
    "db25f7b41bbf",
    "db29792d9a63",
@@ -13823,6 +13877,7 @@
    "e1c7672002fc",
    "e1cfc7a99ed1",
    "e1d11215e2a0",
+   "e1d38b51339f",
    "e1d4416ea6b4",
    "e1dd89aee150",
    "e1dfe552b69e",
@@ -14319,6 +14374,7 @@
    "ea568391a3b3",
    "ea595b709f84",
    "ea5d5b25554f",
+   "ea6374014e90",
    "ea646c56dea7",
    "ea64deac04db",
    "ea6583848b27",
@@ -14435,6 +14491,7 @@
    "ec1e7ffcbd00",
    "ec27ad3a8704",
    "ec2dd0f79cb3",
+   "ec2f96d50af6",
    "ec355abc319c",
    "ec3d33cbd6d4",
    "ec40a3aae4ec",
@@ -15121,6 +15178,7 @@
    "f727daad5d61",
    "f72a45bc8039",
    "f72c5604a636",
+   "f72d47ff3505",
    "f734cdd9d235",
    "f7451aa9f41b",
    "f745486a7042",
@@ -15139,6 +15197,7 @@
    "f767d6bda567",
    "f767f6cfda7e",
    "f76aa0e62b40",
+   "f76e67e07ee6",
    "f781dd19239a",
    "f78a7148c64b",
    "f78b77726ba9",
@@ -15658,10 +15717,10 @@
    "fffdf1cb9ae3"
   ]
  },
- "updated": "2026-12-16T12:09Z",
+ "updated": "2026-12-17T06:34Z",
  "sources": {
   "MJP Rohilkhand University (Bareilly)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.mjpru.ac.in/vacancy.aspx",
@@ -15673,7 +15732,7 @@
    "warnings": []
   },
   "Prof. Rajendra Singh (Rajju Bhaiya) University (Prayagraj)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.prsu.ac.in/",
@@ -15685,7 +15744,7 @@
    "warnings": []
   },
   "Babasaheb Bhimrao Ambedkar University (BBAU)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://bbau.ac.in/career/",
@@ -15697,7 +15756,7 @@
    "warnings": []
   },
   "DDU Gorakhpur University: university teaching": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://ddugu.ac.in/teaching-vacancies.php",
@@ -15709,7 +15768,7 @@
    "warnings": []
   },
   "Maa Shakumbhari University (Saharanpur)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://msuniversity.ac.in/",
@@ -15721,7 +15780,7 @@
    "warnings": []
   },
   "Khwaja Moinuddin Chishti Language University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://kmclu.ac.in/pages/vacancies",
@@ -15733,7 +15792,7 @@
    "warnings": []
   },
   "Dr. Shakuntala Misra National Rehabilitation University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://dsmnru.ac.in/",
@@ -15745,7 +15804,7 @@
    "warnings": []
   },
   "Chaudhary Charan Singh University (Meerut)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://api.ccsuniversity.ac.in/news/category/2d4ba3ba-e779-11ee-b639-0242ac120005",
@@ -15757,17 +15816,17 @@
    "warnings": []
   },
   "VBS Purvanchal University (Jaunpur)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://vbspu.ac.in/en/article/Recruitment",
    "ok": false,
    "error": "https://vbspu.ac.in/en/article/Recruitment: HTTPSConnectionPool(host='vbspu.ac.in', port=443): Max retries exceeded with url: /en/article/Recrui",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "University of Allahabad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.allduniv.ac.in/about-uoa/recruitment",
@@ -15779,7 +15838,7 @@
    "warnings": []
   },
   "Doon University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttarakhand",
    "url": "https://www.doonuniversity.ac.in/recruitment",
@@ -15791,7 +15850,7 @@
    "warnings": []
   },
   "Central University of Haryana": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://www.cuh.ac.in/cuh-jobs.aspx",
@@ -15803,17 +15862,17 @@
    "warnings": []
   },
   "Mahatma Gandhi Kashi Vidyapith (Varanasi)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.mgkvp.ac.in/AcademicsHome/List_Recruitment",
    "ok": false,
    "error": "https://www.mgkvp.ac.in/AcademicsHome/List_Recruitment: HTTPSConnectionPool(host='www.mgkvp.ac.in', port=443): Max retries exceeded with url: /AcademicsHome",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Jamia Millia Islamia": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Delhi",
    "url": "http://www.jmi.nic.in/",
@@ -15823,7 +15882,7 @@
    "ok_once": true
   },
   "Jawaharlal Nehru University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://www.jnu.ac.in/career",
@@ -15835,7 +15894,7 @@
    "warnings": []
   },
   "Sri Dev Suman Uttarakhand University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttarakhand",
    "url": "https://www.sdsuv.ac.in/api/job-openings",
@@ -15847,7 +15906,7 @@
    "warnings": []
   },
   "Kumaun University (Nainital)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttarakhand",
    "url": "https://api.kunainital.ac.in/api/recruitments",
@@ -15859,7 +15918,7 @@
    "warnings": []
   },
   "Guru Nanak Dev University (Amritsar)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Punjab",
    "url": "https://digital.gndu.ac.in/Career-with-us.aspx",
@@ -15871,7 +15930,7 @@
    "warnings": []
   },
   "Dr. Bhimrao Ambedkar University (Agra)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://dbrau.ac.in/jobs/",
@@ -15883,7 +15942,7 @@
    "warnings": []
   },
   "University of Jammu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Jammu & Kashmir",
    "url": "https://www.jammuuniversity.ac.in/",
@@ -15895,7 +15954,7 @@
    "warnings": []
   },
   "Gautam Buddha University (Greater Noida)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.gbu.ac.in/page/recruitment",
@@ -15907,7 +15966,7 @@
    "warnings": []
   },
   "Mohanlal Sukhadia University (Udaipur)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.mlsu.ac.in/",
@@ -15919,7 +15978,7 @@
    "warnings": []
   },
   "Central University of Punjab": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "http://www.cup.ac.in/",
@@ -15929,7 +15988,7 @@
    "ok_once": true
   },
   "Chaudhary Devi Lal University (Sirsa)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://www.cdlu.ac.in/index.php/recruitment.html",
@@ -15941,7 +16000,7 @@
    "warnings": []
   },
   "HNB Garhwal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttarakhand",
    "url": "https://www.hnbgu.ac.in/index.php/appointment",
@@ -15953,7 +16012,7 @@
    "warnings": []
   },
   "University of Lucknow: college vacancies": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.lkouniv.ac.in/article/en/vacancy-college?cd=MQAzADgAMgAwAA%3D%3D",
@@ -15965,7 +16024,7 @@
    "warnings": []
   },
   "Galgotias University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.galgotiasuniversity.edu.in/p/career",
@@ -15977,7 +16036,7 @@
    "warnings": []
   },
   "Amity University Lucknow": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.amity.edu/lucknow/careers.aspx",
@@ -15989,7 +16048,7 @@
    "warnings": []
   },
   "Amity University Gurugram": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://www.amity.edu/gurugram/careers",
@@ -16001,7 +16060,7 @@
    "warnings": []
   },
   "GGSIP University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://ipu.ac.in/careers.php",
@@ -16013,7 +16072,7 @@
    "warnings": []
   },
   "BML Munjal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://www.bmu.edu.in/careers/faculty-recruitments/",
@@ -16025,7 +16084,7 @@
    "warnings": []
   },
   "O.P. Jindal Global University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://jgu.edu.in/careers",
@@ -16037,7 +16096,7 @@
    "warnings": []
   },
   "DDU Gorakhpur University: affiliated college teaching": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://ddugu.ac.in/colteaching-vacancies.php",
@@ -16049,7 +16108,7 @@
    "warnings": []
   },
   "JIIT Noida": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.jiit.ac.in/careers?type=Teaching%20Staff",
@@ -16061,7 +16120,7 @@
    "warnings": []
   },
   "Ashoka University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://careers.ashoka.edu.in/",
@@ -16073,7 +16132,7 @@
    "warnings": []
   },
   "Dr. RMLIMS Lucknow: recruitment": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.drrmlims.ac.in/recruitment",
@@ -16085,17 +16144,17 @@
    "warnings": []
   },
   "UP Education Service Selection Commission (aided college Asst. Professors)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://upessc.up.gov.in/Home/Advertisment",
    "ok": false,
    "error": "https://upessc.up.gov.in/Home/Advertisment: HTTPSConnectionPool(host='upessc.up.gov.in', port=443): Max retries exceeded with url: /Home/Adverti",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Swami Vivekanand Subharti University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://subharti.org/job-opportunities-subharti-university-india.php",
@@ -16107,7 +16166,7 @@
    "warnings": []
   },
   "Dr. RML Avadh University (Ayodhya)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.rmlau.ac.in/New/VacanciesinUniversity.aspx",
@@ -16119,17 +16178,17 @@
    "warnings": []
   },
   "Sharda University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.sharda.ac.in/about/career",
    "ok": false,
    "error": "https://www.sharda.ac.in/about/career: 403 Client Error: Forbidden for url: https://www.sharda.ac.in/about/career",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Bennett University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.bennett.edu.in/career/",
@@ -16141,7 +16200,7 @@
    "warnings": []
   },
   "IGNOU": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://www.ignou.ac.in/announcement/Career?nav=5",
@@ -16153,7 +16212,7 @@
    "warnings": []
   },
   "Amity University (Noida)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.amity.edu/career_amity.aspx",
@@ -16165,7 +16224,7 @@
    "warnings": []
   },
   "Punjabi University (Patiala)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Punjab",
    "url": "https://www.punjabiuniversity.ac.in/Pages/Pages.aspx?dsenc=%E0%A8%96%E0%A8%BE%E0%A8%B2%E0%A9%80%20%E0%A8%85%E0%A8%B8%E0%A8%BE%E0%A8%AE%E0%A9%80%E0%A8%86%E0%A8%82%20Vacancies",
@@ -16177,7 +16236,7 @@
    "warnings": []
   },
   "Aligarh Muslim University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "http://www.amu.ac.in/",
@@ -16189,7 +16248,7 @@
    "warnings": []
   },
   "Central University of Jammu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Jammu & Kashmir",
    "url": "https://www.cujammu.ac.in/en/viewAllJobs/",
@@ -16201,29 +16260,27 @@
    "warnings": []
   },
   "Central University of Kerala": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "https://www.cukerala.ac.in/",
-   "ok": true,
-   "links": 452,
-   "pages": 5,
-   "fail_streak": 0,
-   "ok_once": true,
-   "warnings": []
+   "ok": false,
+   "error": "https://www.cukerala.ac.in/: 503 Server Error: Service Unavailable for url: https://www.cukerala.ac.in/",
+   "fail_streak": 1,
+   "ok_once": true
   },
   "Rajasthan Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Rajasthan",
    "url": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA",
    "ok": false,
    "error": "https://rpsc.rajasthan.gov.in/viewcommon?Slice=RA: HTTPSConnectionPool(host='rpsc.rajasthan.gov.in', port=443): Max retries exceeded with url: /viewcom",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "English & Foreign Languages University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.efluniversity.ac.in/",
@@ -16235,7 +16292,7 @@
    "warnings": []
   },
   "Jamia Hamdard": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://jamiahamdard.edu/UserPanel/TenderList.aspx?tc=career",
@@ -16247,7 +16304,7 @@
    "warnings": []
   },
   "Central University of Gujarat": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.cug.ac.in/",
@@ -16259,7 +16316,7 @@
    "warnings": []
   },
   "Dr. Harisingh Gour Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://dhsgsu.edu.in/",
@@ -16271,7 +16328,7 @@
    "warnings": []
   },
   "Central University of Himachal Pradesh": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Himachal Pradesh",
    "url": "https://www.cuhimachal.ac.in/index.php/job",
@@ -16283,7 +16340,7 @@
    "warnings": []
   },
   "Mahatma Gandhi Antarrashtriya Hindi Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://hindivishwa.org/",
@@ -16295,7 +16352,7 @@
    "warnings": []
   },
   "Gati Shakti Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://gsv.ac.in/",
@@ -16307,7 +16364,7 @@
    "warnings": []
   },
   "Nagaland University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Nagaland",
    "url": "https://nagalanduniversity.ac.in/",
@@ -16319,7 +16376,7 @@
    "warnings": []
   },
   "Panjab University (Chandigarh)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Chandigarh",
    "url": "https://jobs.puchd.ac.in/list-jobs.php",
@@ -16331,17 +16388,17 @@
    "warnings": []
   },
   "Central University of South Bihar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://www.cusb.ac.in/",
    "ok": false,
    "error": "https://www.cusb.ac.in/: HTTPSConnectionPool(host='www.cusb.ac.in', port=443): Max retries exceeded with url: / (Caused by Co",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Ambedkar University Delhi": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://aud.delhi.gov.in/",
@@ -16353,7 +16410,7 @@
    "warnings": []
   },
   "Central University of Tamil Nadu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://cutn.ac.in/",
@@ -16365,7 +16422,7 @@
    "warnings": []
   },
   "University of Lucknow: university vacancies": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.lkouniv.ac.in/en/page/current-openings",
@@ -16377,7 +16434,7 @@
    "warnings": []
   },
   "Sindhu Central University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Ladakh",
    "url": "https://sindhucu.ac.in/",
@@ -16389,7 +16446,7 @@
    "warnings": []
   },
   "Pondicherry University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Puducherry",
    "url": "http://www.pondiuni.edu.in/",
@@ -16401,7 +16458,7 @@
    "warnings": []
   },
   "Sammakka Sarakka Central Tribal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://ssctu.ac.in/",
@@ -16413,7 +16470,7 @@
    "warnings": []
   },
   "Sikkim University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Sikkim",
    "url": "https://cus.ac.in/",
@@ -16425,7 +16482,7 @@
    "warnings": []
   },
   "Gurugram University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://gurugramuniversity.ac.in/allNotifications/recruitmentNotice/index.php",
@@ -16437,7 +16494,7 @@
    "warnings": []
   },
   "Manipur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Manipur",
    "url": "https://www.manipuruniv.ac.in/",
@@ -16449,17 +16506,17 @@
    "warnings": []
   },
   "Guru Ghasidas Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.ggu.ac.in/",
    "ok": false,
    "error": "http://www.ggu.ac.in/: 522 Server Error: <none> for url: http://www.ggu.ac.in/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "South Asian University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Delhi",
    "url": "https://sau.int/",
@@ -16471,7 +16528,7 @@
    "warnings": []
   },
   "Visva Bharati": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://visvabharati.ac.in/",
@@ -16483,7 +16540,7 @@
    "warnings": []
   },
   "CSJM University (Kanpur)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://csjmu.ac.in/adsmedia/recruitments/",
@@ -16495,7 +16552,7 @@
    "warnings": []
   },
   "Acharya Nagarjuna University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://nagarjunauniversity.ac.in/",
@@ -16507,7 +16564,7 @@
    "warnings": []
   },
   "Andhra Kesari University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://andhrakesariuniversity.in/",
@@ -16519,7 +16576,7 @@
    "warnings": []
   },
   "Mizoram University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Mizoram",
    "url": "https://mzu.edu.in/",
@@ -16531,7 +16588,7 @@
    "warnings": []
   },
   "Annamalai University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.annamalaiuniversity.ac.in/",
@@ -16543,7 +16600,7 @@
    "warnings": []
   },
   "Central University of Karnataka": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.cuk.ac.in/",
@@ -16555,7 +16612,7 @@
    "warnings": []
   },
   "Mahatma Gandhi Central University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.mgcub.ac.in/",
@@ -16567,7 +16624,7 @@
    "warnings": []
   },
   "Assam Women's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://awu.ac.in/",
@@ -16579,7 +16636,7 @@
    "warnings": []
   },
   "Atal Bihari Bajpayee Vishwavidyalaya (Formerly Bilaspur Vishwavidyalaya)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://www.bilaspuruniversity.ac.in/",
@@ -16591,7 +16648,7 @@
    "warnings": []
   },
   "Baba Amte Divyang University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://amtedivyanguniversity.ac.in/",
@@ -16603,7 +16660,7 @@
    "warnings": []
   },
   "Aliah University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.aliah.ac.in/",
@@ -16615,7 +16672,7 @@
    "warnings": []
   },
   "Baba Ghulam Shah Badshah University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://bgsbu.ac.in/",
@@ -16627,7 +16684,7 @@
    "warnings": []
   },
   "Anna University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.annauniv.edu/",
@@ -16639,7 +16696,7 @@
    "warnings": []
   },
   "The Indira Gandhi National Tribal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://www.igntu.ac.in/",
@@ -16651,7 +16708,7 @@
    "warnings": []
   },
   "Babasaheb Bhimrao Ambedkar Bihar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.brabu.net/",
@@ -16663,7 +16720,7 @@
    "warnings": []
   },
   "University of Hyderabad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.uohyd.ac.in/",
@@ -16675,7 +16732,7 @@
    "warnings": []
   },
   "Bengaluru Dr. B. R. Ambedkar School of Economics University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://base.ac.in/",
@@ -16687,7 +16744,7 @@
    "warnings": []
   },
   "Alagappa University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.alagappauniversity.ac.in/",
@@ -16699,27 +16756,27 @@
    "warnings": []
   },
   "Bagalkot University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.bgku.ac.in/",
    "ok": false,
    "error": "https://www.bgku.ac.in/: HTTPSConnectionPool(host='bgku.karnataka.gov.in', port=443): Max retries exceeded with url: / (Cause",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Andhra University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://www.andhrauniversity.edu.in/",
    "ok": false,
    "error": "https://www.andhrauniversity.edu.in/: HTTPSConnectionPool(host='www.andhrauniversity.edu.in', port=443): Max retries exceeded with url: / ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Bundelkhand University (Jhansi)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Uttar Pradesh",
    "url": "https://www.bujhansi.ac.in/information-corner/job-openings/",
@@ -16731,7 +16788,7 @@
    "warnings": []
   },
   "Bharathidasan University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.bdu.ac.in/",
@@ -16743,7 +16800,7 @@
    "warnings": []
   },
   "Bengaluru City University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://bcu.ac.in/",
@@ -16755,17 +16812,17 @@
    "warnings": []
   },
   "Berhampur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.buodisha.edu.in/",
    "ok": false,
    "error": "https://www.buodisha.edu.in/: HTTPSConnectionPool(host='www.buodisha.edu.in', port=443): Max retries exceeded with url: / (Caused ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Birsa Munda Tribal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://bmtu.ac.in/",
@@ -16777,19 +16834,19 @@
    "warnings": []
   },
   "Central University of Rajasthan": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Rajasthan",
    "url": "https://www.curaj.ac.in/acts/recruitments",
    "ok": true,
-   "links": 62,
+   "links": 83,
    "pages": 1,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "Rajiv Gandhi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Arunachal Pradesh",
    "url": "https://www.rgu.ac.in/",
@@ -16801,7 +16858,7 @@
    "warnings": []
   },
   "Central University of Jharkhand": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "http://www.cuj.ac.in/",
@@ -16813,7 +16870,7 @@
    "warnings": []
   },
   "Calcutta University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.caluniv.ac.in/",
@@ -16825,7 +16882,7 @@
    "warnings": []
   },
   "Assam University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://www.aus.ac.in/",
@@ -16837,7 +16894,7 @@
    "warnings": []
   },
   "Burdwan University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://www.buruniv.ac.in/",
@@ -16849,7 +16906,7 @@
    "warnings": []
   },
   "Maulana Azad National Urdu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://manuu.edu.in/",
@@ -16861,7 +16918,7 @@
    "warnings": []
   },
   "Bankura University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://bankurauniv.ac.in/",
@@ -16873,7 +16930,7 @@
    "warnings": []
   },
   "Chaudhary Charan Singh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.ccsuniversity.ac.in/",
@@ -16885,7 +16942,7 @@
    "warnings": []
   },
   "Children's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.cugujarat.ac.in/",
@@ -16897,7 +16954,7 @@
    "warnings": []
   },
   "Bodoland University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://buniv.edu.in/",
@@ -16909,7 +16966,7 @@
    "warnings": []
   },
   "University of Kashmir": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Jammu & Kashmir",
    "url": "https://www.kashmiruniversity.net/jobs.aspx",
@@ -16921,7 +16978,7 @@
    "warnings": []
   },
   "Bongaigaon University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://www.bongaigaoncollege.ac.in/",
@@ -16933,7 +16990,7 @@
    "warnings": []
   },
   "Cluster University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://www.cuklap.ac.in/",
@@ -16945,7 +17002,7 @@
    "warnings": []
   },
   "Binod Bihari Mahto Koyalanchal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "https://bbmku.ac.in/",
@@ -16957,7 +17014,7 @@
    "warnings": []
   },
   "Cotton University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://cottonuniversity.ac.in/",
@@ -16969,7 +17026,7 @@
    "warnings": []
   },
   "Devi Ahilya Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.dauniv.ac.in/",
@@ -16981,7 +17038,7 @@
    "warnings": []
   },
   "Cluster University of Srinagar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://www.cusrinagar.edu.in/",
@@ -16993,7 +17050,7 @@
    "warnings": []
   },
   "Dharmsinh Desai University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.ddu.ac.in/",
@@ -17005,7 +17062,7 @@
    "warnings": []
   },
   "Dhanamanjuri University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Manipur",
    "url": "https://www.dmu.ac.in/",
@@ -17017,7 +17074,7 @@
    "warnings": []
   },
   "Bhattadev University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://www.bhattadevuniversity.ac.in/",
@@ -17029,7 +17086,7 @@
    "warnings": []
   },
   "Birangana Sati Sadhani Rajyik Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://bssrv.ac.in/",
@@ -17041,7 +17098,7 @@
    "warnings": []
   },
   "Davangere University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.davangereuniversity.ac.in/",
@@ -17053,7 +17110,7 @@
    "warnings": []
   },
   "Dibrugarh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://www.dibru.ac.in/",
@@ -17065,7 +17122,7 @@
    "warnings": []
   },
   "Dr. B.R. Ambedkar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Delhi",
    "url": "http://www.aud.ac.in/",
@@ -17077,7 +17134,7 @@
    "warnings": []
   },
   "University of Rajasthan (Jaipur)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Rajasthan",
    "url": "https://www.uniraj.ac.in/index.php?mid=196&cirid=1",
@@ -17089,7 +17146,7 @@
    "warnings": []
   },
   "Dr. Abdul Haq Urdu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://ahuuk.ac.in/",
@@ -17101,7 +17158,7 @@
    "warnings": []
   },
   "Dr. Babasaheb Ambedkar Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.baou.edu.in/",
@@ -17113,7 +17170,7 @@
    "warnings": []
   },
   "Cluster University of Jammu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://clujammu.ac.in/",
@@ -17125,7 +17182,7 @@
    "warnings": []
   },
   "Tezpur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://www.tezu.ernet.in/",
@@ -17137,7 +17194,7 @@
    "warnings": []
   },
   "Chaudhary Bansi Lal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://cblu.ac.in/",
@@ -17149,7 +17206,7 @@
    "warnings": []
   },
   "Calicut University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "http://www.uoc.ac.in/",
@@ -17161,7 +17218,7 @@
    "warnings": []
   },
   "Gauhati University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "http://www.gauhati.ac.in/",
@@ -17173,7 +17230,7 @@
    "warnings": []
   },
   "Govind Guru Tribal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.ggtu.ac.in/",
@@ -17185,7 +17242,7 @@
    "warnings": []
   },
   "Gulbarga University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://gug.ac.in/",
@@ -17197,7 +17254,7 @@
    "warnings": []
   },
   "Haridev Joshi University of Journalism and Mass Communication": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://hju.ac.in/",
@@ -17209,17 +17266,17 @@
    "warnings": []
   },
   "Hemchand Yadav Vishwavidyalaya(Earlier known as Durg Vishwavidyalaya)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.durguniversity.ac.in/",
    "ok": false,
    "error": "http://www.durguniversity.ac.in/: 403 Client Error: Forbidden for url: http://www.durguniversity.ac.in/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Guru Nanak Dev University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://www.gndu.ac.in/",
@@ -17231,7 +17288,7 @@
    "warnings": []
   },
   "Hindi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://www.hindiuniv.ac.in/",
@@ -17243,7 +17300,7 @@
    "warnings": []
   },
   "Fakir Mohan University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://fmuniversity.nic.in/",
@@ -17255,17 +17312,19 @@
    "warnings": []
   },
   "Gangadhar Meher University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "http://www.gmuniversity.ac.in/",
-   "ok": false,
-   "error": "http://www.gmuniversity.ac.in/: 500 Server Error: Internal Server Error for url: http://www.gmuniversity.ac.in/",
-   "fail_streak": 1,
-   "ok_once": true
+   "ok": true,
+   "links": 6,
+   "pages": 5,
+   "fail_streak": 0,
+   "ok_once": true,
+   "warnings": []
   },
   "Jagannath Barooah University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://jbu.ac.in/",
@@ -17277,7 +17336,7 @@
    "warnings": []
   },
   "Goa University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Goa",
    "url": "http://www.unigoa.ac.in/",
@@ -17289,7 +17348,7 @@
    "warnings": []
   },
   "Dr. Homi Bhabha State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.hbsu.ac.in/",
@@ -17301,7 +17360,7 @@
    "warnings": []
   },
   "Central University of Odisha": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "http://cuo.ac.in/",
@@ -17313,17 +17372,17 @@
    "warnings": []
   },
   "Dr. B.R.Ambedkar Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.braou.ac.in/",
    "ok": false,
    "error": "https://www.braou.ac.in/: HTTPSConnectionPool(host='www.braou.ac.in', port=443): Max retries exceeded with url: / (Caused by C",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Tripura University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tripura",
    "url": "https://tripurauniv.ac.in/",
@@ -17335,7 +17394,7 @@
    "warnings": []
   },
   "Hyderabad (SIND) National Collegiate University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.hsncu.edu.in/",
@@ -17347,17 +17406,17 @@
    "warnings": []
   },
   "Kakatiya University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.kakatiya.ac.in/",
    "ok": false,
    "error": "http://www.kakatiya.ac.in/: HTTPConnectionPool(host='www.kakatiya.ac.in', port=80): Max retries exceeded with url: / (Caused by ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Jananayak Chandrashekhar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://jncu.ac.in/",
@@ -17369,7 +17428,7 @@
    "warnings": []
   },
   "Kanyashree University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://www.kanyashreeuniversity.in/",
@@ -17381,17 +17440,17 @@
    "warnings": []
   },
   "Kamdhenu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.kamdhenuuni.edu.in/",
    "ok": false,
    "error": "https://www.kamdhenuuni.edu.in/: HTTPSConnectionPool(host='www.kamdhenuuni.edu.in', port=443): Max retries exceeded with url: / (Caus",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Karmaveer Bhaurao Patil University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.unikbp.ac.in/",
@@ -17403,7 +17462,7 @@
    "warnings": []
   },
   "Dr. B. R. Ambedkar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://www.brau.edu.in/",
@@ -17415,7 +17474,7 @@
    "warnings": []
   },
   "Karnataka Janapada University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.janapadauniversity.ac.in/",
@@ -17427,7 +17486,7 @@
    "warnings": []
   },
   "Karnatak University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.kud.ac.in/",
@@ -17439,7 +17498,7 @@
    "warnings": []
   },
   "Jai Prakash University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://jpv.ac.in/",
@@ -17451,7 +17510,7 @@
    "warnings": []
   },
   "Kashi Naresh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://knub.ac.in/",
@@ -17463,7 +17522,7 @@
    "warnings": []
   },
   "Kalyani University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.klyuniv.ac.in/",
@@ -17475,7 +17534,7 @@
    "warnings": []
   },
   "Khallikote Unitary University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://kuu.ac.in/",
@@ -17487,7 +17546,7 @@
    "warnings": []
   },
   "Khangchendzonga State University (Formerly Sikkim State University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Sikkim",
    "url": "https://www.ksus.ac.in/",
@@ -17499,7 +17558,7 @@
    "warnings": []
   },
   "Kannada University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.kannadauniversity.org/",
@@ -17511,17 +17570,17 @@
    "warnings": []
   },
   "Atal Bihari Vajpayee Hindi Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.abvhv.edu.in/",
    "ok": false,
    "error": "http://www.abvhv.edu.in/: HTTPConnectionPool(host='www.abvhv.edu.in', port=80): Max retries exceeded with url: / (Caused by Co",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Kokrajhar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://kokrajharuniversity.ac.in/",
@@ -17533,27 +17592,27 @@
    "warnings": []
   },
   "Krantisurya Tantya Bhil Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://ktbuniv.ac.in/",
    "ok": false,
    "error": "http://ktbuniv.ac.in/: HTTPConnectionPool(host='ktbuniv.ac.in', port=80): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Dharanidhar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://dduniversity.ac.in/",
    "ok": false,
    "error": "https://dduniversity.ac.in/: HTTPSConnectionPool(host='dduniversity.ac.in', port=443): Max retries exceeded with url: / (Caused b",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Krantivir Tatya Tope Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://kttv.edu.in/",
@@ -17565,17 +17624,19 @@
    "warnings": []
   },
   "Karnataka State Akkamahadevi Women University (Formerly \"Karnataka State Women's University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.kswu.ac.in/",
-   "ok": false,
-   "error": "http://www.kswu.ac.in/: HTTPSConnectionPool(host='www.kswu.ac.in', port=443): Max retries exceeded with url: / (Caused by Co",
-   "fail_streak": 1,
-   "ok_once": true
+   "ok": true,
+   "links": 64,
+   "pages": 3,
+   "fail_streak": 0,
+   "ok_once": true,
+   "warnings": []
   },
   "Kushabhau Thakre Patrakarita Avam Jansanchar Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.ktujm.ac.in/",
@@ -17587,7 +17648,7 @@
    "warnings": []
   },
   "Kumaun University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "http://www.kunainital.ac.in/",
@@ -17599,27 +17660,27 @@
    "warnings": []
   },
   "Bhagat Phool Singh Mahila Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "http://bpsmv.digitaluniversity.ac/",
    "ok": false,
    "error": "http://bpsmv.digitaluniversity.ac/: HTTPConnectionPool(host='bpsmv.digitaluniversity.ac', port=80): Max retries exceeded with url: / (Ca",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Lalit Narayan Mithila University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://lnmu.ac.in/",
    "ok": false,
    "error": "https://lnmu.ac.in/: 403 Client Error: Forbidden for url: https://lnmu.ac.in/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Karnataka Samskrit University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.ksu.ac.in/",
@@ -17631,27 +17692,27 @@
    "warnings": []
   },
   "M.B.M. University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.mbm.ac.in/",
    "ok": false,
    "error": "https://www.mbm.ac.in/: HTTPSConnectionPool(host='www.mbm.ac.in', port=443): Max retries exceeded with url: / (Caused by Con",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_once": true
   },
   "Kodagu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://kuk.karnataka.gov.in/",
    "ok": false,
    "error": "https://kuk.karnataka.gov.in/: HTTPSConnectionPool(host='kuk.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "M.P.Bhoj (open) University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.bhojvirtualuniversity.com/",
@@ -17663,7 +17724,7 @@
    "warnings": []
   },
   "Maa Manikeshwari University (Formerly Kalahandi University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://kalahandiuniversity.ac.in/",
@@ -17675,7 +17736,7 @@
    "warnings": []
   },
   "Maa Pateswari University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://mpublp.ac.in/",
@@ -17687,7 +17748,7 @@
    "warnings": []
   },
   "Madhabdev University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://madhabdevuniversity.ac.in/",
@@ -17699,17 +17760,19 @@
    "warnings": []
   },
   "Madurai Kamraj University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://mkuniversity.ac.in/",
-   "ok": false,
-   "error": "https://mkuniversity.ac.in/: HTTPSConnectionPool(host='mkuniversity.ac.in', port=443): Max retries exceeded with url: / (Caused b",
-   "fail_streak": 1,
-   "ok_once": true
+   "ok": true,
+   "links": 0,
+   "pages": 1,
+   "fail_streak": 0,
+   "ok_once": true,
+   "warnings": []
   },
   "Kuvempu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.kuvempu.ac.in/",
@@ -17721,7 +17784,7 @@
    "warnings": []
   },
   "Madras University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.unom.ac.in/",
@@ -17733,7 +17796,7 @@
    "warnings": []
   },
   "Maa Vindhyavasini University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://mvvu.ac.in/",
@@ -17745,17 +17808,17 @@
    "warnings": []
   },
   "Bharathiar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.b-u.ac.in/",
    "ok": false,
    "error": "http://www.b-u.ac.in/: HTTPConnectionPool(host='www.b-u.ac.in', port=80): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Krishna University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://www.kru.ac.in/",
@@ -17767,17 +17830,17 @@
    "warnings": []
   },
   "Haryana Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Haryana",
    "url": "https://hpsc.gov.in/en-us/Instructions",
    "ok": false,
    "error": "https://hpsc.gov.in/en-us/Instructions: HTTPSConnectionPool(host='hpsc.gov.in', port=443): Max retries exceeded with url: /en-us/Instruction",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Gujarat University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.gujaratuniversity.ac.in/",
@@ -17789,7 +17852,7 @@
    "warnings": []
   },
   "Cooch Behar Panchanan Barma University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://cbpbu.ac.in/",
@@ -17801,7 +17864,7 @@
    "warnings": []
   },
   "North Eastern Hill University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Meghalaya",
    "url": "https://www.nehu.ac.in/",
@@ -17813,17 +17876,17 @@
    "warnings": []
   },
   "Maharani Cluster University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://mcu.karnataka.gov.in/",
    "ok": false,
    "error": "https://mcu.karnataka.gov.in/: HTTPSConnectionPool(host='mcu.karnataka.gov.in', port=443): Max retries exceeded with url: / (Caused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Mahatma Gandhi Chitrakoot Gramodaya Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://gramodayachitrakoot.ac.in/",
@@ -17835,7 +17898,7 @@
    "warnings": []
   },
   "Maharaja Suhel Dev State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://msdsu.ac.in/",
@@ -17847,7 +17910,7 @@
    "warnings": []
   },
   "Maharaja Sayajirao University of Baroda": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.msubaroda.ac.in/",
@@ -17859,7 +17922,7 @@
    "warnings": []
   },
   "Mahatma Gandhi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.mguniversity.ac.in/",
@@ -17871,7 +17934,7 @@
    "warnings": []
   },
   "Maharaja Krishnakumarsinji Bhavnagar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.mkbhavuni.edu.in/",
@@ -17883,7 +17946,7 @@
    "warnings": []
   },
   "Maharshi Dayanand Saraswati University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "http://mdsuajmer.ac.in/",
@@ -17895,17 +17958,17 @@
    "warnings": []
   },
   "Mahatma Gandhi Udyanikee and Vanikee Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://mguvv.ac.in/",
    "ok": false,
    "error": "https://mguvv.ac.in/: HTTPSConnectionPool(host='mguvv.ac.in', port=443): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Majuli University of Culture": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://www.muoc.ac.in/",
@@ -17917,7 +17980,7 @@
    "warnings": []
   },
   "Mahatma Gandhi Rural Development and Panchayat Raj University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://ksrdpru.ac.in/",
@@ -17929,7 +17992,7 @@
    "warnings": []
   },
   "Bhakta Kavi Narsinh Mehta University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.bknmu.edu.in/",
@@ -17941,7 +18004,7 @@
    "warnings": []
   },
   "Manipur University of Culture": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Manipur",
    "url": "http://www.muc.ac.in/",
@@ -17953,17 +18016,17 @@
    "warnings": []
   },
   "Manonmaniam Sundarnar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.msuniv.ac.in/",
    "ok": false,
    "error": "https://www.msuniv.ac.in/: HTTPSConnectionPool(host='www.msuniv.ac.in', port=443): Max retries exceeded with url: / (Caused by ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Mother Teresa Women's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.motherteresawomenuniv.ac.in/",
@@ -17975,7 +18038,7 @@
    "warnings": []
   },
   "Dravidian University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://www.dravidianuniversity.ac.in/",
@@ -17987,17 +18050,17 @@
    "warnings": []
   },
   "Chaudhary Devi Lal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "http://cdlu.digitaluniversity.ac/",
    "ok": false,
    "error": "http://cdlu.digitaluniversity.ac/: HTTPConnectionPool(host='cdlu.digitaluniversity.ac', port=80): Max retries exceeded with url: / (Cau",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Mahatma Gandhi Unversity": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "http://www.mgu.ac.in/",
@@ -18009,7 +18072,7 @@
    "warnings": []
   },
   "Mysore University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.uni-mysore.ac.in/",
@@ -18021,7 +18084,7 @@
    "warnings": []
   },
   "Jagat Guru Nanak Dev Punjab State Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://psou.ac.in/",
@@ -18033,27 +18096,27 @@
    "warnings": []
   },
   "Netaji Subhas Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://www.wbnsou.ac.in/",
    "ok": false,
    "error": "https://www.wbnsou.ac.in/: HTTPSConnectionPool(host='www.wbnsou.ac.in', port=443): Max retries exceeded with url: / (Caused by ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Odia University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://odiauniversity.ac.in/",
    "ok": false,
    "error": "https://odiauniversity.ac.in/: HTTPSConnectionPool(host='odiauniversity.ac.in', port=443): Max retries exceeded with url: / (Caused",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Nagaon University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://nagaonuniversity.ac.in/",
@@ -18065,7 +18128,7 @@
    "warnings": []
   },
   "Maharaja Chhatrasal Bundelkhand Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://mcbu.ac.in/",
@@ -18077,7 +18140,7 @@
    "warnings": []
   },
   "North Lakhimpur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://nlc.ac.in/",
@@ -18089,19 +18152,19 @@
    "warnings": []
   },
   "Maharaja Ganga Singh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://mgsubikaner.ac.in/",
    "ok": true,
-   "links": 41,
+   "links": 42,
    "pages": 3,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "Indira Kala Sangeet Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.iksv.ac.in/",
@@ -18113,17 +18176,17 @@
    "warnings": []
   },
   "Mumbai University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.mu.ac.in/",
    "ok": false,
    "error": "http://www.mu.ac.in/: HTTPConnectionPool(host='www.mu.ac.in', port=80): Max retries exceeded with url: / (Caused by Connec",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Pandit S N Shukla University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://ptsnsuniversity.ac.in/",
@@ -18135,7 +18198,7 @@
    "warnings": []
   },
   "Nilamber-Pitamber University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "http://www.npu.ac.in/",
@@ -18147,7 +18210,7 @@
    "warnings": []
   },
   "Patliputra University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.ppup.ac.in/",
@@ -18159,7 +18222,7 @@
    "warnings": []
   },
   "Makhanlal Chaturvedi National University of Journalism & Communication": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.mcu.ac.in/",
@@ -18171,7 +18234,7 @@
    "warnings": []
   },
   "Patna University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.patnauniversity.ac.in/",
@@ -18183,7 +18246,7 @@
    "warnings": []
   },
   "Periyar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://periyaruniversity.ac.in/",
@@ -18195,7 +18258,7 @@
    "warnings": []
   },
   "Presidency University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://presidencyuniversity.in/",
@@ -18207,7 +18270,7 @@
    "warnings": []
   },
   "Prof. Rajendra Singh (Rajju Bhaiya) University (Formerly Allahabad State University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://prsuniv.ac.in/",
@@ -18219,7 +18282,7 @@
    "warnings": []
   },
   "Panjab University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chandigarh",
    "url": "http://www.puchd.ac.in/",
@@ -18231,7 +18294,7 @@
    "warnings": []
   },
   "Potti Sreeramulu Telugu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://teluguuniversity.ac.in/",
@@ -18243,17 +18306,17 @@
    "warnings": []
   },
   "Dr. B. R. Ambedkar University of Social Sciences": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://brauss.in/",
    "ok": false,
    "error": "https://brauss.in/: HTTPSConnectionPool(host='brauss.in', port=443): Max retries exceeded with url: / (Caused by Connect",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Pandit Deendayal Upadhyaya Shekhawati University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://shekhauni.ac.in/",
@@ -18265,7 +18328,7 @@
    "warnings": []
   },
   "Odisha State Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.osou.ac.in/",
@@ -18277,7 +18340,7 @@
    "warnings": []
   },
   "Punyashlok Ahilyadevi Holkar Solapur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://su.digitaluniversity.ac/",
@@ -18289,7 +18352,7 @@
    "warnings": []
   },
   "Raja Shankar Shah University, Chhindwara": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://cuc.ac.in/",
@@ -18301,7 +18364,7 @@
    "warnings": []
   },
   "Rajendra University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://rajendrauniversity.ac.in/",
@@ -18313,7 +18376,7 @@
    "warnings": []
   },
   "Purnea University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://www.purneauniversity.ac.in/",
@@ -18325,7 +18388,7 @@
    "warnings": []
   },
   "Kashmir University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://www.uok.edu.in/",
@@ -18337,7 +18400,7 @@
    "warnings": []
   },
   "Rabindra Bharati University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.rbu.ac.in/",
@@ -18349,7 +18412,7 @@
    "warnings": []
   },
   "Palamuru University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.palamuruuniversity.ac.in/",
@@ -18361,7 +18424,7 @@
    "warnings": []
   },
   "Rajiv Gandhi Prodoyogiki Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://www.rgpv.ac.in/",
@@ -18373,7 +18436,7 @@
    "warnings": []
   },
   "Rani Awantibai Lodhi Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://ralvv.mponline.gov.in/",
@@ -18385,29 +18448,27 @@
    "warnings": []
   },
   "Osmania University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.osmania.ac.in/",
-   "ok": true,
-   "links": 4,
-   "pages": 5,
-   "fail_streak": 0,
-   "ok_once": true,
-   "warnings": []
+   "ok": false,
+   "error": "https://www.osmania.ac.in/: HTTPSConnectionPool(host='www.osmania.ac.in', port=443): Max retries exceeded with url: / (Caused by",
+   "fail_streak": 1,
+   "ok_once": true
   },
   "Maharaja Bir Bikram University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tripura",
    "url": "https://mbbuniversity.ac.in/",
    "ok": false,
    "error": "https://mbbuniversity.ac.in/: HTTPSConnectionPool(host='mbbuniversity.ac.in', port=443): Max retries exceeded with url: / (Caused ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Rani Channamma University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.rcub.ac.in/",
@@ -18419,7 +18480,7 @@
    "warnings": []
   },
   "Rani Rashmoni Green University(formerly West Bengal Green University.)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://rrgu.org/",
@@ -18431,7 +18492,7 @@
    "warnings": []
   },
   "Rayalaseema University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://www.rayalaseemauniversity.ac.in/",
@@ -18443,7 +18504,7 @@
    "warnings": []
   },
   "Sanchi University of Buddhist-Indic Studies": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.sanchiuniv.edu.in/",
@@ -18455,7 +18516,7 @@
    "warnings": []
   },
   "Rashtrasant Tukadoji Maharaj Nagpur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://nagpuruniversity.ac.in/",
@@ -18467,7 +18528,7 @@
    "warnings": []
   },
   "Sant Gadge Baba Amravati University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.sgbau.ac.in/",
@@ -18479,7 +18540,7 @@
    "warnings": []
   },
   "Sardar Beant Singh State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "http://www.sbssugsp.ac.in/",
@@ -18491,7 +18552,7 @@
    "warnings": []
   },
   "Indira Gandhi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://www.igu.ac.in/",
@@ -18503,7 +18564,7 @@
    "warnings": []
   },
   "Raj Rishi Bhartrihari Matsya University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.rrbmuniv.ac.in/",
@@ -18515,7 +18576,7 @@
    "warnings": []
   },
   "Savitribai Phule Pune University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.unipune.ac.in/",
@@ -18527,17 +18588,17 @@
    "warnings": []
   },
   "Jiwaji University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.jiwaji.edu/",
    "ok": false,
    "error": "http://www.jiwaji.edu/: HTTPConnectionPool(host='www.jiwaji.edu', port=80): Max retries exceeded with url: / (Caused by Conn",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Satavahana University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.satavahana.ac.in/",
@@ -18549,7 +18610,7 @@
    "warnings": []
   },
   "Shivaji University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.unishivaji.ac.in/",
@@ -18561,7 +18622,7 @@
    "warnings": []
   },
   "Rama Devi Women's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://rdwu.ac.in/",
@@ -18573,17 +18634,17 @@
    "warnings": []
   },
   "Shri Mata Vaishno Devi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "http://www.smvdu.net.in/",
    "ok": false,
    "error": "http://www.smvdu.net.in/: HTTPConnectionPool(host='www.smvdu.net.in', port=80): Max retries exceeded with url: / (Caused by Co",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Raja Mahendra Pratap Singh State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://rmpssu.ac.in/",
@@ -18595,7 +18656,7 @@
    "warnings": []
   },
   "Sant Gahira Guru Vishwavidyalaya (formerly Sarguja University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://www.sggcg.in/",
@@ -18607,17 +18668,17 @@
    "warnings": []
   },
   "Sidho-Kanho-Birsha University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.skbu.ac.in/",
    "ok": false,
    "error": "http://www.skbu.ac.in/: 403 Client Error: Forbidden for url: http://www.skbu.ac.in/",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Shaheed Nandkumar Patel Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://snpv.ac.in/",
@@ -18629,7 +18690,7 @@
    "warnings": []
   },
   "Mangalore University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.mangaloreuniversity.ac.in/",
@@ -18641,17 +18702,17 @@
    "warnings": []
   },
   "Pandit Sundarlal Sharma (Open) University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.pssou.ac.in/",
    "ok": false,
    "error": "http://www.pssou.ac.in/: 403 Client Error: Forbidden for url: http://www.pssou.ac.in/",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Sido Kanhu Murmu University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "http://skmu.ac.in/",
@@ -18663,7 +18724,7 @@
    "warnings": []
   },
   "Sri krishnadevaraya University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://skuniversity.ac.in/",
@@ -18675,7 +18736,7 @@
    "warnings": []
   },
   "Siddharth University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.suksn.edu.in/",
@@ -18687,7 +18748,7 @@
    "warnings": []
   },
   "Sri Venkateswara Vedic University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://www.svvedicuniversity.ac.in/",
@@ -18699,7 +18760,7 @@
    "warnings": []
   },
   "Aryabhatta Knowledge University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://akubihar.ac.in/",
@@ -18711,7 +18772,7 @@
    "warnings": []
   },
   "Swami Shukdevanand University, Shahjahanpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.ssuniversity.ac.in/",
@@ -18723,7 +18784,7 @@
    "warnings": []
   },
   "Ravenshaw University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://ravenshawuniversity.ac.in/",
@@ -18735,7 +18796,7 @@
    "warnings": []
   },
   "Munger University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://www.mungeruniversity.ac.in/",
@@ -18747,17 +18808,17 @@
    "warnings": []
   },
   "Kazi Nazrul University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.knu.ac.in/",
    "ok": false,
    "error": "http://www.knu.ac.in/: HTTPConnectionPool(host='www.knu.ac.in', port=80): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Tamil University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.tamiluniversity.ac.in/",
@@ -18769,7 +18830,7 @@
    "warnings": []
   },
   "Tamil Nadu Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.tnou.ac.in/",
@@ -18781,7 +18842,7 @@
    "warnings": []
   },
   "Sri Padmavati Mahila Vishwavidyalayam": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://www.spmvv.ac.in/",
@@ -18793,7 +18854,7 @@
    "warnings": []
   },
   "Thunchath Ezhuthachan Malayalam University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "http://malayalamuniversity.edu.in/",
@@ -18805,7 +18866,7 @@
    "warnings": []
   },
   "Telangana University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "http://www.telanganauniversity.ac.in/",
@@ -18817,7 +18878,7 @@
    "warnings": []
   },
   "University of Kota": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.uok.ac.in/",
@@ -18829,7 +18890,7 @@
    "warnings": []
   },
   "U.P. Rajarshi Tandon Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "http://www.uprtou.ac.in/",
@@ -18841,27 +18902,27 @@
    "warnings": []
   },
   "Krantiguru Shyamji Krishna Verma Kachchh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://kskvku.digitaluniversity.ac/",
    "ok": false,
    "error": "http://kskvku.digitaluniversity.ac/: HTTPConnectionPool(host='kskvku.digitaluniversity.ac', port=80): Max retries exceeded with url: / (C",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Utkal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "http://www.utkaluniversity.ac.in/",
    "ok": false,
    "error": "http://www.utkaluniversity.ac.in/: 521 Server Error:  for url: http://www.utkaluniversity.ac.in/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Vardhman Mahaveer Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "http://www.vmou.ac.in/",
@@ -18873,17 +18934,17 @@
    "warnings": []
   },
   "Veer Kunwar Singh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://vksu.ac.in/",
    "ok": false,
    "error": "https://vksu.ac.in/: HTTPSConnectionPool(host='vksu.ac.in', port=443): Max retries exceeded with url: / (Caused by Connec",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Magadh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.magadhuniversity.ac.in/",
@@ -18895,17 +18956,17 @@
    "warnings": []
   },
   "Veeranari Chakali Ilamma Women's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.oucwkoti.ac.in/",
    "ok": false,
    "error": "https://www.oucwkoti.ac.in/: HTTPSConnectionPool(host='www.oucwkoti.ac.in', port=443): Max retries exceeded with url: / (Caused b",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "U.P. Pandit Deen Dayal Upadhyaya Pashu Chikitsa Vigyan Vishwavidhyalaya Evam Go-Anusandhan Sansthan": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "http://www.upvetuniv.edu.in/",
@@ -18917,7 +18978,7 @@
    "warnings": []
   },
   "University of Ladakh": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Ladakh",
    "url": "https://uol.ac.in/",
@@ -18929,17 +18990,17 @@
    "warnings": []
   },
   "Vikram Dev University, Jeypore": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.vikramdevuniversity.ac.in/",
    "ok": false,
    "error": "https://www.vikramdevuniversity.ac.in/: HTTPSConnectionPool(host='www.vikramdevuniversity.ac.in', port=443): Max retries exceeded with url: ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Vikram University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://vikramuniv.ac.in/",
@@ -18951,7 +19012,7 @@
    "warnings": []
   },
   "University of North Bengal": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.nbu.ac.in/",
@@ -18963,7 +19024,7 @@
    "warnings": []
   },
   "Vijayanagara Sri Krishnadevaraya University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.vskub.ac.in/",
@@ -18975,7 +19036,7 @@
    "warnings": []
   },
   "Tumkur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.tumkuruniversity.ac.in/",
@@ -18987,7 +19048,7 @@
    "warnings": []
   },
   "Sambalpur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.suniv.ac.in/",
@@ -18999,7 +19060,7 @@
    "warnings": []
   },
   "T.M. Bhagalpur University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "http://www.tmbu.org/",
@@ -19011,7 +19072,7 @@
    "warnings": []
   },
   "Warana University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://waranauniversity.org/",
@@ -19023,7 +19084,7 @@
    "warnings": []
   },
   "Yashwant Rao Chavan Maharashtra Open University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.ycmou.ac.in/",
@@ -19035,7 +19096,7 @@
    "warnings": []
   },
   "Amrita Vishwa Vidyapeetham": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.amrita.edu/",
@@ -19047,17 +19108,17 @@
    "warnings": []
   },
   "University of Gour Banga": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.ugb.ac.in/",
    "ok": false,
    "error": "http://www.ugb.ac.in/: 403 Client Error: Forbidden for url: http://www.ugb.ac.in/",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_once": true
   },
   "Vidya Sagar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.vidyasagar.ac.in/",
@@ -19069,7 +19130,7 @@
    "warnings": []
   },
   "D. Y. Patil": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.dypatil.ac.in/",
@@ -19081,37 +19142,37 @@
    "warnings": []
   },
   "Swami Ramanand Teerth Marathwada University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.srtmun.org/",
    "ok": false,
    "error": "http://www.srtmun.org/: 522 Server Error: <none> for url: https://www.srtmun.org/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Bharati Vidyapeeth": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://bvuniversity.edu.in/",
    "ok": false,
    "error": "http://bvuniversity.edu.in/: 403 Client Error: Forbidden for url: https://bvuniversity.edu.in/",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Maharaja Sriram Chandra Bhanja Deo University(Earlier North Orissa University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "http://www.nou.nic.in/",
    "ok": false,
    "error": "http://www.nou.nic.in/: HTTPConnectionPool(host='www.nou.nic.in', port=80): Max retries exceeded with url: / (Caused by Conn",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Graphic Era": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "https://www.geu.ac.in/",
@@ -19123,7 +19184,7 @@
    "warnings": []
   },
   "West Bengal State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://www.wbsubregistration.org/",
@@ -19135,7 +19196,7 @@
    "warnings": []
   },
   "Sibsagar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://sibsagaruniversity.ac.in/",
@@ -19147,17 +19208,17 @@
    "warnings": []
   },
   "Vikrama Simhapuri University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://vsu.ac.in/",
    "ok": false,
    "error": "https://vsu.ac.in/: HTTPSConnectionPool(host='vsu.ac.in', port=443): Max retries exceeded with url: / (Caused by Connect",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Kalinga Institute of Industrial Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://kiit.ac.in/",
@@ -19169,7 +19230,7 @@
    "warnings": []
   },
   "Jain": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.jainuniversity.ac.in/",
@@ -19181,7 +19242,7 @@
    "warnings": []
   },
   "Manipal Academy of Higher Education": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.manipal.edu/",
@@ -19193,7 +19254,7 @@
    "warnings": []
   },
   "Sri Venkateswara University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://svuniversity.edu.in/",
@@ -19205,7 +19266,7 @@
    "warnings": []
   },
   "Hindustan Institute of Technology and Science (HITS)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://hindustanuniv.ac.in/",
@@ -19217,7 +19278,7 @@
    "warnings": []
   },
   "Narsee Monjee Institute of Management Studies": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.nmims.edu/",
@@ -19229,7 +19290,7 @@
    "warnings": []
   },
   "Sathyabama Institute of Science and Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.sathyabama.ac.in/",
@@ -19241,7 +19302,7 @@
    "warnings": []
   },
   "Siksha 'O' Anusandhan": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.soa.ac.in/",
@@ -19253,7 +19314,7 @@
    "warnings": []
   },
   "Symbiosis International University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.siu.edu.in/",
@@ -19265,7 +19326,7 @@
    "warnings": []
   },
   "D.Y Patil Educational Society": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://dypatilunikop.org/",
@@ -19277,7 +19338,7 @@
    "warnings": []
   },
   "Lingaya's Vidyapeeth": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://www.lingayasuniversity.edu.in/",
@@ -19289,7 +19350,7 @@
    "warnings": []
   },
   "Dr. D.Y. Patil Vidyapeeth": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.dpu.edu.in/",
@@ -19301,7 +19362,7 @@
    "warnings": []
   },
   "Jain Vishva Bharati Institute": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "http://jvbi.ac.in/",
@@ -19313,7 +19374,7 @@
    "warnings": []
   },
   "Karunya Institute of Technology and Sciences": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.karunya.edu/",
@@ -19325,7 +19386,7 @@
    "warnings": []
   },
   "Shobhit Institute of Engineering & Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "http://www.shobhituniversity.ac.in/",
@@ -19337,7 +19398,7 @@
    "warnings": []
   },
   "Azim Premji University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://azimpremjiuniversity.edu.in/",
@@ -19349,7 +19410,7 @@
    "warnings": []
   },
   "Ahmedabad University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.ahduni.edu.in/",
@@ -19361,17 +19422,17 @@
    "warnings": []
   },
   "Apeejay Stya University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "http://university.apeejay.edu/",
    "ok": false,
    "error": "http://university.apeejay.edu/: 520 Server Error: <none> for url: https://university.apeejay.edu/",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Ajeenkya D.Y. Patil University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://adypu.edu.in/",
@@ -19383,7 +19444,7 @@
    "warnings": []
   },
   "Vellore Institute of Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://vit.ac.in/",
@@ -19395,7 +19456,7 @@
    "warnings": []
   },
   "Centurion University of Technology and Management": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://cutmap.ac.in/",
@@ -19407,7 +19468,7 @@
    "warnings": []
   },
   "Chandigarh University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "http://www.cuchd.in/",
@@ -19419,17 +19480,17 @@
    "warnings": []
   },
   "Nanaji Deshmukh Pashu Chikitsa Vigyan Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.ndvsu.org/",
    "ok": false,
    "error": "http://www.ndvsu.org/: HTTPConnectionPool(host='www.ndvsu.org', port=80): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Centurion University of Technolgy and Management": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://cutm.ac.in/",
@@ -19441,7 +19502,7 @@
    "warnings": []
   },
   "Chitkara University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "http://www.chitkara.edu.in/",
@@ -19453,7 +19514,7 @@
    "warnings": []
   },
   "Alliance University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.alliance.edu.in/",
@@ -19465,7 +19526,7 @@
    "warnings": []
   },
   "D Y Patil International University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://dypiu.ac.in/",
@@ -19477,7 +19538,7 @@
    "warnings": []
   },
   "Dr. Vishwanath Karad MIT World Peace University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://mitwpu.edu.in/",
@@ -19489,7 +19550,7 @@
    "warnings": []
   },
   "Graphic Era Hill University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "http://www.gehu.ac.in/",
@@ -19501,7 +19562,7 @@
    "warnings": []
   },
   "KREA University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://krea.edu.in/",
@@ -19513,7 +19574,7 @@
    "warnings": []
   },
   "Lovely Professional University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "http://www.lpu.in/",
@@ -19525,7 +19586,7 @@
    "warnings": []
   },
   "D. Y. Patil University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.dypatiluniversitypune.edu.in/",
@@ -19537,7 +19598,7 @@
    "warnings": []
   },
   "Maharaja Surajmal Brij University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://msbrijuniversity.ac.in/",
@@ -19549,7 +19610,7 @@
    "warnings": []
   },
   "Mody University of Science & Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "http://www.modyuniversity.ac.in/",
@@ -19561,7 +19622,7 @@
    "warnings": []
   },
   "Adamas University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://adamasuniversity.ac.in/",
@@ -19573,7 +19634,7 @@
    "warnings": []
   },
   "Flame University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.flame.edu.in/",
@@ -19585,7 +19646,7 @@
    "warnings": []
   },
   "K.R. Mangalam University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://www.krmangalam.edu.in/",
@@ -19597,7 +19658,7 @@
    "warnings": []
   },
   "Manipal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "http://www.jaipur.manipal.edu/",
@@ -19609,51 +19670,51 @@
    "warnings": []
   },
   "Ganpat University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.ganpatuniversity.ac.in/",
    "ok": false,
    "error": "http://www.ganpatuniversity.ac.in/: 403 Client Error: Forbidden for url: https://www.ganpatuniversity.ac.in/",
-   "fail_streak": 2,
+   "fail_streak": 3,
    "ok_once": true
   },
   "Raiganj University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "http://raiganjuniversity.ac.in/",
    "ok": false,
    "error": "http://raiganjuniversity.ac.in/: HTTPConnectionPool(host='raiganjuniversity.ac.in', port=80): Max retries exceeded with url: / (Cause",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Parul University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.paruluniversity.ac.in/",
    "ok": true,
-   "links": 1,
-   "pages": 4,
+   "links": 0,
+   "pages": 5,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "Shri Govind Guru University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://sggu.ac.in/",
    "ok": true,
-   "links": 104,
+   "links": 105,
    "pages": 2,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "PES University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.pes.edu/",
@@ -19665,7 +19726,7 @@
    "warnings": []
   },
   "Rishihood University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://www.rishihood.edu.in/",
@@ -19677,7 +19738,7 @@
    "warnings": []
   },
   "O.P. Jindal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "http://www.opju.ac.in/",
@@ -19689,7 +19750,7 @@
    "warnings": []
   },
   "Ras Bihari Bose Subharti university": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "https://rbbsu.edu.in/",
@@ -19701,17 +19762,17 @@
    "warnings": []
   },
   "Shiv Nadar University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.snuchennai.edu.in/",
    "ok": false,
    "error": "https://www.snuchennai.edu.in/: 403 Client Error: Forbidden for url: https://www.snuchennai.edu.in/",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "M.S. Ramaiah University of Applied Sciences": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.msruas.ac.in/",
@@ -19723,7 +19784,7 @@
    "warnings": []
   },
   "Martin Luther Christian University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Meghalaya",
    "url": "http://www.mlcuniv.in/",
@@ -19735,7 +19796,7 @@
    "warnings": []
   },
   "SRM University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://srmap.edu.in/",
@@ -19747,7 +19808,7 @@
    "warnings": []
   },
   "Navrachana University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.nuv.ac.in/",
@@ -19759,7 +19820,7 @@
    "warnings": []
   },
   "Manav Rachna University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "http://mru.edu.in/",
@@ -19771,7 +19832,7 @@
    "warnings": []
   },
   "Plaksha University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://plaksha.edu.in/",
@@ -19783,17 +19844,17 @@
    "warnings": []
   },
   "Rani Durgavati Vishwavidyalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.rdunijbpin.org/",
    "ok": false,
    "error": "http://www.rdunijbpin.org/: HTTPConnectionPool(host='www.rdunijbpin.org', port=80): Max retries exceeded with url: / (Caused by ",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Sikkim Manipal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Sikkim",
    "url": "http://www.smu.edu.in/",
@@ -19805,7 +19866,7 @@
    "warnings": []
   },
   "Reva University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.reva.edu.in/",
@@ -19817,7 +19878,7 @@
    "warnings": []
   },
   "VIT-AP University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "http://vitap.ac.in/",
@@ -19829,7 +19890,7 @@
    "warnings": []
   },
   "The SVKM NMIMS Global University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.svkmnmimsgu.ac.in/",
@@ -19841,17 +19902,17 @@
    "warnings": []
   },
   "VIT Bhopal University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://vitbhopal.ac.in/",
    "ok": false,
    "error": "https://vitbhopal.ac.in/: HTTPSConnectionPool(host='vitbhopal.ac.in', port=443): Max retries exceeded with url: / (Caused by C",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "The Northcap University ( Formerly ITM University)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "http://ncuindia.edu/",
@@ -19863,7 +19924,7 @@
    "warnings": []
   },
   "Symbiosis University of Applied Sciences (SUAS)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "http://www.suas.ac.in/",
@@ -19875,7 +19936,7 @@
    "warnings": []
   },
   "Shobhit University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "http://www.sug.ac.in/",
@@ -19887,7 +19948,7 @@
    "warnings": []
   },
   "IIT Bombay": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://www.iitb.ac.in/",
@@ -19899,7 +19960,7 @@
    "warnings": []
   },
   "University of Petroleum and Energy Studies": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "http://www.upes.ac.in/",
@@ -19911,7 +19972,7 @@
    "warnings": []
   },
   "IIT Roorkee": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "https://www.iitr.ac.in/",
@@ -19923,7 +19984,7 @@
    "warnings": []
   },
   "Sharda University Agra": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.agra.sharda.ac.in/",
@@ -19935,7 +19996,7 @@
    "warnings": []
   },
   "Woxsen University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://woxsen.edu.in/",
@@ -19947,7 +20008,7 @@
    "warnings": []
   },
   "Shaheed Bhagat Singh State University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://sbssu.ac.in/",
@@ -19959,7 +20020,7 @@
    "warnings": []
   },
   "IIT Ropar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://www.iitrpr.ac.in/",
@@ -19971,7 +20032,7 @@
    "warnings": []
   },
   "IIT Kharagpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://www.iitkgp.ac.in/",
@@ -19983,7 +20044,7 @@
    "warnings": []
   },
   "IIT Gandhinagar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://iitgn.ac.in/",
@@ -19995,7 +20056,7 @@
    "warnings": []
   },
   "St. Xavier's University, Kolkata": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://sxuk.edu.in/",
@@ -20007,7 +20068,7 @@
    "warnings": []
   },
   "IIT Madras": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.iitm.ac.in/",
@@ -20019,7 +20080,7 @@
    "warnings": []
   },
   "IIT Guwahati": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://www.iitg.ac.in/",
@@ -20031,17 +20092,17 @@
    "warnings": []
   },
   "Smt. Nathibai Damodar Thackersey Women's University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "http://www.sndt.ac.in/",
    "ok": false,
    "error": "http://www.sndt.ac.in/: HTTPConnectionPool(host='www.sndt.ac.in', port=80): Max retries exceeded with url: / (Caused by Conn",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "IIT Patna": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://www.iitp.ac.in/",
@@ -20053,7 +20114,7 @@
    "warnings": []
   },
   "IIT Tirupati": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://www.iittp.ac.in/",
@@ -20065,7 +20126,7 @@
    "warnings": []
   },
   "IIT Indore": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://www.iiti.ac.in/",
@@ -20077,7 +20138,7 @@
    "warnings": []
   },
   "IIT Jammu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://www.iitjammu.ac.in/",
@@ -20089,19 +20150,19 @@
    "warnings": []
   },
   "IIT (ISM) Dhanbad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "https://www.iitism.ac.in/",
    "ok": true,
-   "links": 17,
+   "links": 16,
    "pages": 4,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "IIT Bhilai": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://www.iitbhilai.ac.in/",
@@ -20113,19 +20174,19 @@
    "warnings": []
   },
   "NIT Warangal": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.nitw.ac.in/",
    "ok": true,
-   "links": 0,
-   "pages": 1,
+   "links": 20,
+   "pages": 5,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "IIT Bhubaneswar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.iitbbs.ac.in/",
@@ -20137,7 +20198,7 @@
    "warnings": []
   },
   "Sardar Patel University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.spuvvn.edu/",
@@ -20149,7 +20210,7 @@
    "warnings": []
   },
   "Veer Narmad South Gujarat University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.vnsgu.ac.in/",
@@ -20161,7 +20222,7 @@
    "warnings": []
   },
   "IIT Kanpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.iitk.ac.in/",
@@ -20173,7 +20234,7 @@
    "warnings": []
   },
   "MNNIT Allahabad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.mnnit.ac.in/",
@@ -20185,7 +20246,7 @@
    "warnings": []
   },
   "VNIT Nagpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://vnit.ac.in/",
@@ -20197,7 +20258,7 @@
    "warnings": []
   },
   "NIT Rourkela": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.nitrkl.ac.in/",
@@ -20209,7 +20270,7 @@
    "warnings": []
   },
   "NIT Calicut": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "https://nitc.ac.in/",
@@ -20221,7 +20282,7 @@
    "warnings": []
   },
   "NIT Jalandhar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://www.nitj.ac.in/",
@@ -20233,19 +20294,19 @@
    "warnings": []
   },
   "MNIT Jaipur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.mnit.ac.in/",
    "ok": true,
-   "links": 27,
+   "links": 28,
    "pages": 4,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "IIT Goa": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Goa",
    "url": "https://iitgoa.ac.in/",
@@ -20257,7 +20318,7 @@
    "warnings": []
   },
   "NIT Patna": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://www.nitp.ac.in/",
@@ -20269,7 +20330,7 @@
    "warnings": []
   },
   "NIT Srinagar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://nitsri.ac.in/",
@@ -20281,7 +20342,7 @@
    "warnings": []
   },
   "NIT Jamshedpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "https://www.nitjsr.ac.in/",
@@ -20293,7 +20354,7 @@
    "warnings": []
   },
   "IIT Jodhpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Rajasthan",
    "url": "https://www.iitj.ac.in/",
@@ -20305,7 +20366,7 @@
    "warnings": []
   },
   "Rabindranath Tagore University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://www.rtuassam.ac.in/",
@@ -20317,7 +20378,7 @@
    "warnings": []
   },
   "Sri Sri University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "http://srisriuniversity.edu.in/",
@@ -20329,7 +20390,7 @@
    "warnings": []
   },
   "IIT Dharwad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.iitdh.ac.in/",
@@ -20341,7 +20402,7 @@
    "warnings": []
   },
   "NIT Delhi": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Delhi",
    "url": "https://nitdelhi.ac.in/",
@@ -20353,7 +20414,7 @@
    "warnings": []
   },
   "NIT Puducherry": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Puducherry",
    "url": "https://www.nitpy.ac.in/",
@@ -20365,7 +20426,7 @@
    "warnings": []
   },
   "NIT Raipur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://www.nitrr.ac.in/",
@@ -20377,7 +20438,7 @@
    "warnings": []
   },
   "NIT Meghalaya": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Meghalaya",
    "url": "https://www.nitm.ac.in/",
@@ -20389,7 +20450,7 @@
    "warnings": []
   },
   "IIT (BHU) Varanasi": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttar Pradesh",
    "url": "https://www.iitbhu.ac.in/",
@@ -20401,7 +20462,7 @@
    "warnings": []
   },
   "NIT Agartala": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tripura",
    "url": "https://www.nita.ac.in/",
@@ -20413,19 +20474,19 @@
    "warnings": []
   },
   "IIT Hyderabad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Telangana",
    "url": "https://www.iith.ac.in/",
    "ok": true,
-   "links": 54,
+   "links": 55,
    "pages": 4,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "Bihar State University Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Bihar",
    "url": "https://bsusc.bihar.gov.in/",
@@ -20437,17 +20498,17 @@
    "warnings": []
   },
   "Christ": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "http://www.christuniversity.in/",
    "ok": false,
    "error": "http://www.christuniversity.in/: HTTPConnectionPool(host='www.christuniversity.in', port=80): Max retries exceeded with url: / (Cause",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "NIT Karnataka (Surathkal)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://www.nitk.ac.in/",
@@ -20459,17 +20520,17 @@
    "warnings": []
   },
   "Teachers Recruitment Board, Tamil Nadu": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://trb.tn.gov.in/",
    "ok": false,
    "error": "https://trb.tn.gov.in/: HTTPSConnectionPool(host='trb.tn.gov.in', port=443): Max retries exceeded with url: / (Caused by Con",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "West Bengal College Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://wbcsc.org.in/",
@@ -20481,7 +20542,7 @@
    "warnings": []
   },
   "NIT Mizoram": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Mizoram",
    "url": "https://www.nitmz.ac.in/",
@@ -20493,17 +20554,17 @@
    "warnings": []
   },
   "Andhra Pradesh Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://psc.ap.gov.in/",
    "ok": false,
-   "error": "https://psc.ap.gov.in/: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by Nam",
-   "fail_streak": 3,
+   "error": "https://psc.ap.gov.in/: HTTPSConnectionPool(host='psc.ap.gov.in', port=443): Max retries exceeded with url: / (Caused by Con",
+   "fail_streak": 4,
    "ok_once": true
   },
   "Kerala Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "https://www.keralapsc.gov.in/",
@@ -20515,7 +20576,7 @@
    "warnings": []
   },
   "Odisha Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Odisha",
    "url": "https://www.opsc.gov.in/",
@@ -20527,37 +20588,37 @@
    "warnings": []
   },
   "Chhattisgarh Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Chhattisgarh",
    "url": "https://psc.cg.gov.in/",
    "ok": false,
    "error": "https://psc.cg.gov.in/: HTTPSConnectionPool(host='psc.cg.gov.in', port=443): Max retries exceeded with url: / (Caused by Con",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Shanmugha Arts Science Technology & Research Academy (SASTRA)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "http://www.sastra.edu/",
    "ok": false,
    "error": "http://www.sastra.edu/: HTTPConnectionPool(host='www.sastra.edu', port=80): Max retries exceeded with url: / (Caused by Conn",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Gujarat Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://gpsc.gujarat.gov.in/",
    "ok": false,
    "error": "https://gpsc.gujarat.gov.in/: HTTPSConnectionPool(host='gpsc.gujarat.gov.in', port=443): Max retries exceeded with url: / (Caused ",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "NIT Andhra Pradesh": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://nitandhra.ac.in/",
@@ -20569,7 +20630,7 @@
    "warnings": []
   },
   "Jharkhand Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "https://www.jpsc.gov.in/",
@@ -20581,7 +20642,7 @@
    "warnings": []
   },
   "Maharashtra Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Maharashtra",
    "url": "https://mpsc.gov.in/",
@@ -20593,27 +20654,27 @@
    "warnings": []
   },
   "Uttarakhand Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "https://psc.uk.gov.in/",
    "ok": false,
    "error": "https://psc.uk.gov.in/: HTTPSConnectionPool(host='psc.uk.gov.in', port=443): Max retries exceeded with url: / (Caused by Con",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Goa Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Goa",
    "url": "https://gpsc.goa.gov.in/",
    "ok": false,
    "error": "https://gpsc.goa.gov.in/: 403 Client Error: Forbidden for url: https://gpsc.goa.gov.in/",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "NIT Uttarakhand": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Uttarakhand",
    "url": "https://nituk.ac.in/",
@@ -20625,17 +20686,17 @@
    "warnings": []
   },
   "Punjab Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://www.ppsc.gov.in/",
    "ok": false,
    "error": "https://www.ppsc.gov.in/: HTTPSConnectionPool(host='www.ppsc.gov.in', port=443): Max retries exceeded with url: / (Caused by C",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "NIT Goa": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Goa",
    "url": "https://www.nitgoa.ac.in/",
@@ -20647,7 +20708,7 @@
    "warnings": []
   },
   "NIT Durgapur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "West Bengal",
    "url": "https://nitdgp.ac.in/",
@@ -20659,7 +20720,7 @@
    "warnings": []
   },
   "NIT Tiruchirappalli": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Tamil Nadu",
    "url": "https://www.nitt.edu/",
@@ -20671,7 +20732,7 @@
    "warnings": []
   },
   "Thapar Institute of Engineering & Technology": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Punjab",
    "url": "https://www.thapar.edu/",
@@ -20683,17 +20744,17 @@
    "warnings": []
   },
   "Nirma University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "http://www.nirmauni.ac.in/",
    "ok": false,
    "error": "http://www.nirmauni.ac.in/: HTTPConnectionPool(host='www.nirmauni.ac.in', port=80): Max retries exceeded with url: / (Caused by ",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "Yogi Vemana University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Andhra Pradesh",
    "url": "https://yvu.edu.in/",
@@ -20705,29 +20766,29 @@
    "warnings": []
   },
   "MANIT Bhopal": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://www.manit.ac.in/",
    "ok": true,
-   "links": 42,
+   "links": 41,
    "pages": 5,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "Assam Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://apsc.nic.in/",
    "ok": false,
    "error": "https://apsc.nic.in/: HTTPSConnectionPool(host='apsc.nic.in', port=443): Max retries exceeded with url: / (Caused by Conne",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "NIT Silchar": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Assam",
    "url": "https://www.nits.ac.in/",
@@ -20739,7 +20800,7 @@
    "warnings": []
   },
   "IIT Palakkad": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Kerala",
    "url": "https://iitpkd.ac.in/",
@@ -20751,7 +20812,7 @@
    "warnings": []
   },
   "SVNIT Surat": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Gujarat",
    "url": "https://www.svnit.ac.in/",
@@ -20763,27 +20824,27 @@
    "warnings": []
   },
   "MP Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Madhya Pradesh",
    "url": "https://mppsc.mp.gov.in/",
    "ok": false,
    "error": "https://mppsc.mp.gov.in/: HTTPSConnectionPool(host='mppsc.mp.gov.in', port=443): Max retries exceeded with url: / (Caused by C",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "Karnataka Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Karnataka",
    "url": "https://kpsc.kar.nic.in/",
    "ok": false,
    "error": "https://kpsc.kar.nic.in/: HTTPSConnectionPool(host='kpsc.kar.nic.in', port=443): Read timed out.",
-   "fail_streak": 4,
+   "fail_streak": 5,
    "ok_once": false
   },
   "University of Delhi (incl. college guest-faculty ads)": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": true,
    "state": "Delhi",
    "url": "https://www.du.ac.in/",
@@ -20795,19 +20856,19 @@
    "warnings": []
   },
   "NIT Kurukshetra": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Haryana",
    "url": "https://nitkkr.ac.in/",
    "ok": true,
-   "links": 184,
+   "links": 188,
    "pages": 5,
    "fail_streak": 0,
    "ok_once": true,
    "warnings": []
   },
   "NIT Hamirpur": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Himachal Pradesh",
    "url": "https://nith.ac.in/",
@@ -20819,17 +20880,17 @@
    "warnings": []
   },
   "J&K Public Service Commission": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jammu & Kashmir",
    "url": "https://jkpsc.nic.in/",
    "ok": false,
    "error": "https://jkpsc.nic.in/: HTTPSConnectionPool(host='jkpsc.nic.in', port=443): Max retries exceeded with url: / (Caused by NewC",
-   "fail_streak": 3,
+   "fail_streak": 4,
    "ok_once": true
   },
   "IIT Delhi": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Delhi",
    "url": "https://home.iitd.ac.in/",
@@ -20841,7 +20902,7 @@
    "warnings": []
   },
   "IIT Mandi": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Himachal Pradesh",
    "url": "https://www.iitmandi.ac.in/",
@@ -20853,7 +20914,7 @@
    "warnings": []
   },
   "Ranchi University": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "verified": false,
    "state": "Jharkhand",
    "url": "http://www.ranchiuniversity.ac.in/",
@@ -20880,7 +20941,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "92cd25aa7400": {
    "id": "92cd25aa7400",
@@ -20896,7 +20957,7 @@
    "posted": "2026-11-12",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4c47a0431c59": {
    "id": "4c47a0431c59",
@@ -20912,7 +20973,7 @@
    "posted": "2026-11-11",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "769b532ac7f1": {
    "id": "769b532ac7f1",
@@ -20928,7 +20989,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "9589f380205b": {
    "id": "9589f380205b",
@@ -20944,7 +21005,7 @@
    "posted": "2026-11-03",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "12ef7e2e11c5": {
    "id": "12ef7e2e11c5",
@@ -20960,7 +21021,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0b9643f00030": {
    "id": "0b9643f00030",
@@ -20976,7 +21037,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e3461538ce94": {
    "id": "e3461538ce94",
@@ -20992,7 +21053,7 @@
    "posted": "2026-11-27",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1aa6eb68eb32": {
    "id": "1aa6eb68eb32",
@@ -21120,7 +21181,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "5fba5be79c8f": {
    "id": "5fba5be79c8f",
@@ -21136,7 +21197,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1baf8935e5ee": {
    "id": "1baf8935e5ee",
@@ -21152,7 +21213,7 @@
    "posted": "2026-11-02",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "c7cb8deff17e": {
    "id": "c7cb8deff17e",
@@ -21168,7 +21229,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "20e03b15f37a": {
    "id": "20e03b15f37a",
@@ -21184,7 +21245,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "b1358e6300dd": {
    "id": "b1358e6300dd",
@@ -21200,7 +21261,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "dc91a5e483d0": {
    "id": "dc91a5e483d0",
@@ -21216,7 +21277,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "42ece42fc000": {
    "id": "42ece42fc000",
@@ -21232,7 +21293,7 @@
    "posted": "2026-11-10",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "3a1be3690636": {
    "id": "3a1be3690636",
@@ -21248,7 +21309,7 @@
    "posted": "2026-11-10",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a5066603e8f6": {
    "id": "a5066603e8f6",
@@ -21264,7 +21325,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "155cdf9e16d8": {
    "id": "155cdf9e16d8",
@@ -21280,7 +21341,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "98ba6d925759": {
    "id": "98ba6d925759",
@@ -21296,7 +21357,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "70bc2db0dae0": {
    "id": "70bc2db0dae0",
@@ -21312,7 +21373,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "b8ca6e9b7538": {
    "id": "b8ca6e9b7538",
@@ -21328,7 +21389,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "fce1aeddc60d": {
    "id": "fce1aeddc60d",
@@ -21344,7 +21405,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "b380b86f8168": {
    "id": "b380b86f8168",
@@ -21360,7 +21421,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "8ba017108ade": {
    "id": "8ba017108ade",
@@ -21376,7 +21437,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a0b58764b8d5": {
    "id": "a0b58764b8d5",
@@ -21392,7 +21453,7 @@
    "posted": "2026-11-05",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e10ba1b36dac": {
    "id": "e10ba1b36dac",
@@ -21408,7 +21469,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d17706ad5c8b": {
    "id": "d17706ad5c8b",
@@ -21424,7 +21485,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e1bed0ad664c": {
    "id": "e1bed0ad664c",
@@ -21440,7 +21501,7 @@
    "posted": "2026-10-20",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "33e5a412f40b": {
    "id": "33e5a412f40b",
@@ -21456,7 +21517,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0772b54b24c9": {
    "id": "0772b54b24c9",
@@ -21472,7 +21533,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "84a1b2d33136": {
    "id": "84a1b2d33136",
@@ -21488,7 +21549,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a3fc1d4c9dc0": {
    "id": "a3fc1d4c9dc0",
@@ -21504,7 +21565,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "12b18761f89a": {
    "id": "12b18761f89a",
@@ -21520,7 +21581,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "655896bba706": {
    "id": "655896bba706",
@@ -21536,7 +21597,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "c19deaae31cf": {
    "id": "c19deaae31cf",
@@ -21552,7 +21613,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1835341d98c3": {
    "id": "1835341d98c3",
@@ -21568,7 +21629,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "032c092fefa7": {
    "id": "032c092fefa7",
@@ -21584,7 +21645,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "726f7a65e09d": {
    "id": "726f7a65e09d",
@@ -21616,7 +21677,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "f4f356d1601e": {
    "id": "f4f356d1601e",
@@ -21632,7 +21693,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "fbdfd57100a0": {
    "id": "fbdfd57100a0",
@@ -21648,7 +21709,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e7901ce1804c": {
    "id": "e7901ce1804c",
@@ -21664,7 +21725,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "bad1f421dba3": {
    "id": "bad1f421dba3",
@@ -21680,7 +21741,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "663d7cd322ec": {
    "id": "663d7cd322ec",
@@ -21696,7 +21757,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "eff734798ffb": {
    "id": "eff734798ffb",
@@ -21712,7 +21773,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "add243ef355d": {
    "id": "add243ef355d",
@@ -21776,7 +21837,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "480550c8fa19": {
    "id": "480550c8fa19",
@@ -21792,7 +21853,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "005dce32e9d7": {
    "id": "005dce32e9d7",
@@ -21808,7 +21869,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "fb40f5cfa2aa": {
    "id": "fb40f5cfa2aa",
@@ -21824,7 +21885,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "09aa2e09c712": {
    "id": "09aa2e09c712",
@@ -21840,7 +21901,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a50c9ffbfc7c": {
    "id": "a50c9ffbfc7c",
@@ -21856,7 +21917,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "cd21b80f15bc": {
    "id": "cd21b80f15bc",
@@ -21872,7 +21933,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1430b4c4f0d6": {
    "id": "1430b4c4f0d6",
@@ -21888,7 +21949,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d5a727690836": {
    "id": "d5a727690836",
@@ -21904,7 +21965,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4661d3ee273c": {
    "id": "4661d3ee273c",
@@ -21920,7 +21981,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "92cd4f95410e": {
    "id": "92cd4f95410e",
@@ -21936,7 +21997,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "dff8ecd32ea5": {
    "id": "dff8ecd32ea5",
@@ -21952,7 +22013,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2696ac47c723": {
    "id": "2696ac47c723",
@@ -21968,7 +22029,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "39b6c85f57a6": {
    "id": "39b6c85f57a6",
@@ -21984,7 +22045,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "fb22f21fa723": {
    "id": "fb22f21fa723",
@@ -22000,7 +22061,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "6de2dc6de359": {
    "id": "6de2dc6de359",
@@ -22016,7 +22077,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2c5f7601b01c": {
    "id": "2c5f7601b01c",
@@ -22032,7 +22093,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "dfc588ada06c": {
    "id": "dfc588ada06c",
@@ -22048,7 +22109,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4423764383d0": {
    "id": "4423764383d0",
@@ -22064,7 +22125,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d7a904bc2bfc": {
    "id": "d7a904bc2bfc",
@@ -22080,7 +22141,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2b2712494c8c": {
    "id": "2b2712494c8c",
@@ -22096,7 +22157,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "99bb27678867": {
    "id": "99bb27678867",
@@ -22176,7 +22237,7 @@
    "posted": "2026-11-25",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0c946c3e1e0c": {
    "id": "0c946c3e1e0c",
@@ -22192,7 +22253,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4158356db8d5": {
    "id": "4158356db8d5",
@@ -22208,7 +22269,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "69b67860b627": {
    "id": "69b67860b627",
@@ -22224,7 +22285,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "98d345df7ed0": {
    "id": "98d345df7ed0",
@@ -22240,7 +22301,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "438f7a2d3a10": {
    "id": "438f7a2d3a10",
@@ -22256,7 +22317,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "c3fe185c3136": {
    "id": "c3fe185c3136",
@@ -22272,7 +22333,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "fa1d8e10ffdd": {
    "id": "fa1d8e10ffdd",
@@ -22288,7 +22349,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "470530ea9b79": {
    "id": "470530ea9b79",
@@ -22304,7 +22365,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "26421e53954a": {
    "id": "26421e53954a",
@@ -22320,7 +22381,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d0c33b9dcad4": {
    "id": "d0c33b9dcad4",
@@ -22336,7 +22397,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "6984db17b7b6": {
    "id": "6984db17b7b6",
@@ -22352,7 +22413,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a3e656dfb66f": {
    "id": "a3e656dfb66f",
@@ -22368,7 +22429,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d3180a7f079c": {
    "id": "d3180a7f079c",
@@ -22384,7 +22445,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "89d03be93874": {
    "id": "89d03be93874",
@@ -22400,7 +22461,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "24a74e24af95": {
    "id": "24a74e24af95",
@@ -22416,7 +22477,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "85afa5d3b6c8": {
    "id": "85afa5d3b6c8",
@@ -22432,7 +22493,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a93483acf77c": {
    "id": "a93483acf77c",
@@ -22448,7 +22509,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2eec6d662e7c": {
    "id": "2eec6d662e7c",
@@ -22464,7 +22525,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "f8c63654a599": {
    "id": "f8c63654a599",
@@ -22480,7 +22541,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d38db13f2057": {
    "id": "d38db13f2057",
@@ -22496,7 +22557,7 @@
    "posted": "2026-12-22",
    "deadline": "2026-12-22",
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "d93f7cf3799e": {
    "id": "d93f7cf3799e",
@@ -22512,7 +22573,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "c503333256c1": {
    "id": "c503333256c1",
@@ -22608,7 +22669,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "13fc81172a89": {
    "id": "13fc81172a89",
@@ -22624,7 +22685,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "917bfb77ab54": {
    "id": "917bfb77ab54",
@@ -22640,7 +22701,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "05afe6a226b0": {
    "id": "05afe6a226b0",
@@ -22656,7 +22717,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2ce5bba78a0a": {
    "id": "2ce5bba78a0a",
@@ -22672,7 +22733,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2c0419c29609": {
    "id": "2c0419c29609",
@@ -22688,7 +22749,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1bceaa1a60e5": {
    "id": "1bceaa1a60e5",
@@ -22704,7 +22765,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "c625de8e3d42": {
    "id": "c625de8e3d42",
@@ -22720,7 +22781,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "7a76e412cf67": {
    "id": "7a76e412cf67",
@@ -22736,7 +22797,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "196941ce50c8": {
    "id": "196941ce50c8",
@@ -22752,7 +22813,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "81c763769e3b": {
    "id": "81c763769e3b",
@@ -22768,7 +22829,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0bfb37ab3037": {
    "id": "0bfb37ab3037",
@@ -22784,7 +22845,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "96ef6773f101": {
    "id": "96ef6773f101",
@@ -22800,7 +22861,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0ab7df68b757": {
    "id": "0ab7df68b757",
@@ -22848,7 +22909,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "1acede5fc1cb": {
    "id": "1acede5fc1cb",
@@ -22864,7 +22925,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "75fe221e9827": {
    "id": "75fe221e9827",
@@ -22880,7 +22941,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "262af8212a25": {
    "id": "262af8212a25",
@@ -22896,7 +22957,7 @@
    "posted": "2026-11-28",
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "98c84e279aaa": {
    "id": "98c84e279aaa",
@@ -22912,7 +22973,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "9f81525f135f": {
    "id": "9f81525f135f",
@@ -22928,7 +22989,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "388db3021e9c": {
    "id": "388db3021e9c",
@@ -23024,7 +23085,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "5624cfffb84b": {
    "id": "5624cfffb84b",
@@ -23040,7 +23101,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "8736e6f169e1": {
    "id": "8736e6f169e1",
@@ -23056,7 +23117,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a6b4d4f9ba56": {
    "id": "a6b4d4f9ba56",
@@ -23072,7 +23133,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "58bd685033f5": {
    "id": "58bd685033f5",
@@ -23088,7 +23149,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "38951a65dcc8": {
    "id": "38951a65dcc8",
@@ -23104,7 +23165,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "005e66610a1e": {
    "id": "005e66610a1e",
@@ -23120,7 +23181,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "48e8d820b0d0": {
    "id": "48e8d820b0d0",
@@ -23136,7 +23197,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "0b5b86d55e25": {
    "id": "0b5b86d55e25",
@@ -23152,7 +23213,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a7a0fd352651": {
    "id": "a7a0fd352651",
@@ -23168,7 +23229,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a935dfd6ed3f": {
    "id": "a935dfd6ed3f",
@@ -23184,7 +23245,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "9281f52fe2e4": {
    "id": "9281f52fe2e4",
@@ -23200,7 +23261,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "848911548967": {
    "id": "848911548967",
@@ -23216,7 +23277,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "67c95171dbf5": {
    "id": "67c95171dbf5",
@@ -23232,7 +23293,7 @@
    "posted": "2026-12-09",
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "82621b4b9f65": {
    "id": "82621b4b9f65",
@@ -23248,7 +23309,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "9174e1008ee5": {
    "id": "9174e1008ee5",
@@ -23264,7 +23325,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e5b13333dc0d": {
    "id": "e5b13333dc0d",
@@ -23280,7 +23341,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a2b0081bbda9": {
    "id": "a2b0081bbda9",
@@ -23296,7 +23357,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "838c044151f8": {
    "id": "838c044151f8",
@@ -23312,7 +23373,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "2910d0bb6160": {
    "id": "2910d0bb6160",
@@ -23328,7 +23389,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4c353f922937": {
    "id": "4c353f922937",
@@ -23344,7 +23405,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "e152c049b1f3": {
    "id": "e152c049b1f3",
@@ -23360,7 +23421,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "a5a3b8b8889d": {
    "id": "a5a3b8b8889d",
@@ -23376,7 +23437,7 @@
    "posted": "2026-12-09",
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "6051cb064edb": {
    "id": "6051cb064edb",
@@ -23392,7 +23453,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4f4216bcfb6a": {
    "id": "4f4216bcfb6a",
@@ -23408,7 +23469,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "4435004a7448": {
    "id": "4435004a7448",
@@ -23424,7 +23485,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "76145c2c6d3e": {
    "id": "76145c2c6d3e",
@@ -23440,7 +23501,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-15",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "180688d899ab": {
    "id": "180688d899ab",
@@ -23456,7 +23517,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "8efa18ea4a72": {
    "id": "8efa18ea4a72",
@@ -23472,7 +23533,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "aab1e1fcdc19": {
    "id": "aab1e1fcdc19",
@@ -23488,7 +23549,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "ce9fd7cde66d": {
    "id": "ce9fd7cde66d",
@@ -23504,7 +23565,7 @@
    "posted": null,
    "deadline": null,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   "63a8641c2d0b": {
    "id": "63a8641c2d0b",
@@ -23520,7 +23581,23 @@
    "posted": "2026-12-16",
    "deadline": "2026-12-31",
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
+  },
+  "8bc2ade34a1c": {
+   "id": "8bc2ade34a1c",
+   "title": "Website Notice Indicating the Final Scores of The Respective Candidates as Per Table – 3A (UGC) for Assistant Professor",
+   "url": "https://sggu.ac.in/uploads/recruitement/1796829272_ELIGIBLE_NOT_ELIGIBLE_ASST_PROFESSOR.pdf",
+   "source": "Shri Govind Guru University",
+   "city": "Godhra",
+   "state": "Gujarat",
+   "type": "State",
+   "priority": false,
+   "tier": "possible",
+   "category": "unknown",
+   "posted": null,
+   "deadline": null,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   }
  }
 }
